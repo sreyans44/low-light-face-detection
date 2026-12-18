@@ -1,5 +1,8 @@
 # Low-Light Face Detection: Preprocessing Order and Computational Cost
 
+<img width="3265" height="1495" alt="image" src="https://github.com/user-attachments/assets/0f867bee-6a1c-4d93-b63c-a2985f98ed85" />
+
+
 A research project investigating how lightweight image preprocessing
 techniques and their ordering affect face detection accuracy and
 computational cost under low-light conditions.
