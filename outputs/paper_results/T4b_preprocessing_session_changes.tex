@@ -1,0 +1,14 @@
+\begin{tabular}{lllllll}
+\toprule
+pipeline & configuration & session1\_median\_ms & session2\_median\_ms & median\_change\_ms & median\_change\_percent & within\_10\_percent \\
+\midrule
+Raw & default & 0.052 & 0.053 & 0.001 &  & True \\
+Gamma & default & 0.118 & 0.116 & 0.002 &  & True \\
+CLAHE & default & 1.180 & 1.173 &  & 0.579 & True \\
+NLM & default & 150.597 & 150.661 &  & 0.042 & True \\
+Raw & sequential (setNumThreads(0)) & 0.042 & 0.043 & 0.001 &  & True \\
+Gamma & sequential (setNumThreads(0)) & 0.232 & 0.232 & 0.000 &  & True \\
+CLAHE & sequential (setNumThreads(0)) & 4.645 & 4.581 &  & 1.396 & True \\
+NLM & sequential (setNumThreads(0)) & 529.231 & 528.894 &  & 0.064 & True \\
+\bottomrule
+\end{tabular}

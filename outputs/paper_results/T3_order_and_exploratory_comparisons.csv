@@ -1,0 +1,27 @@
+detector,comparison,family,estimate,se,ci_low,ci_high,excludes_zero,inside_pm1,label,flag
+RetinaFace ResNet50,Gamma_NLM - NLM_Gamma,planned,3.042170903619507,0.5205386636695759,2.1317020682017045,4.11862067474297,True,False,distinguishable from zero,planned
+RetinaFace ResNet50,Gamma_CLAHE - CLAHE_Gamma,planned,2.1085352385675105,0.40281506197437666,1.3475731861602527,2.924355328245029,True,False,distinguishable from zero,planned
+RetinaFace ResNet50,CLAHE_NLM - NLM_CLAHE,planned,0.3084878433303906,0.30264548040253964,-0.2529439574419729,0.9099470385437806,False,True,equivalent within +/-1,planned
+RetinaFace ResNet50,Gamma_CLAHE_NLM - NLM_Gamma_CLAHE,planned,4.843495803638248,0.5240325435576105,3.844229704755306,5.897172102447049,True,False,distinguishable from zero,planned
+RetinaFace ResNet50,Gamma_CLAHE - Gamma,exploratory,0.3781943111189068,0.34068443193670633,-0.31323529647817383,1.0350787708639666,False,False,inconclusive,exploratory
+RetinaFace ResNet50,CLAHE - Gamma,exploratory,-4.789579771151203,0.43964419750409706,-5.654785777863958,-3.8987033610875903,True,False,distinguishable from zero,exploratory
+YuNet,Gamma_NLM - NLM_Gamma,planned,1.8345078472698728,0.3360030370355742,1.1828393665111172,2.5082317672358223,True,False,distinguishable from zero,planned
+YuNet,Gamma_CLAHE - CLAHE_Gamma,planned,2.774209838463035,0.4117197176293658,2.059097006571488,3.577848663627007,True,False,distinguishable from zero,planned
+YuNet,CLAHE_NLM - NLM_CLAHE,planned,-0.41201547817164286,0.1978394832345228,-0.7966138492072243,-0.02448961262977935,True,True,distinguishable from zero,planned
+YuNet,Gamma_CLAHE_NLM - NLM_Gamma_CLAHE,planned,3.4968286796260544,0.43683838484357956,2.5907659124557267,4.37240228797091,True,False,distinguishable from zero,planned
+YuNet,Gamma_CLAHE - Gamma,exploratory,-0.08931267562630185,0.4081665557510751,-0.9101641176846906,0.7161386577627945,False,True,equivalent within +/-1,exploratory
+YuNet,CLAHE - Gamma,exploratory,-6.568972811295193,0.49167012780363556,-7.599741122580289,-5.608557477694705,True,False,distinguishable from zero,exploratory
+RetinaFace ResNet50,NLM - Gamma,exploratory,-13.716426373439795,0.7375241425237121,-15.252699512088109,-12.380670022577386,True,False,distinguishable from zero,exploratory
+RetinaFace ResNet50,Gamma_NLM - Gamma,exploratory,-6.594439473927116,0.5264709478098606,-7.656117879835732,-5.617290260490598,True,False,distinguishable from zero,exploratory
+RetinaFace ResNet50,NLM_Gamma - Gamma,exploratory,-9.636610377546623,0.6098982925016028,-10.867276768528479,-8.504503592801287,True,False,distinguishable from zero,exploratory
+RetinaFace ResNet50,CLAHE_NLM - Gamma,exploratory,-12.251127593672473,0.6699487884537476,-13.644184381222942,-11.03565852909265,True,False,distinguishable from zero,exploratory
+RetinaFace ResNet50,NLM_CLAHE - Gamma,exploratory,-12.559615437002863,0.6565576142808065,-13.855357084850725,-11.279539730453537,True,False,distinguishable from zero,exploratory
+RetinaFace ResNet50,Gamma_CLAHE_NLM - Gamma,exploratory,-5.996197869713066,0.5082762075979447,-7.010771367112152,-5.063486564423857,True,False,distinguishable from zero,exploratory
+RetinaFace ResNet50,NLM_Gamma_CLAHE - Gamma,exploratory,-10.839693673351313,0.6629003155948502,-12.216728479969186,-9.46243867889872,True,False,distinguishable from zero,exploratory
+YuNet,NLM - Gamma,exploratory,-15.338063123360826,0.7805411989583755,-16.90031140985167,-13.886645166163634,True,False,distinguishable from zero,exploratory
+YuNet,Gamma_NLM - Gamma,exploratory,-7.500997234089099,0.5251148502220689,-8.550089309855625,-6.529790391078054,True,False,distinguishable from zero,exploratory
+YuNet,NLM_Gamma - Gamma,exploratory,-9.335505081358972,0.5870302593821278,-10.534489374725094,-8.195836038482998,True,False,distinguishable from zero,exploratory
+YuNet,CLAHE_NLM - Gamma,exploratory,-13.074704342661143,0.6774980130130142,-14.41978020775879,-11.757126260008633,True,False,distinguishable from zero,exploratory
+YuNet,NLM_CLAHE - Gamma,exploratory,-12.6626888644895,0.6654154026316622,-13.975917700196772,-11.316653440695832,True,False,distinguishable from zero,exploratory
+YuNet,Gamma_CLAHE_NLM - Gamma,exploratory,-5.911022596759982,0.4745972162167283,-6.861242160824417,-4.945093413999584,True,False,distinguishable from zero,exploratory
+YuNet,NLM_Gamma_CLAHE - Gamma,exploratory,-9.407851276386037,0.548066626607603,-10.516901280090462,-8.386790444053101,True,False,distinguishable from zero,exploratory

@@ -1,0 +1,1 @@
+Per-image AP bootstrap cache. Each NPZ stores image_ids in exact evaluation order, offsets into the flattened arrays, per-image scores sorted descending, TP labels as 1 and FP labels as 0, GT counts, IoU threshold, and detector output cap. Matching is performed within each image before bootstrap resampling. All 24 cached AP values were checked against the saved evaluator metrics.

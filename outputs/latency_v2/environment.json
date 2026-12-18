@@ -1,0 +1,15 @@
+{
+  "computer": "MacBook Air",
+  "chip": "Apple M5",
+  "memory": "16 GB",
+  "os": "macOS-26.6-arm64-arm-64bit",
+  "opencv_parallel_framework": "Parallel framework:            GCD",
+  "battery_power": "Now drawing from 'AC Power'\n -InternalBattery-0 (id=22937699)\t80%; AC attached; not charging present: true",
+  "low_power_mode_raw": "lowpowermode         0",
+  "low_power_mode_status": "off",
+  "python": "3.11.18",
+  "opencv": "5.1.0",
+  "numpy": "2.4.6",
+  "pandas": "3.1.2",
+  "torch": "2.15.0"
+}

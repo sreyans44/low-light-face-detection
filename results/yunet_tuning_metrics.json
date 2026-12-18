@@ -1,0 +1,7 @@
+{
+    "images": 100,
+    "ground_truth_faces": 808,
+    "predictions": 176880,
+    "iou_threshold": 0.5,
+    "ap50": 0.0966079193398647
+}

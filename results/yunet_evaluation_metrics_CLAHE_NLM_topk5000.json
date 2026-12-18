@@ -1,0 +1,1 @@
+{"detector": "YuNet", "pipeline": "CLAHE_NLM", "split": "evaluation", "images": 500, "ground_truth_faces": 4286, "predictions": 786538, "iou_threshold": 0.5, "ap50": 0.11652365660244268, "detector_parameters": {"confidence_threshold": 0.001, "nms_threshold": 0.3, "top_k": 5000}, "prediction_file": "yunet_evaluation_predictions_CLAHE_NLM_topk5000.json"}

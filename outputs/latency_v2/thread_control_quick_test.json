@@ -1,0 +1,61 @@
+{
+  "image_id": 3379,
+  "opencv_parallel_framework": "Parallel framework:            GCD",
+  "results": [
+    {
+      "configuration": "default",
+      "requested_call": "cv2.setNumThreads(-1) reset",
+      "opencv_threads_reported": 10,
+      "times_seconds": [
+        0.15979345800587907,
+        0.14672012499067932,
+        0.14480445795925334,
+        0.1483556669554673,
+        0.14595283404923975,
+        0.14892116602277383,
+        0.15371154196327552,
+        0.14923883299343288,
+        0.15035825001541525,
+        0.1503734999569133
+      ],
+      "median_seconds": 0.14907999950810336
+    },
+    {
+      "configuration": "sequential (setNumThreads(0))",
+      "requested_call": "cv2.setNumThreads(0)",
+      "opencv_threads_reported": 1,
+      "times_seconds": [
+        0.5938506660168059,
+        0.5331424999749288,
+        0.5302542499848641,
+        0.5276403750176542,
+        0.5284707499668002,
+        0.5272001249832101,
+        0.5292173339985311,
+        0.5290940830018371,
+        0.5292916669859551,
+        0.5276196249760687
+      ],
+      "median_seconds": 0.5291557085001841
+    }
+  ],
+  "sequential_clearly_slower_ratio": 3.549474847371605,
+  "sequential_interpretation": "sequential candidate",
+  "sequential_candidate_rule": "at least 3x the default median",
+  "nlm_estimate": {
+    "three_sequential_call_seconds": [
+      0.5287653330015019,
+      0.5278465829906054,
+      0.5300468750065193
+    ],
+    "three_call_mean_seconds": 0.5288862636662088,
+    "estimated_sequential_calls": 110,
+    "estimated_default_calls": 110,
+    "estimated_total_calls": 220,
+    "estimated_compute_minutes": 1.2429381491529057,
+    "scheduled_pause_minutes": 6.0,
+    "estimated_elapsed_minutes_including_pauses": 7.242938149152906
+  },
+  "completed_at": "2026-12-07T19:48:17+05:30",
+  "opencv_threads_after_restore": 10
+}

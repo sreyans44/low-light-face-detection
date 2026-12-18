@@ -1,0 +1,9 @@
+{
+  "comparisons": 120,
+  "maximum_absolute_count_difference": 0,
+  "maximum_absolute_score_difference_top10": 0.0,
+  "maximum_absolute_box_coordinate_difference_top10": 0.0,
+  "no_tolerance_assumed": true,
+  "elapsed_seconds": 42.85844545799773,
+  "completed_at": "2026-12-07T19:56:41+05:30"
+}

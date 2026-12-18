@@ -1,0 +1,1 @@
+{"detector": "YuNet", "pipeline": "NLM", "images": 20, "ground_truth_faces": 196, "predictions": 29719, "iou_threshold": 0.5, "ap50": 0.04206961639314236, "detector_parameters": {"confidence_threshold": 0.001, "nms_threshold": 0.3, "top_k": 5000}, "prediction_file": "yunet_tuning_predictions_NLM_topk5000.json"}

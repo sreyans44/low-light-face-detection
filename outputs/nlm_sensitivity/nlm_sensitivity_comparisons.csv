@@ -1,0 +1,35 @@
+detector,comparison,label_family,estimate_pp,bootstrap_se_pp,ci_low_pp,ci_high_pp,excludes_zero,inside_pm1,label
+RetinaFace ResNet50,NLM_h3 - Raw,"sensitivity analysis, exploratory",-1.1808120135176932,0.5403222552881705,-2.254545519642521,-0.23683314169034994,True,False,excludes zero
+RetinaFace ResNet50,Gamma_NLM_h3 - Raw,"sensitivity analysis, exploratory",6.935387691584616,1.5453137079092756,4.027779179616175,10.141483478284377,True,False,excludes zero
+RetinaFace ResNet50,NLM_Gamma_h3 - Raw,"sensitivity analysis, exploratory",6.713075287496756,1.564113736142616,3.781665210087223,9.820292290907132,True,False,excludes zero
+RetinaFace ResNet50,NLM_h5 - Raw,"sensitivity analysis, exploratory",-2.269737820602527,0.5768726823000638,-3.474613566867269,-1.266752964958207,True,False,excludes zero
+RetinaFace ResNet50,Gamma_NLM_h5 - Raw,"sensitivity analysis, exploratory",6.378528933146383,1.6229686310897264,3.3758791984067074,9.642011874957193,True,False,excludes zero
+RetinaFace ResNet50,NLM_Gamma_h5 - Raw,"sensitivity analysis, exploratory",3.3647233124827594,1.2448377664981682,0.9698656803201465,5.892717636772515,True,False,excludes zero
+RetinaFace ResNet50,NLM_h10 - Raw,"sensitivity analysis, exploratory",-7.6123821675218,1.1204313039658276,-9.815142553211283,-5.452367934137409,True,False,excludes zero
+RetinaFace ResNet50,Gamma_NLM_h10 - Raw,"sensitivity analysis, exploratory",2.7177594808106442,1.6264883440784177,-0.25184943667842447,6.116361319649818,False,False,inconclusive
+RetinaFace ResNet50,NLM_Gamma_h10 - Raw,"sensitivity analysis, exploratory",-1.9448939754379668,0.7867475031827343,-3.5434990253761334,-0.32191423335882463,True,False,excludes zero
+RetinaFace ResNet50,Gamma_NLM_h3 - NLM_Gamma_h3,"sensitivity analysis, exploratory",0.2223124040878599,0.6710738058637774,-1.072054424493341,1.6046587139968709,False,False,inconclusive
+RetinaFace ResNet50,Gamma_NLM_h5 - NLM_Gamma_h5,"sensitivity analysis, exploratory",3.0138056206636232,1.0922994771520327,1.073412625493711,5.331946937093132,True,False,excludes zero
+RetinaFace ResNet50,Gamma_NLM_h10 - NLM_Gamma_h10,"sensitivity analysis, exploratory",4.662653456248611,1.45579067048228,1.9502193626868283,7.619640317963339,True,False,excludes zero
+RetinaFace ResNet50,NLM_h3 - NLM_h10,"sensitivity analysis, exploratory",6.431570154004107,1.1083717631686303,4.35262626702017,8.634375744056575,True,False,excludes zero
+RetinaFace ResNet50,NLM_h5 - NLM_h10,"sensitivity analysis, exploratory",5.342644346919273,1.034727520220265,3.3038071054509,7.449106179765209,True,False,excludes zero
+RetinaFace ResNet50,Gamma_NLM_h3 - Gamma,"sensitivity analysis, exploratory",-1.0427527119754865,0.4680964060191209,-1.9475377692430702,-0.17495228266303733,True,False,excludes zero
+RetinaFace ResNet50,Gamma_NLM_h5 - Gamma,"sensitivity analysis, exploratory",-1.5996114704137199,0.6355950266561466,-2.8133102453202774,-0.3056843865587249,True,False,excludes zero
+RetinaFace ResNet50,Gamma_NLM_h10 - Gamma,"sensitivity analysis, exploratory",-5.260380922749458,1.0449662827398014,-7.278046036786946,-3.150601359712156,True,False,excludes zero
+YuNet,NLM_h3 - Raw,"sensitivity analysis, exploratory",-0.34674982622046047,0.32345356670475794,-0.9967941266055731,0.25459504044299297,False,True,inside +/-1
+YuNet,Gamma_NLM_h3 - Raw,"sensitivity analysis, exploratory",10.682832029220632,1.454090709344845,7.934737518350375,13.694774652273924,True,False,excludes zero
+YuNet,NLM_Gamma_h3 - Raw,"sensitivity analysis, exploratory",9.269540973113976,1.3889828426893998,6.650265206012211,12.085893661938796,True,False,excludes zero
+YuNet,NLM_h5 - Raw,"sensitivity analysis, exploratory",-1.2548494156933931,0.512108678709834,-2.3746094409266276,-0.36204150307239263,True,False,excludes zero
+YuNet,Gamma_NLM_h5 - Raw,"sensitivity analysis, exploratory",9.457513807708448,1.4688522138728357,6.510092526383241,12.380491779352889,True,False,excludes zero
+YuNet,NLM_Gamma_h5 - Raw,"sensitivity analysis, exploratory",7.75216776794797,1.3097593628051214,5.149013122283463,10.335757910915778,True,False,excludes zero
+YuNet,NLM_h10 - Raw,"sensitivity analysis, exploratory",-3.5269199336835144,0.9195659099901204,-5.502820299972366,-1.7940163788706887,True,False,excludes zero
+YuNet,Gamma_NLM_h10 - Raw,"sensitivity analysis, exploratory",4.176029629481349,1.332396181842107,1.5669132110116615,6.74009166269934,True,False,excludes zero
+YuNet,NLM_Gamma_h10 - Raw,"sensitivity analysis, exploratory",2.146370121973429,0.9610707729782518,0.26363237649266347,3.963876344519273,True,False,excludes zero
+YuNet,Gamma_NLM_h3 - NLM_Gamma_h3,"sensitivity analysis, exploratory",1.4132910561066554,0.4533785012087351,0.5570898315507418,2.2825100106237506,True,False,excludes zero
+YuNet,Gamma_NLM_h5 - NLM_Gamma_h5,"sensitivity analysis, exploratory",1.7053460397604776,0.6241363595295905,0.5461019807392347,2.960423250534078,True,False,excludes zero
+YuNet,Gamma_NLM_h10 - NLM_Gamma_h10,"sensitivity analysis, exploratory",2.0296595075079193,0.6847677685805439,0.7604872202391807,3.3449582792728343,True,False,excludes zero
+YuNet,NLM_h3 - NLM_h10,"sensitivity analysis, exploratory",3.180170107463054,0.8608838609711443,1.5774518461659155,5.035725087873725,True,False,excludes zero
+YuNet,NLM_h5 - NLM_h10,"sensitivity analysis, exploratory",2.2720705179901213,0.7598351395151003,0.8437602245200311,3.866360294690387,True,False,excludes zero
+YuNet,Gamma_NLM_h3 - Gamma,"sensitivity analysis, exploratory",-1.0821664634720785,0.3788276848461412,-1.8364828878979196,-0.34637634825929525,True,False,excludes zero
+YuNet,Gamma_NLM_h5 - Gamma,"sensitivity analysis, exploratory",-2.3074846849842623,0.6918952290408902,-3.7592894879597796,-0.991272348695581,True,False,excludes zero
+YuNet,Gamma_NLM_h10 - Gamma,"sensitivity analysis, exploratory",-7.588968863211362,1.1066222834831383,-9.76817040270696,-5.488533150531529,True,False,excludes zero

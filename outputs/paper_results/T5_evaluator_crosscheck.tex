@@ -1,0 +1,30 @@
+\begin{tabular}{llllllll}
+\toprule
+detector & pipeline & project\_ap50\_percent & project\_delta\_vs\_raw\_pp & coco\_ap50\_percent & coco\_delta\_vs\_raw\_pp & absolute\_ap\_gap\_pp & max\_detections \\
+\midrule
+RetinaFace ResNet50 & Raw & 27.50 & 0.00 & 27.72 & 0.00 & 0.22 & 10000 \\
+RetinaFace ResNet50 & Gamma & 34.24 & 6.74 & 34.38 & 6.66 & 0.14 & 10000 \\
+RetinaFace ResNet50 & CLAHE & 29.45 & 1.95 & 29.66 & 1.94 & 0.21 & 10000 \\
+RetinaFace ResNet50 & NLM & 20.52 & -6.98 & 20.80 & -6.92 & 0.28 & 10000 \\
+RetinaFace ResNet50 & Gamma\_NLM & 27.64 & 0.15 & 27.87 & 0.15 & 0.23 & 10000 \\
+RetinaFace ResNet50 & NLM\_Gamma & 24.60 & -2.90 & 24.85 & -2.87 & 0.25 & 10000 \\
+RetinaFace ResNet50 & CLAHE\_NLM & 21.99 & -5.51 & 22.27 & -5.45 & 0.28 & 10000 \\
+RetinaFace ResNet50 & NLM\_CLAHE & 21.68 & -5.82 & 21.95 & -5.77 & 0.27 & 10000 \\
+RetinaFace ResNet50 & CLAHE\_Gamma & 32.51 & 5.01 & 32.68 & 4.96 & 0.17 & 10000 \\
+RetinaFace ResNet50 & Gamma\_CLAHE & 34.62 & 7.12 & 34.79 & 7.07 & 0.17 & 10000 \\
+RetinaFace ResNet50 & Gamma\_CLAHE\_NLM & 28.24 & 0.74 & 28.46 & 0.74 & 0.22 & 10000 \\
+RetinaFace ResNet50 & NLM\_Gamma\_CLAHE & 23.40 & -4.10 & 23.65 & -4.07 & 0.25 & 10000 \\
+YuNet & Raw & 14.41 & 0.00 & 14.74 & 0.00 & 0.33 & 5000 \\
+YuNet & Gamma & 24.73 & 10.32 & 24.99 & 10.24 & 0.26 & 5000 \\
+YuNet & CLAHE & 18.16 & 3.75 & 18.50 & 3.76 & 0.34 & 5000 \\
+YuNet & NLM & 9.39 & -5.02 & 9.80 & -4.95 & 0.41 & 5000 \\
+YuNet & Gamma\_NLM & 17.23 & 2.82 & 17.55 & 2.81 & 0.33 & 5000 \\
+YuNet & NLM\_Gamma & 15.39 & 0.98 & 15.73 & 0.98 & 0.34 & 5000 \\
+YuNet & CLAHE\_NLM & 11.65 & -2.76 & 12.01 & -2.73 & 0.36 & 5000 \\
+YuNet & NLM\_CLAHE & 12.06 & -2.35 & 12.43 & -2.31 & 0.36 & 5000 \\
+YuNet & CLAHE\_Gamma & 21.86 & 7.45 & 22.14 & 7.40 & 0.28 & 5000 \\
+YuNet & Gamma\_CLAHE & 24.64 & 10.23 & 24.88 & 10.14 & 0.24 & 5000 \\
+YuNet & Gamma\_CLAHE\_NLM & 18.82 & 4.41 & 19.12 & 4.37 & 0.30 & 5000 \\
+YuNet & NLM\_Gamma\_CLAHE & 15.32 & 0.91 & 15.66 & 0.91 & 0.34 & 5000 \\
+\bottomrule
+\end{tabular}

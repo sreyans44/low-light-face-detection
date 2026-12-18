@@ -1,0 +1,21 @@
+Experiment freeze manifest
+Frozen date: 2026-12-07
+Project path: /Users/sreyans/lowlight
+Version control: no .git directory found; a full folder backup accompanies this manifest.
+Python: 3.11.18 (main, Oct 25 2026, 19:41:29) [Clang 21.0.0 (clang-2100.3.34.2)]
+Python executable: /Users/sreyans/lowlight/.venv/bin/python
+OpenCV: 5.1.0
+torch: 2.15.0
+NumPy: 2.4.6
+Platform: macOS-26.6-arm64-arm-64bit
+Hardware: MacBook Air (Mac17,3), Apple M5, 10 cores (4 performance + 6 efficiency), 16 GB memory.
+CUDA available: False
+torch CPU threads: 4
+Split creation seed (create_splits.py): 42
+Preprocessing benchmark seed (benchmark_preprocessing.py): 42
+Detector scripts use no random seed.
+Config file: project_config.py
+project_config.py SHA-256: 3d6dbc841739e6b7d1f79800f37ffdfbc4599650e7b23570853b21f8dbbc8d3d
+Tuning IDs: 100
+Evaluation IDs: 5900
+Held-out predictions: 500 IDs per detector across all 12 preprocessing pipelines.

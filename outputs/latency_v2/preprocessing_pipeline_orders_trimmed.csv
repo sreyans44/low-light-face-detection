@@ -1,0 +1,201 @@
+configuration,threads_requested,threads_actual_reported,session,repeat,image_id,pipeline_order
+default,default,10,1,1,3379,NLM|Gamma|Raw|CLAHE
+default,default,10,1,1,5299,Raw|CLAHE|NLM|Gamma
+default,default,10,1,1,1380,NLM|CLAHE|Gamma|Raw
+default,default,10,1,1,4135,NLM|CLAHE|Raw|Gamma
+default,default,10,1,1,3329,NLM|Gamma|CLAHE|Raw
+default,default,10,1,2,3379,NLM|Gamma|Raw|CLAHE
+default,default,10,1,2,5299,Gamma|CLAHE|NLM|Raw
+default,default,10,1,2,1380,Raw|CLAHE|NLM|Gamma
+default,default,10,1,2,4135,CLAHE|Raw|Gamma|NLM
+default,default,10,1,2,3329,Gamma|CLAHE|NLM|Raw
+default,default,10,1,3,3379,Raw|Gamma|NLM|CLAHE
+default,default,10,1,3,5299,Raw|Gamma|CLAHE|NLM
+default,default,10,1,3,1380,NLM|Gamma|Raw|CLAHE
+default,default,10,1,3,4135,Raw|NLM|CLAHE|Gamma
+default,default,10,1,3,3329,Raw|CLAHE|NLM|Gamma
+default,default,10,1,4,3379,Raw|Gamma|NLM|CLAHE
+default,default,10,1,4,5299,NLM|Raw|CLAHE|Gamma
+default,default,10,1,4,1380,NLM|Gamma|Raw|CLAHE
+default,default,10,1,4,4135,CLAHE|NLM|Gamma|Raw
+default,default,10,1,4,3329,Gamma|Raw|CLAHE|NLM
+default,default,10,1,5,3379,CLAHE|Raw|Gamma|NLM
+default,default,10,1,5,5299,Raw|CLAHE|NLM|Gamma
+default,default,10,1,5,1380,NLM|Gamma|CLAHE|Raw
+default,default,10,1,5,4135,NLM|CLAHE|Raw|Gamma
+default,default,10,1,5,3329,CLAHE|Raw|NLM|Gamma
+default,default,10,1,6,3379,Gamma|CLAHE|Raw|NLM
+default,default,10,1,6,5299,Gamma|Raw|NLM|CLAHE
+default,default,10,1,6,1380,CLAHE|Gamma|Raw|NLM
+default,default,10,1,6,4135,Gamma|Raw|CLAHE|NLM
+default,default,10,1,6,3329,Gamma|Raw|NLM|CLAHE
+default,default,10,1,7,3379,CLAHE|Gamma|Raw|NLM
+default,default,10,1,7,5299,CLAHE|Raw|NLM|Gamma
+default,default,10,1,7,1380,NLM|Raw|Gamma|CLAHE
+default,default,10,1,7,4135,NLM|Gamma|CLAHE|Raw
+default,default,10,1,7,3329,NLM|CLAHE|Gamma|Raw
+default,default,10,1,8,3379,CLAHE|Raw|NLM|Gamma
+default,default,10,1,8,5299,NLM|Gamma|CLAHE|Raw
+default,default,10,1,8,1380,CLAHE|NLM|Gamma|Raw
+default,default,10,1,8,4135,Raw|NLM|Gamma|CLAHE
+default,default,10,1,8,3329,NLM|Raw|Gamma|CLAHE
+default,default,10,1,9,3379,CLAHE|Raw|NLM|Gamma
+default,default,10,1,9,5299,Raw|NLM|Gamma|CLAHE
+default,default,10,1,9,1380,NLM|Gamma|Raw|CLAHE
+default,default,10,1,9,4135,CLAHE|NLM|Raw|Gamma
+default,default,10,1,9,3329,NLM|Gamma|CLAHE|Raw
+default,default,10,1,10,3379,Gamma|Raw|CLAHE|NLM
+default,default,10,1,10,5299,Gamma|NLM|CLAHE|Raw
+default,default,10,1,10,1380,CLAHE|Raw|NLM|Gamma
+default,default,10,1,10,4135,CLAHE|Gamma|Raw|NLM
+default,default,10,1,10,3329,Raw|CLAHE|Gamma|NLM
+default,default,10,2,1,3379,Gamma|NLM|Raw|CLAHE
+default,default,10,2,1,5299,Raw|Gamma|CLAHE|NLM
+default,default,10,2,1,1380,NLM|CLAHE|Gamma|Raw
+default,default,10,2,1,4135,NLM|Gamma|Raw|CLAHE
+default,default,10,2,1,3329,Gamma|CLAHE|Raw|NLM
+default,default,10,2,2,3379,Raw|NLM|Gamma|CLAHE
+default,default,10,2,2,5299,CLAHE|NLM|Gamma|Raw
+default,default,10,2,2,1380,Gamma|NLM|Raw|CLAHE
+default,default,10,2,2,4135,Gamma|Raw|CLAHE|NLM
+default,default,10,2,2,3329,NLM|Gamma|CLAHE|Raw
+default,default,10,2,3,3379,Raw|CLAHE|NLM|Gamma
+default,default,10,2,3,5299,Raw|NLM|Gamma|CLAHE
+default,default,10,2,3,1380,Gamma|Raw|CLAHE|NLM
+default,default,10,2,3,4135,CLAHE|Gamma|NLM|Raw
+default,default,10,2,3,3329,NLM|Raw|CLAHE|Gamma
+default,default,10,2,4,3379,CLAHE|Gamma|Raw|NLM
+default,default,10,2,4,5299,NLM|CLAHE|Gamma|Raw
+default,default,10,2,4,1380,CLAHE|Raw|Gamma|NLM
+default,default,10,2,4,4135,Raw|CLAHE|Gamma|NLM
+default,default,10,2,4,3329,NLM|Raw|CLAHE|Gamma
+default,default,10,2,5,3379,CLAHE|NLM|Gamma|Raw
+default,default,10,2,5,5299,CLAHE|NLM|Raw|Gamma
+default,default,10,2,5,1380,NLM|Gamma|CLAHE|Raw
+default,default,10,2,5,4135,NLM|Raw|CLAHE|Gamma
+default,default,10,2,5,3329,NLM|Gamma|CLAHE|Raw
+default,default,10,2,6,3379,NLM|Gamma|Raw|CLAHE
+default,default,10,2,6,5299,CLAHE|Gamma|Raw|NLM
+default,default,10,2,6,1380,Gamma|Raw|CLAHE|NLM
+default,default,10,2,6,4135,Raw|CLAHE|NLM|Gamma
+default,default,10,2,6,3329,NLM|CLAHE|Raw|Gamma
+default,default,10,2,7,3379,Gamma|NLM|CLAHE|Raw
+default,default,10,2,7,5299,Raw|CLAHE|Gamma|NLM
+default,default,10,2,7,1380,CLAHE|Gamma|NLM|Raw
+default,default,10,2,7,4135,CLAHE|NLM|Raw|Gamma
+default,default,10,2,7,3329,Gamma|CLAHE|NLM|Raw
+default,default,10,2,8,3379,Raw|Gamma|NLM|CLAHE
+default,default,10,2,8,5299,Raw|Gamma|NLM|CLAHE
+default,default,10,2,8,1380,CLAHE|Raw|Gamma|NLM
+default,default,10,2,8,4135,CLAHE|NLM|Raw|Gamma
+default,default,10,2,8,3329,Gamma|CLAHE|NLM|Raw
+default,default,10,2,9,3379,NLM|Gamma|Raw|CLAHE
+default,default,10,2,9,5299,Gamma|CLAHE|Raw|NLM
+default,default,10,2,9,1380,Gamma|Raw|NLM|CLAHE
+default,default,10,2,9,4135,Raw|Gamma|NLM|CLAHE
+default,default,10,2,9,3329,Gamma|CLAHE|Raw|NLM
+default,default,10,2,10,3379,Raw|CLAHE|NLM|Gamma
+default,default,10,2,10,5299,CLAHE|Raw|Gamma|NLM
+default,default,10,2,10,1380,NLM|Gamma|CLAHE|Raw
+default,default,10,2,10,4135,Gamma|NLM|CLAHE|Raw
+default,default,10,2,10,3329,NLM|Gamma|CLAHE|Raw
+sequential (setNumThreads(0)),setNumThreads(0),1,1,1,3379,NLM|CLAHE|Gamma|Raw
+sequential (setNumThreads(0)),setNumThreads(0),1,1,1,5299,CLAHE|NLM|Raw|Gamma
+sequential (setNumThreads(0)),setNumThreads(0),1,1,1,1380,Raw|CLAHE|Gamma|NLM
+sequential (setNumThreads(0)),setNumThreads(0),1,1,1,4135,NLM|CLAHE|Raw|Gamma
+sequential (setNumThreads(0)),setNumThreads(0),1,1,1,3329,CLAHE|NLM|Raw|Gamma
+sequential (setNumThreads(0)),setNumThreads(0),1,1,2,3379,Raw|CLAHE|NLM|Gamma
+sequential (setNumThreads(0)),setNumThreads(0),1,1,2,5299,Gamma|CLAHE|NLM|Raw
+sequential (setNumThreads(0)),setNumThreads(0),1,1,2,1380,Gamma|NLM|CLAHE|Raw
+sequential (setNumThreads(0)),setNumThreads(0),1,1,2,4135,Gamma|Raw|NLM|CLAHE
+sequential (setNumThreads(0)),setNumThreads(0),1,1,2,3329,CLAHE|NLM|Gamma|Raw
+sequential (setNumThreads(0)),setNumThreads(0),1,1,3,3379,NLM|CLAHE|Raw|Gamma
+sequential (setNumThreads(0)),setNumThreads(0),1,1,3,5299,CLAHE|NLM|Gamma|Raw
+sequential (setNumThreads(0)),setNumThreads(0),1,1,3,1380,CLAHE|Gamma|Raw|NLM
+sequential (setNumThreads(0)),setNumThreads(0),1,1,3,4135,NLM|CLAHE|Gamma|Raw
+sequential (setNumThreads(0)),setNumThreads(0),1,1,3,3329,Gamma|NLM|CLAHE|Raw
+sequential (setNumThreads(0)),setNumThreads(0),1,1,4,3379,Gamma|Raw|CLAHE|NLM
+sequential (setNumThreads(0)),setNumThreads(0),1,1,4,5299,CLAHE|NLM|Gamma|Raw
+sequential (setNumThreads(0)),setNumThreads(0),1,1,4,1380,Gamma|CLAHE|Raw|NLM
+sequential (setNumThreads(0)),setNumThreads(0),1,1,4,4135,CLAHE|NLM|Raw|Gamma
+sequential (setNumThreads(0)),setNumThreads(0),1,1,4,3329,Raw|NLM|Gamma|CLAHE
+sequential (setNumThreads(0)),setNumThreads(0),1,1,5,3379,Raw|CLAHE|NLM|Gamma
+sequential (setNumThreads(0)),setNumThreads(0),1,1,5,5299,CLAHE|NLM|Raw|Gamma
+sequential (setNumThreads(0)),setNumThreads(0),1,1,5,1380,NLM|Gamma|CLAHE|Raw
+sequential (setNumThreads(0)),setNumThreads(0),1,1,5,4135,Gamma|NLM|CLAHE|Raw
+sequential (setNumThreads(0)),setNumThreads(0),1,1,5,3329,Gamma|NLM|Raw|CLAHE
+sequential (setNumThreads(0)),setNumThreads(0),1,1,6,3379,Gamma|CLAHE|Raw|NLM
+sequential (setNumThreads(0)),setNumThreads(0),1,1,6,5299,NLM|Raw|Gamma|CLAHE
+sequential (setNumThreads(0)),setNumThreads(0),1,1,6,1380,CLAHE|Raw|NLM|Gamma
+sequential (setNumThreads(0)),setNumThreads(0),1,1,6,4135,Gamma|Raw|NLM|CLAHE
+sequential (setNumThreads(0)),setNumThreads(0),1,1,6,3329,Gamma|CLAHE|Raw|NLM
+sequential (setNumThreads(0)),setNumThreads(0),1,1,7,3379,Raw|CLAHE|Gamma|NLM
+sequential (setNumThreads(0)),setNumThreads(0),1,1,7,5299,CLAHE|Raw|Gamma|NLM
+sequential (setNumThreads(0)),setNumThreads(0),1,1,7,1380,Gamma|CLAHE|Raw|NLM
+sequential (setNumThreads(0)),setNumThreads(0),1,1,7,4135,Raw|CLAHE|Gamma|NLM
+sequential (setNumThreads(0)),setNumThreads(0),1,1,7,3329,Raw|NLM|CLAHE|Gamma
+sequential (setNumThreads(0)),setNumThreads(0),1,1,8,3379,NLM|Raw|CLAHE|Gamma
+sequential (setNumThreads(0)),setNumThreads(0),1,1,8,5299,NLM|CLAHE|Gamma|Raw
+sequential (setNumThreads(0)),setNumThreads(0),1,1,8,1380,Gamma|Raw|NLM|CLAHE
+sequential (setNumThreads(0)),setNumThreads(0),1,1,8,4135,CLAHE|NLM|Raw|Gamma
+sequential (setNumThreads(0)),setNumThreads(0),1,1,8,3329,Gamma|Raw|NLM|CLAHE
+sequential (setNumThreads(0)),setNumThreads(0),1,1,9,3379,CLAHE|Raw|Gamma|NLM
+sequential (setNumThreads(0)),setNumThreads(0),1,1,9,5299,CLAHE|NLM|Gamma|Raw
+sequential (setNumThreads(0)),setNumThreads(0),1,1,9,1380,CLAHE|Gamma|NLM|Raw
+sequential (setNumThreads(0)),setNumThreads(0),1,1,9,4135,Raw|CLAHE|Gamma|NLM
+sequential (setNumThreads(0)),setNumThreads(0),1,1,9,3329,Raw|NLM|Gamma|CLAHE
+sequential (setNumThreads(0)),setNumThreads(0),1,1,10,3379,CLAHE|Raw|Gamma|NLM
+sequential (setNumThreads(0)),setNumThreads(0),1,1,10,5299,CLAHE|Raw|Gamma|NLM
+sequential (setNumThreads(0)),setNumThreads(0),1,1,10,1380,NLM|Raw|Gamma|CLAHE
+sequential (setNumThreads(0)),setNumThreads(0),1,1,10,4135,CLAHE|Gamma|NLM|Raw
+sequential (setNumThreads(0)),setNumThreads(0),1,1,10,3329,CLAHE|Gamma|Raw|NLM
+sequential (setNumThreads(0)),setNumThreads(0),1,2,1,3379,NLM|Raw|CLAHE|Gamma
+sequential (setNumThreads(0)),setNumThreads(0),1,2,1,5299,Raw|Gamma|CLAHE|NLM
+sequential (setNumThreads(0)),setNumThreads(0),1,2,1,1380,Raw|NLM|CLAHE|Gamma
+sequential (setNumThreads(0)),setNumThreads(0),1,2,1,4135,NLM|Gamma|CLAHE|Raw
+sequential (setNumThreads(0)),setNumThreads(0),1,2,1,3329,Gamma|NLM|CLAHE|Raw
+sequential (setNumThreads(0)),setNumThreads(0),1,2,2,3379,NLM|CLAHE|Raw|Gamma
+sequential (setNumThreads(0)),setNumThreads(0),1,2,2,5299,Gamma|NLM|Raw|CLAHE
+sequential (setNumThreads(0)),setNumThreads(0),1,2,2,1380,Raw|NLM|CLAHE|Gamma
+sequential (setNumThreads(0)),setNumThreads(0),1,2,2,4135,CLAHE|Raw|Gamma|NLM
+sequential (setNumThreads(0)),setNumThreads(0),1,2,2,3329,NLM|CLAHE|Raw|Gamma
+sequential (setNumThreads(0)),setNumThreads(0),1,2,3,3379,NLM|CLAHE|Gamma|Raw
+sequential (setNumThreads(0)),setNumThreads(0),1,2,3,5299,Raw|Gamma|CLAHE|NLM
+sequential (setNumThreads(0)),setNumThreads(0),1,2,3,1380,NLM|Gamma|CLAHE|Raw
+sequential (setNumThreads(0)),setNumThreads(0),1,2,3,4135,Raw|Gamma|NLM|CLAHE
+sequential (setNumThreads(0)),setNumThreads(0),1,2,3,3329,CLAHE|NLM|Raw|Gamma
+sequential (setNumThreads(0)),setNumThreads(0),1,2,4,3379,Raw|Gamma|NLM|CLAHE
+sequential (setNumThreads(0)),setNumThreads(0),1,2,4,5299,Raw|Gamma|NLM|CLAHE
+sequential (setNumThreads(0)),setNumThreads(0),1,2,4,1380,CLAHE|NLM|Gamma|Raw
+sequential (setNumThreads(0)),setNumThreads(0),1,2,4,4135,Gamma|CLAHE|NLM|Raw
+sequential (setNumThreads(0)),setNumThreads(0),1,2,4,3329,CLAHE|Gamma|Raw|NLM
+sequential (setNumThreads(0)),setNumThreads(0),1,2,5,3379,CLAHE|Raw|Gamma|NLM
+sequential (setNumThreads(0)),setNumThreads(0),1,2,5,5299,NLM|CLAHE|Gamma|Raw
+sequential (setNumThreads(0)),setNumThreads(0),1,2,5,1380,Raw|NLM|CLAHE|Gamma
+sequential (setNumThreads(0)),setNumThreads(0),1,2,5,4135,CLAHE|Raw|NLM|Gamma
+sequential (setNumThreads(0)),setNumThreads(0),1,2,5,3329,Gamma|NLM|Raw|CLAHE
+sequential (setNumThreads(0)),setNumThreads(0),1,2,6,3379,Gamma|Raw|NLM|CLAHE
+sequential (setNumThreads(0)),setNumThreads(0),1,2,6,5299,Gamma|NLM|CLAHE|Raw
+sequential (setNumThreads(0)),setNumThreads(0),1,2,6,1380,CLAHE|Raw|Gamma|NLM
+sequential (setNumThreads(0)),setNumThreads(0),1,2,6,4135,Gamma|NLM|Raw|CLAHE
+sequential (setNumThreads(0)),setNumThreads(0),1,2,6,3329,Gamma|Raw|NLM|CLAHE
+sequential (setNumThreads(0)),setNumThreads(0),1,2,7,3379,Raw|NLM|CLAHE|Gamma
+sequential (setNumThreads(0)),setNumThreads(0),1,2,7,5299,Gamma|CLAHE|NLM|Raw
+sequential (setNumThreads(0)),setNumThreads(0),1,2,7,1380,Raw|CLAHE|NLM|Gamma
+sequential (setNumThreads(0)),setNumThreads(0),1,2,7,4135,CLAHE|NLM|Raw|Gamma
+sequential (setNumThreads(0)),setNumThreads(0),1,2,7,3329,CLAHE|NLM|Gamma|Raw
+sequential (setNumThreads(0)),setNumThreads(0),1,2,8,3379,CLAHE|Gamma|Raw|NLM
+sequential (setNumThreads(0)),setNumThreads(0),1,2,8,5299,CLAHE|NLM|Raw|Gamma
+sequential (setNumThreads(0)),setNumThreads(0),1,2,8,1380,NLM|CLAHE|Gamma|Raw
+sequential (setNumThreads(0)),setNumThreads(0),1,2,8,4135,NLM|Gamma|Raw|CLAHE
+sequential (setNumThreads(0)),setNumThreads(0),1,2,8,3329,CLAHE|Gamma|Raw|NLM
+sequential (setNumThreads(0)),setNumThreads(0),1,2,9,3379,NLM|Gamma|CLAHE|Raw
+sequential (setNumThreads(0)),setNumThreads(0),1,2,9,5299,NLM|Gamma|CLAHE|Raw
+sequential (setNumThreads(0)),setNumThreads(0),1,2,9,1380,CLAHE|Gamma|NLM|Raw
+sequential (setNumThreads(0)),setNumThreads(0),1,2,9,4135,Gamma|NLM|Raw|CLAHE
+sequential (setNumThreads(0)),setNumThreads(0),1,2,9,3329,NLM|Gamma|CLAHE|Raw
+sequential (setNumThreads(0)),setNumThreads(0),1,2,10,3379,NLM|Gamma|Raw|CLAHE
+sequential (setNumThreads(0)),setNumThreads(0),1,2,10,5299,CLAHE|NLM|Raw|Gamma
+sequential (setNumThreads(0)),setNumThreads(0),1,2,10,1380,CLAHE|NLM|Raw|Gamma
+sequential (setNumThreads(0)),setNumThreads(0),1,2,10,4135,Raw|NLM|Gamma|CLAHE
+sequential (setNumThreads(0)),setNumThreads(0),1,2,10,3329,CLAHE|NLM|Raw|Gamma

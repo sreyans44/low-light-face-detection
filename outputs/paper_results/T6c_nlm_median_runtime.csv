@@ -1,0 +1,4 @@
+h,median_nlm_runtime_ms,split,images,flag
+3,165.181,tuning,100,"exploratory, tuning split, 100 images"
+5,164.65,tuning,100,"exploratory, tuning split, 100 images"
+10,164.942,tuning,100,"exploratory, tuning split, 100 images"

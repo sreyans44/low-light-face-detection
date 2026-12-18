@@ -1,0 +1,1 @@
+{"detector": "YuNet", "pipeline": "CLAHE_Gamma", "images": 20, "ground_truth_faces": 196, "predictions": 41728, "iou_threshold": 0.5, "ap50": 0.21972720417542202, "detector_parameters": {"confidence_threshold": 0.001, "nms_threshold": 0.3, "top_k": 5000}, "prediction_file": "yunet_tuning_predictions_CLAHE_Gamma_topk5000.json"}

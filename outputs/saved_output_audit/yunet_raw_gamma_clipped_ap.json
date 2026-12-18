@@ -1,0 +1,20 @@
+[
+  {
+    "pipeline": "Raw",
+    "original_ap50": 0.14410477223851748,
+    "clipped_ap50": 0.1447540324050894,
+    "delta_pp": 0.06492601665719355,
+    "boxes_clipped": 46193,
+    "fully_outside_or_invalid_dropped": 13712,
+    "detections_after_clipping": 804301
+  },
+  {
+    "pipeline": "Gamma",
+    "original_ap50": 0.2472707000290541,
+    "clipped_ap50": 0.2475022897747537,
+    "delta_pp": 0.023158974569958968,
+    "boxes_clipped": 44467,
+    "fully_outside_or_invalid_dropped": 15590,
+    "detections_after_clipping": 905409
+  }
+]

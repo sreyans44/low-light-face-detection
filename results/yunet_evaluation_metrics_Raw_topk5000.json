@@ -1,0 +1,1 @@
+{"detector": "YuNet", "pipeline": "Raw", "split": "evaluation", "images": 500, "ground_truth_faces": 4286, "predictions": 818013, "iou_threshold": 0.5, "ap50": 0.14410477223851748, "detector_parameters": {"confidence_threshold": 0.001, "nms_threshold": 0.3, "top_k": 5000}, "prediction_file": "yunet_evaluation_predictions_Raw_topk5000.json"}

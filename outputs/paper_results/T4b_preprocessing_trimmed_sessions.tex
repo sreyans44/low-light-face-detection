@@ -1,0 +1,22 @@
+\begin{tabular}{llllllllll}
+\toprule
+pipeline & configuration & session & n & median\_ms & mean\_ms & std\_ms & p5\_ms & p95\_ms & coefficient\_of\_variation \\
+\midrule
+Raw & default & 1 & 50 & 0.052 & 0.054 & 0.010 & 0.044 & 0.077 & 0.183 \\
+Gamma & default & 1 & 50 & 0.118 & 0.118 & 0.008 & 0.106 & 0.127 & 0.064 \\
+CLAHE & default & 1 & 50 & 1.180 & 1.200 & 0.127 & 1.096 & 1.524 & 0.106 \\
+NLM & default & 1 & 50 & 150.597 & 151.567 & 6.468 & 147.768 & 154.571 & 0.043 \\
+Raw & default & 2 & 50 & 0.053 & 0.054 & 0.006 & 0.045 & 0.063 & 0.116 \\
+Gamma & default & 2 & 50 & 0.116 & 0.116 & 0.009 & 0.103 & 0.131 & 0.081 \\
+CLAHE & default & 2 & 50 & 1.173 & 1.177 & 0.080 & 1.102 & 1.267 & 0.068 \\
+NLM & default & 2 & 50 & 150.661 & 150.811 & 3.148 & 145.696 & 156.390 & 0.021 \\
+Raw & sequential (setNumThreads(0)) & 1 & 50 & 0.042 & 0.042 & 0.008 & 0.031 & 0.055 & 0.201 \\
+Gamma & sequential (setNumThreads(0)) & 1 & 50 & 0.232 & 0.231 & 0.010 & 0.213 & 0.249 & 0.043 \\
+CLAHE & sequential (setNumThreads(0)) & 1 & 50 & 4.645 & 4.636 & 0.311 & 4.240 & 5.043 & 0.067 \\
+NLM & sequential (setNumThreads(0)) & 1 & 50 & 529.231 & 530.097 & 4.554 & 527.637 & 532.853 & 0.009 \\
+Raw & sequential (setNumThreads(0)) & 2 & 50 & 0.043 & 0.043 & 0.008 & 0.032 & 0.055 & 0.181 \\
+Gamma & sequential (setNumThreads(0)) & 2 & 50 & 0.232 & 0.231 & 0.011 & 0.213 & 0.250 & 0.050 \\
+CLAHE & sequential (setNumThreads(0)) & 2 & 50 & 4.581 & 4.588 & 0.291 & 4.192 & 4.995 & 0.063 \\
+NLM & sequential (setNumThreads(0)) & 2 & 50 & 528.894 & 528.932 & 0.821 & 527.908 & 530.056 & 0.002 \\
+\bottomrule
+\end{tabular}

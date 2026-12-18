@@ -1,0 +1,3481 @@
+{
+  "dataset": {
+    "evaluation_ids_total": 5900,
+    "main_evaluation_images": 500,
+    "tuning_images": 100,
+    "source_files": [
+      "data/evaluation_ids.json",
+      "data/tuning_ids.json",
+      "experiment_freeze.txt"
+    ]
+  },
+  "project_context": {
+    "hardware": "MacBook Air",
+    "chip": "Apple M5",
+    "memory": "16 GB",
+    "os": "macOS-26.6-arm64-arm-64bit",
+    "python": "3.11.18",
+    "opencv": "5.1.0",
+    "numpy": "2.4.6",
+    "pandas": "3.1.2",
+    "torch": "2.15.0",
+    "source_files": [
+      "outputs/latency_v2/environment.json",
+      "environment.txt"
+    ]
+  },
+  "bootstrap": {
+    "resamples": 1000,
+    "seed": 42,
+    "unit_weight_max_abs_ap_error_fraction": 0.0,
+    "bootstrap_comparison_file_consistent": true,
+    "source_files": [
+      "outputs/bootstrap/bootstrap_ap_distributions.npz",
+      "outputs/bootstrap/bootstrap_results.csv",
+      "outputs/saved_output_audit/bootstrap_cache/index.json"
+    ]
+  },
+  "saved_detection_comparison": {
+    "comparisons": 120,
+    "maximum_absolute_count_difference": 0,
+    "maximum_absolute_score_difference_top10": 0.0,
+    "maximum_absolute_box_coordinate_difference_top10": 0.0,
+    "no_tolerance_assumed": true,
+    "elapsed_seconds": 42.85844545799773,
+    "completed_at": "2026-12-07T19:56:41+05:30",
+    "source_files": [
+      "outputs/latency_v2/saved_detection_comparison_summary.json",
+      "outputs/latency_v2/saved_detection_comparison.csv"
+    ]
+  },
+  "thread_control": {
+    "backend": "Parallel framework:            GCD",
+    "sequential_configuration": "sequential (setNumThreads(0))",
+    "sequential_candidate_speed_ratio": 3.549474847371605,
+    "source_files": [
+      "outputs/latency_v2/thread_control_quick_test.json",
+      "outputs/latency_v2/README.txt"
+    ]
+  },
+  "yunet_box_diagnostics_aggregate": {
+    "image_width": 1080,
+    "image_height": 720,
+    "large_threshold_fraction": 0.25,
+    "aggregate": {
+      "out_of_bounds": {
+        "count": 718659,
+        "mean": 0.005000259373644221,
+        "median": 0.002314730081707239,
+        "p90": 0.009147686697542672,
+        "max": 0.8646202087402344
+      },
+      "large": {
+        "count": 10504,
+        "mean": 0.040727488412397206,
+        "median": 0.03640522435307503,
+        "p90": 0.07278562709689144,
+        "max": 0.2678419053554535
+      },
+      "union": {
+        "count": 718841,
+        "mean": 0.005009168858721697,
+        "median": 0.002315385267138481,
+        "p90": 0.009164384566247463,
+        "max": 0.8646202087402344
+      }
+    },
+    "source_files": [
+      "outputs/saved_output_audit/yunet_box_diagnostics.json"
+    ]
+  },
+  "ap_by_condition": {
+    "RetinaFace ResNet50:Raw": {
+      "ap50_percent": 27.498281663183583,
+      "ci_low_percent": 25.459798084600685,
+      "ci_high_percent": 29.61815149634359,
+      "source_files": [
+        "results/retinaface_evaluation_metrics_Raw.json",
+        "outputs/bootstrap/ap_with_intervals.csv"
+      ]
+    },
+    "RetinaFace ResNet50:Gamma": {
+      "ap50_percent": 34.23807962154817,
+      "ci_low_percent": 32.34215739768433,
+      "ci_high_percent": 36.41683744792967,
+      "source_files": [
+        "results/retinaface_evaluation_metrics_Gamma.json",
+        "outputs/bootstrap/ap_with_intervals.csv"
+      ]
+    },
+    "RetinaFace ResNet50:CLAHE": {
+      "ap50_percent": 29.448499850396963,
+      "ci_low_percent": 27.3900818379427,
+      "ci_high_percent": 31.556547119015903,
+      "source_files": [
+        "results/retinaface_evaluation_metrics_CLAHE.json",
+        "outputs/bootstrap/ap_with_intervals.csv"
+      ]
+    },
+    "RetinaFace ResNet50:NLM": {
+      "ap50_percent": 20.52165324810837,
+      "ci_low_percent": 18.571501177067496,
+      "ci_high_percent": 22.554652051583925,
+      "source_files": [
+        "results/retinaface_evaluation_metrics_NLM.json",
+        "outputs/bootstrap/ap_with_intervals.csv"
+      ]
+    },
+    "RetinaFace ResNet50:Gamma_NLM": {
+      "ap50_percent": 27.643640147621053,
+      "ci_low_percent": 25.75395025919404,
+      "ci_high_percent": 29.569796356432338,
+      "source_files": [
+        "results/retinaface_evaluation_metrics_Gamma_NLM.json",
+        "outputs/bootstrap/ap_with_intervals.csv"
+      ]
+    },
+    "RetinaFace ResNet50:NLM_Gamma": {
+      "ap50_percent": 24.601469244001546,
+      "ci_low_percent": 22.607363386578218,
+      "ci_high_percent": 26.70176703878177,
+      "source_files": [
+        "results/retinaface_evaluation_metrics_NLM_Gamma.json",
+        "outputs/bootstrap/ap_with_intervals.csv"
+      ]
+    },
+    "RetinaFace ResNet50:CLAHE_NLM": {
+      "ap50_percent": 21.986952027875695,
+      "ci_low_percent": 20.099228855268727,
+      "ci_high_percent": 23.974198931728875,
+      "source_files": [
+        "results/retinaface_evaluation_metrics_CLAHE_NLM.json",
+        "outputs/bootstrap/ap_with_intervals.csv"
+      ]
+    },
+    "RetinaFace ResNet50:NLM_CLAHE": {
+      "ap50_percent": 21.678464184545305,
+      "ci_low_percent": 19.82642206379251,
+      "ci_high_percent": 23.757448889257358,
+      "source_files": [
+        "results/retinaface_evaluation_metrics_NLM_CLAHE.json",
+        "outputs/bootstrap/ap_with_intervals.csv"
+      ]
+    },
+    "RetinaFace ResNet50:CLAHE_Gamma": {
+      "ap50_percent": 32.507738694099565,
+      "ci_low_percent": 30.483017120380804,
+      "ci_high_percent": 34.65612542602586,
+      "source_files": [
+        "results/retinaface_evaluation_metrics_CLAHE_Gamma.json",
+        "outputs/bootstrap/ap_with_intervals.csv"
+      ]
+    },
+    "RetinaFace ResNet50:Gamma_CLAHE": {
+      "ap50_percent": 34.61627393266708,
+      "ci_low_percent": 32.72124723560919,
+      "ci_high_percent": 36.63861277161808,
+      "source_files": [
+        "results/retinaface_evaluation_metrics_Gamma_CLAHE.json",
+        "outputs/bootstrap/ap_with_intervals.csv"
+      ]
+    },
+    "RetinaFace ResNet50:Gamma_CLAHE_NLM": {
+      "ap50_percent": 28.241881751835102,
+      "ci_low_percent": 26.427121790465893,
+      "ci_high_percent": 30.152295028217413,
+      "source_files": [
+        "results/retinaface_evaluation_metrics_Gamma_CLAHE_NLM.json",
+        "outputs/bootstrap/ap_with_intervals.csv"
+      ]
+    },
+    "RetinaFace ResNet50:NLM_Gamma_CLAHE": {
+      "ap50_percent": 23.398385948196854,
+      "ci_low_percent": 21.49453472501642,
+      "ci_high_percent": 25.47110108626273,
+      "source_files": [
+        "results/retinaface_evaluation_metrics_NLM_Gamma_CLAHE.json",
+        "outputs/bootstrap/ap_with_intervals.csv"
+      ]
+    },
+    "YuNet:Raw": {
+      "ap50_percent": 14.410477223851748,
+      "ci_low_percent": 12.533370756685104,
+      "ci_high_percent": 16.35912653539144,
+      "source_files": [
+        "results/yunet_evaluation_metrics_Raw_topk5000.json",
+        "outputs/bootstrap/ap_with_intervals.csv"
+      ]
+    },
+    "YuNet:Gamma": {
+      "ap50_percent": 24.72707000290541,
+      "ci_low_percent": 22.566634765329347,
+      "ci_high_percent": 26.78961296253933,
+      "source_files": [
+        "results/yunet_evaluation_metrics_Gamma_topk5000.json",
+        "outputs/bootstrap/ap_with_intervals.csv"
+      ]
+    },
+    "YuNet:CLAHE": {
+      "ap50_percent": 18.158097191610217,
+      "ci_low_percent": 16.30876887903897,
+      "ci_high_percent": 20.05279136591641,
+      "source_files": [
+        "results/yunet_evaluation_metrics_CLAHE_topk5000.json",
+        "outputs/bootstrap/ap_with_intervals.csv"
+      ]
+    },
+    "YuNet:NLM": {
+      "ap50_percent": 9.389006879544585,
+      "ci_low_percent": 7.824234072976686,
+      "ci_high_percent": 10.98718458640266,
+      "source_files": [
+        "results/yunet_evaluation_metrics_NLM_topk5000.json",
+        "outputs/bootstrap/ap_with_intervals.csv"
+      ]
+    },
+    "YuNet:Gamma_NLM": {
+      "ap50_percent": 17.226072768816312,
+      "ci_low_percent": 15.474253322263513,
+      "ci_high_percent": 18.957732415475686,
+      "source_files": [
+        "results/yunet_evaluation_metrics_Gamma_NLM_topk5000.json",
+        "outputs/bootstrap/ap_with_intervals.csv"
+      ]
+    },
+    "YuNet:NLM_Gamma": {
+      "ap50_percent": 15.391564921546438,
+      "ci_low_percent": 13.5336393720899,
+      "ci_high_percent": 17.137490924250717,
+      "source_files": [
+        "results/yunet_evaluation_metrics_NLM_Gamma_topk5000.json",
+        "outputs/bootstrap/ap_with_intervals.csv"
+      ]
+    },
+    "YuNet:CLAHE_NLM": {
+      "ap50_percent": 11.652365660244268,
+      "ci_low_percent": 10.000740217623925,
+      "ci_high_percent": 13.29282925714133,
+      "source_files": [
+        "results/yunet_evaluation_metrics_CLAHE_NLM_topk5000.json",
+        "outputs/bootstrap/ap_with_intervals.csv"
+      ]
+    },
+    "YuNet:NLM_CLAHE": {
+      "ap50_percent": 12.06438113841591,
+      "ci_low_percent": 10.328866554113613,
+      "ci_high_percent": 13.760886933117295,
+      "source_files": [
+        "results/yunet_evaluation_metrics_NLM_CLAHE_topk5000.json",
+        "outputs/bootstrap/ap_with_intervals.csv"
+      ]
+    },
+    "YuNet:CLAHE_Gamma": {
+      "ap50_percent": 21.863547488816074,
+      "ci_low_percent": 19.927591959448417,
+      "ci_high_percent": 23.903487577470894,
+      "source_files": [
+        "results/yunet_evaluation_metrics_CLAHE_Gamma_topk5000.json",
+        "outputs/bootstrap/ap_with_intervals.csv"
+      ]
+    },
+    "YuNet:Gamma_CLAHE": {
+      "ap50_percent": 24.637757327279107,
+      "ci_low_percent": 22.663889402843512,
+      "ci_high_percent": 26.640015048705358,
+      "source_files": [
+        "results/yunet_evaluation_metrics_Gamma_CLAHE_topk5000.json",
+        "outputs/bootstrap/ap_with_intervals.csv"
+      ]
+    },
+    "YuNet:Gamma_CLAHE_NLM": {
+      "ap50_percent": 18.81604740614543,
+      "ci_low_percent": 17.102179788322548,
+      "ci_high_percent": 20.650059529848384,
+      "source_files": [
+        "results/yunet_evaluation_metrics_Gamma_CLAHE_NLM_topk5000.json",
+        "outputs/bootstrap/ap_with_intervals.csv"
+      ]
+    },
+    "YuNet:NLM_Gamma_CLAHE": {
+      "ap50_percent": 15.319218726519374,
+      "ci_low_percent": 13.500290654188703,
+      "ci_high_percent": 17.078718689724678,
+      "source_files": [
+        "results/yunet_evaluation_metrics_NLM_Gamma_CLAHE_topk5000.json",
+        "outputs/bootstrap/ap_with_intervals.csv"
+      ]
+    }
+  },
+  "main_comparisons": {
+    "RetinaFace ResNet50:Gamma - Raw": {
+      "family": "planned",
+      "estimate_pp": 6.739797958364585,
+      "se_pp": 0.5744007058807513,
+      "ci_low_pp": 5.678464123100415,
+      "ci_high_pp": 7.933957827221777,
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "results/retinaface_evaluation_metrics_Gamma.json"
+      ]
+    },
+    "RetinaFace ResNet50:CLAHE - Raw": {
+      "family": "planned",
+      "estimate_pp": 1.9502181872133817,
+      "se_pp": 0.3716897692990046,
+      "ci_low_pp": 1.2648002786843995,
+      "ci_high_pp": 2.6774482197537517,
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "results/retinaface_evaluation_metrics_CLAHE.json"
+      ]
+    },
+    "RetinaFace ResNet50:NLM - Raw": {
+      "family": "planned",
+      "estimate_pp": -6.976628415075209,
+      "se_pp": 0.46607696400737136,
+      "ci_low_pp": -7.909874484706688,
+      "ci_high_pp": -6.1114423899082375,
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "results/retinaface_evaluation_metrics_NLM.json"
+      ]
+    },
+    "RetinaFace ResNet50:Gamma_NLM - Raw": {
+      "family": "planned",
+      "estimate_pp": 0.1453584844374689,
+      "se_pp": 0.6416538518608566,
+      "ci_low_pp": -1.0621313405458328,
+      "ci_high_pp": 1.4595132357100897,
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "results/retinaface_evaluation_metrics_Gamma_NLM.json"
+      ]
+    },
+    "RetinaFace ResNet50:NLM_Gamma - Raw": {
+      "family": "planned",
+      "estimate_pp": -2.8968124191820377,
+      "se_pp": 0.4374294076847281,
+      "ci_low_pp": -3.7908929068858632,
+      "ci_high_pp": -2.05372049762856,
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "results/retinaface_evaluation_metrics_NLM_Gamma.json"
+      ]
+    },
+    "RetinaFace ResNet50:CLAHE_NLM - Raw": {
+      "family": "planned",
+      "estimate_pp": -5.511329635307888,
+      "se_pp": 0.4767266610696038,
+      "ci_low_pp": -6.4692297971513435,
+      "ci_high_pp": -4.5953861806330725,
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "results/retinaface_evaluation_metrics_CLAHE_NLM.json"
+      ]
+    },
+    "RetinaFace ResNet50:NLM_CLAHE - Raw": {
+      "family": "planned",
+      "estimate_pp": -5.819817478638278,
+      "se_pp": 0.4453870210298098,
+      "ci_low_pp": -6.751486422863203,
+      "ci_high_pp": -4.981229003624536,
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "results/retinaface_evaluation_metrics_NLM_CLAHE.json"
+      ]
+    },
+    "RetinaFace ResNet50:CLAHE_Gamma - Raw": {
+      "family": "planned",
+      "estimate_pp": 5.009457030915981,
+      "se_pp": 0.514568499710773,
+      "ci_low_pp": 4.043931988178942,
+      "ci_high_pp": 6.048268697187699,
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "results/retinaface_evaluation_metrics_CLAHE_Gamma.json"
+      ]
+    },
+    "RetinaFace ResNet50:Gamma_CLAHE - Raw": {
+      "family": "planned",
+      "estimate_pp": 7.117992269483492,
+      "se_pp": 0.6680630182337326,
+      "ci_low_pp": 5.862164388649966,
+      "ci_high_pp": 8.481260634486818,
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "results/retinaface_evaluation_metrics_Gamma_CLAHE.json"
+      ]
+    },
+    "RetinaFace ResNet50:Gamma_CLAHE_NLM - Raw": {
+      "family": "planned",
+      "estimate_pp": 0.7436000886515193,
+      "se_pp": 0.6177937323701793,
+      "ci_low_pp": -0.48829498071125493,
+      "ci_high_pp": 1.9409651757004613,
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "results/retinaface_evaluation_metrics_Gamma_CLAHE_NLM.json"
+      ]
+    },
+    "RetinaFace ResNet50:NLM_Gamma_CLAHE - Raw": {
+      "family": "planned",
+      "estimate_pp": -4.099895714986729,
+      "se_pp": 0.5000544992242526,
+      "ci_low_pp": -5.175511020887405,
+      "ci_high_pp": -3.158887674688602,
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "results/retinaface_evaluation_metrics_NLM_Gamma_CLAHE.json"
+      ]
+    },
+    "RetinaFace ResNet50:Gamma_NLM - NLM_Gamma": {
+      "family": "planned",
+      "estimate_pp": 3.042170903619507,
+      "se_pp": 0.5205386636695759,
+      "ci_low_pp": 2.1317020682017045,
+      "ci_high_pp": 4.11862067474297,
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "results/retinaface_evaluation_metrics_Gamma_NLM.json"
+      ]
+    },
+    "RetinaFace ResNet50:Gamma_CLAHE - CLAHE_Gamma": {
+      "family": "planned",
+      "estimate_pp": 2.1085352385675105,
+      "se_pp": 0.40281506197437666,
+      "ci_low_pp": 1.3475731861602527,
+      "ci_high_pp": 2.924355328245029,
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "results/retinaface_evaluation_metrics_Gamma_CLAHE.json"
+      ]
+    },
+    "RetinaFace ResNet50:CLAHE_NLM - NLM_CLAHE": {
+      "family": "planned",
+      "estimate_pp": 0.3084878433303906,
+      "se_pp": 0.30264548040253964,
+      "ci_low_pp": -0.2529439574419729,
+      "ci_high_pp": 0.9099470385437806,
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "results/retinaface_evaluation_metrics_CLAHE_NLM.json"
+      ]
+    },
+    "RetinaFace ResNet50:Gamma_CLAHE_NLM - NLM_Gamma_CLAHE": {
+      "family": "planned",
+      "estimate_pp": 4.843495803638248,
+      "se_pp": 0.5240325435576105,
+      "ci_low_pp": 3.844229704755306,
+      "ci_high_pp": 5.897172102447049,
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "results/retinaface_evaluation_metrics_Gamma_CLAHE_NLM.json"
+      ]
+    },
+    "RetinaFace ResNet50:Gamma_CLAHE - Gamma": {
+      "family": "exploratory",
+      "estimate_pp": 0.3781943111189068,
+      "se_pp": 0.34068443193670633,
+      "ci_low_pp": -0.31323529647817383,
+      "ci_high_pp": 1.0350787708639666,
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "results/retinaface_evaluation_metrics_Gamma_CLAHE.json"
+      ]
+    },
+    "RetinaFace ResNet50:CLAHE - Gamma": {
+      "family": "exploratory",
+      "estimate_pp": -4.789579771151203,
+      "se_pp": 0.43964419750409706,
+      "ci_low_pp": -5.654785777863958,
+      "ci_high_pp": -3.8987033610875903,
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "results/retinaface_evaluation_metrics_CLAHE.json"
+      ]
+    },
+    "YuNet:Gamma - Raw": {
+      "family": "planned",
+      "estimate_pp": 10.316592779053662,
+      "se_pp": 0.7137771286244362,
+      "ci_low_pp": 8.958371683856608,
+      "ci_high_pp": 11.728757534101417,
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "results/yunet_evaluation_metrics_Gamma_topk5000.json"
+      ]
+    },
+    "YuNet:CLAHE - Raw": {
+      "family": "planned",
+      "estimate_pp": 3.74761996775847,
+      "se_pp": 0.4091275774837281,
+      "ci_low_pp": 2.9472769709431677,
+      "ci_high_pp": 4.537766231900804,
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "results/yunet_evaluation_metrics_CLAHE_topk5000.json"
+      ]
+    },
+    "YuNet:NLM - Raw": {
+      "family": "planned",
+      "estimate_pp": -5.021470344307163,
+      "se_pp": 0.41515346664509883,
+      "ci_low_pp": -5.873073384376535,
+      "ci_high_pp": -4.249695879111023,
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "results/yunet_evaluation_metrics_NLM_topk5000.json"
+      ]
+    },
+    "YuNet:Gamma_NLM - Raw": {
+      "family": "planned",
+      "estimate_pp": 2.8155955449645638,
+      "se_pp": 0.6127026571621623,
+      "ci_low_pp": 1.5162063234859366,
+      "ci_high_pp": 4.045799555644002,
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "results/yunet_evaluation_metrics_Gamma_NLM_topk5000.json"
+      ]
+    },
+    "YuNet:NLM_Gamma - Raw": {
+      "family": "planned",
+      "estimate_pp": 0.9810876976946908,
+      "se_pp": 0.5412203721709086,
+      "ci_low_pp": -0.1611141261859811,
+      "ci_high_pp": 1.9698700015205128,
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "results/yunet_evaluation_metrics_NLM_Gamma_topk5000.json"
+      ]
+    },
+    "YuNet:CLAHE_NLM - Raw": {
+      "family": "planned",
+      "estimate_pp": -2.7581115636074793,
+      "se_pp": 0.43384789718499955,
+      "ci_low_pp": -3.5955177319873783,
+      "ci_high_pp": -1.8977585905640966,
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "results/yunet_evaluation_metrics_CLAHE_NLM_topk5000.json"
+      ]
+    },
+    "YuNet:NLM_CLAHE - Raw": {
+      "family": "planned",
+      "estimate_pp": -2.3460960854358364,
+      "se_pp": 0.4330951374540024,
+      "ci_low_pp": -3.181332297689486,
+      "ci_high_pp": -1.4881398388817608,
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "results/yunet_evaluation_metrics_NLM_CLAHE_topk5000.json"
+      ]
+    },
+    "YuNet:CLAHE_Gamma - Raw": {
+      "family": "planned",
+      "estimate_pp": 7.453070264964326,
+      "se_pp": 0.627519593131778,
+      "ci_low_pp": 6.264950447917664,
+      "ci_high_pp": 8.689650594173063,
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "results/yunet_evaluation_metrics_CLAHE_Gamma_topk5000.json"
+      ]
+    },
+    "YuNet:Gamma_CLAHE - Raw": {
+      "family": "planned",
+      "estimate_pp": 10.227280103427361,
+      "se_pp": 0.7439430930855593,
+      "ci_low_pp": 8.72253093088525,
+      "ci_high_pp": 11.633523848714061,
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "results/yunet_evaluation_metrics_Gamma_CLAHE_topk5000.json"
+      ]
+    },
+    "YuNet:Gamma_CLAHE_NLM - Raw": {
+      "family": "planned",
+      "estimate_pp": 4.405570182293681,
+      "se_pp": 0.7277102122149437,
+      "ci_low_pp": 3.00441105885783,
+      "ci_high_pp": 5.871905440794268,
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "results/yunet_evaluation_metrics_Gamma_CLAHE_NLM_topk5000.json"
+      ]
+    },
+    "YuNet:NLM_Gamma_CLAHE - Raw": {
+      "family": "planned",
+      "estimate_pp": 0.908741502667626,
+      "se_pp": 0.5654577695410993,
+      "ci_low_pp": -0.22409703553648455,
+      "ci_high_pp": 1.95565962949644,
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "results/yunet_evaluation_metrics_NLM_Gamma_CLAHE_topk5000.json"
+      ]
+    },
+    "YuNet:Gamma_NLM - NLM_Gamma": {
+      "family": "planned",
+      "estimate_pp": 1.8345078472698728,
+      "se_pp": 0.3360030370355742,
+      "ci_low_pp": 1.1828393665111172,
+      "ci_high_pp": 2.5082317672358223,
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "results/yunet_evaluation_metrics_Gamma_NLM_topk5000.json"
+      ]
+    },
+    "YuNet:Gamma_CLAHE - CLAHE_Gamma": {
+      "family": "planned",
+      "estimate_pp": 2.774209838463035,
+      "se_pp": 0.4117197176293658,
+      "ci_low_pp": 2.059097006571488,
+      "ci_high_pp": 3.577848663627007,
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "results/yunet_evaluation_metrics_Gamma_CLAHE_topk5000.json"
+      ]
+    },
+    "YuNet:CLAHE_NLM - NLM_CLAHE": {
+      "family": "planned",
+      "estimate_pp": -0.41201547817164286,
+      "se_pp": 0.1978394832345228,
+      "ci_low_pp": -0.7966138492072243,
+      "ci_high_pp": -0.02448961262977935,
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "results/yunet_evaluation_metrics_CLAHE_NLM_topk5000.json"
+      ]
+    },
+    "YuNet:Gamma_CLAHE_NLM - NLM_Gamma_CLAHE": {
+      "family": "planned",
+      "estimate_pp": 3.4968286796260544,
+      "se_pp": 0.43683838484357956,
+      "ci_low_pp": 2.5907659124557267,
+      "ci_high_pp": 4.37240228797091,
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "results/yunet_evaluation_metrics_Gamma_CLAHE_NLM_topk5000.json"
+      ]
+    },
+    "YuNet:Gamma_CLAHE - Gamma": {
+      "family": "exploratory",
+      "estimate_pp": -0.08931267562630185,
+      "se_pp": 0.4081665557510751,
+      "ci_low_pp": -0.9101641176846906,
+      "ci_high_pp": 0.7161386577627945,
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "results/yunet_evaluation_metrics_Gamma_CLAHE_topk5000.json"
+      ]
+    },
+    "YuNet:CLAHE - Gamma": {
+      "family": "exploratory",
+      "estimate_pp": -6.568972811295193,
+      "se_pp": 0.49167012780363556,
+      "ci_low_pp": -7.599741122580289,
+      "ci_high_pp": -5.608557477694705,
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "results/yunet_evaluation_metrics_CLAHE_topk5000.json"
+      ]
+    },
+    "RetinaFace ResNet50:NLM - Gamma": {
+      "family": "exploratory",
+      "estimate_pp": -13.716426373439795,
+      "se_pp": 0.7375241425237121,
+      "ci_low_pp": -15.252699512088109,
+      "ci_high_pp": -12.380670022577386,
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "results/retinaface_evaluation_metrics_NLM.json"
+      ]
+    },
+    "RetinaFace ResNet50:Gamma_NLM - Gamma": {
+      "family": "exploratory",
+      "estimate_pp": -6.594439473927116,
+      "se_pp": 0.5264709478098606,
+      "ci_low_pp": -7.656117879835732,
+      "ci_high_pp": -5.617290260490598,
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "results/retinaface_evaluation_metrics_Gamma_NLM.json"
+      ]
+    },
+    "RetinaFace ResNet50:NLM_Gamma - Gamma": {
+      "family": "exploratory",
+      "estimate_pp": -9.636610377546623,
+      "se_pp": 0.6098982925016028,
+      "ci_low_pp": -10.867276768528479,
+      "ci_high_pp": -8.504503592801287,
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "results/retinaface_evaluation_metrics_NLM_Gamma.json"
+      ]
+    },
+    "RetinaFace ResNet50:CLAHE_NLM - Gamma": {
+      "family": "exploratory",
+      "estimate_pp": -12.251127593672473,
+      "se_pp": 0.6699487884537476,
+      "ci_low_pp": -13.644184381222942,
+      "ci_high_pp": -11.03565852909265,
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "results/retinaface_evaluation_metrics_CLAHE_NLM.json"
+      ]
+    },
+    "RetinaFace ResNet50:NLM_CLAHE - Gamma": {
+      "family": "exploratory",
+      "estimate_pp": -12.559615437002863,
+      "se_pp": 0.6565576142808065,
+      "ci_low_pp": -13.855357084850725,
+      "ci_high_pp": -11.279539730453537,
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "results/retinaface_evaluation_metrics_NLM_CLAHE.json"
+      ]
+    },
+    "RetinaFace ResNet50:Gamma_CLAHE_NLM - Gamma": {
+      "family": "exploratory",
+      "estimate_pp": -5.996197869713066,
+      "se_pp": 0.5082762075979447,
+      "ci_low_pp": -7.010771367112152,
+      "ci_high_pp": -5.063486564423857,
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "results/retinaface_evaluation_metrics_Gamma_CLAHE_NLM.json"
+      ]
+    },
+    "RetinaFace ResNet50:NLM_Gamma_CLAHE - Gamma": {
+      "family": "exploratory",
+      "estimate_pp": -10.839693673351313,
+      "se_pp": 0.6629003155948502,
+      "ci_low_pp": -12.216728479969186,
+      "ci_high_pp": -9.46243867889872,
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "results/retinaface_evaluation_metrics_NLM_Gamma_CLAHE.json"
+      ]
+    },
+    "YuNet:NLM - Gamma": {
+      "family": "exploratory",
+      "estimate_pp": -15.338063123360826,
+      "se_pp": 0.7805411989583755,
+      "ci_low_pp": -16.90031140985167,
+      "ci_high_pp": -13.886645166163634,
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "results/yunet_evaluation_metrics_NLM_topk5000.json"
+      ]
+    },
+    "YuNet:Gamma_NLM - Gamma": {
+      "family": "exploratory",
+      "estimate_pp": -7.500997234089099,
+      "se_pp": 0.5251148502220689,
+      "ci_low_pp": -8.550089309855625,
+      "ci_high_pp": -6.529790391078054,
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "results/yunet_evaluation_metrics_Gamma_NLM_topk5000.json"
+      ]
+    },
+    "YuNet:NLM_Gamma - Gamma": {
+      "family": "exploratory",
+      "estimate_pp": -9.335505081358972,
+      "se_pp": 0.5870302593821278,
+      "ci_low_pp": -10.534489374725094,
+      "ci_high_pp": -8.195836038482998,
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "results/yunet_evaluation_metrics_NLM_Gamma_topk5000.json"
+      ]
+    },
+    "YuNet:CLAHE_NLM - Gamma": {
+      "family": "exploratory",
+      "estimate_pp": -13.074704342661143,
+      "se_pp": 0.6774980130130142,
+      "ci_low_pp": -14.41978020775879,
+      "ci_high_pp": -11.757126260008633,
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "results/yunet_evaluation_metrics_CLAHE_NLM_topk5000.json"
+      ]
+    },
+    "YuNet:NLM_CLAHE - Gamma": {
+      "family": "exploratory",
+      "estimate_pp": -12.6626888644895,
+      "se_pp": 0.6654154026316622,
+      "ci_low_pp": -13.975917700196772,
+      "ci_high_pp": -11.316653440695832,
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "results/yunet_evaluation_metrics_NLM_CLAHE_topk5000.json"
+      ]
+    },
+    "YuNet:Gamma_CLAHE_NLM - Gamma": {
+      "family": "exploratory",
+      "estimate_pp": -5.911022596759982,
+      "se_pp": 0.4745972162167283,
+      "ci_low_pp": -6.861242160824417,
+      "ci_high_pp": -4.945093413999584,
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "results/yunet_evaluation_metrics_Gamma_CLAHE_NLM_topk5000.json"
+      ]
+    },
+    "YuNet:NLM_Gamma_CLAHE - Gamma": {
+      "family": "exploratory",
+      "estimate_pp": -9.407851276386037,
+      "se_pp": 0.548066626607603,
+      "ci_low_pp": -10.516901280090462,
+      "ci_high_pp": -8.386790444053101,
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "results/yunet_evaluation_metrics_NLM_Gamma_CLAHE_topk5000.json"
+      ]
+    }
+  },
+  "latency": {
+    "RetinaFace ResNet50:Raw:session1": {
+      "preprocessing_median_ms": 0.11985452147200704,
+      "detector_median_ms": 241.96364649105817,
+      "estimated_total_median_ms": 242.08350101253018,
+      "median_detections": 1388.0,
+      "source_files": [
+        "outputs/latency/latency_results.csv",
+        "outputs/latency_v2/detector_latency_all_pipelines.csv"
+      ]
+    },
+    "RetinaFace ResNet50:Gamma:session1": {
+      "preprocessing_median_ms": 0.13745849719271064,
+      "detector_median_ms": 238.35087503539398,
+      "estimated_total_median_ms": 238.4883335325867,
+      "median_detections": 1178.5,
+      "source_files": [
+        "outputs/latency/latency_results.csv",
+        "outputs/latency_v2/detector_latency_all_pipelines.csv"
+      ]
+    },
+    "RetinaFace ResNet50:CLAHE:session1": {
+      "preprocessing_median_ms": 1.5564585046377033,
+      "detector_median_ms": 237.06475002109073,
+      "estimated_total_median_ms": 238.62120852572843,
+      "median_detections": 1190.0,
+      "source_files": [
+        "outputs/latency/latency_results.csv",
+        "outputs/latency_v2/detector_latency_all_pipelines.csv"
+      ]
+    },
+    "RetinaFace ResNet50:NLM:session1": {
+      "preprocessing_median_ms": 191.8973330175504,
+      "detector_median_ms": 261.7539170314558,
+      "estimated_total_median_ms": 453.6512500490062,
+      "median_detections": 2082.5,
+      "source_files": [
+        "outputs/latency/latency_results.csv",
+        "outputs/latency_v2/detector_latency_all_pipelines.csv"
+      ]
+    },
+    "RetinaFace ResNet50:Gamma_NLM:session1": {
+      "preprocessing_median_ms": 192.25881251622923,
+      "detector_median_ms": 245.26560402591713,
+      "estimated_total_median_ms": 437.52441654214635,
+      "median_detections": 1483.0,
+      "source_files": [
+        "outputs/latency/latency_results.csv",
+        "outputs/latency_v2/detector_latency_all_pipelines.csv"
+      ]
+    },
+    "RetinaFace ResNet50:NLM_Gamma:session1": {
+      "preprocessing_median_ms": 192.42068749736063,
+      "detector_median_ms": 244.3209995108191,
+      "estimated_total_median_ms": 436.7416870081797,
+      "median_detections": 1445.5,
+      "source_files": [
+        "outputs/latency/latency_results.csv",
+        "outputs/latency_v2/detector_latency_all_pipelines.csv"
+      ]
+    },
+    "RetinaFace ResNet50:CLAHE_NLM:session1": {
+      "preprocessing_median_ms": 193.9056665287353,
+      "detector_median_ms": 249.1645205009263,
+      "estimated_total_median_ms": 443.0701870296616,
+      "median_detections": 1685.5,
+      "source_files": [
+        "outputs/latency/latency_results.csv",
+        "outputs/latency_v2/detector_latency_all_pipelines.csv"
+      ]
+    },
+    "RetinaFace ResNet50:NLM_CLAHE:session1": {
+      "preprocessing_median_ms": 194.14497903198935,
+      "detector_median_ms": 249.0518955164589,
+      "estimated_total_median_ms": 443.19687454844825,
+      "median_detections": 1659.5,
+      "source_files": [
+        "outputs/latency/latency_results.csv",
+        "outputs/latency_v2/detector_latency_all_pipelines.csv"
+      ]
+    },
+    "RetinaFace ResNet50:Gamma_CLAHE:session1": {
+      "preprocessing_median_ms": 1.7141455027740449,
+      "detector_median_ms": 242.43704200489447,
+      "estimated_total_median_ms": 244.1511875076685,
+      "median_detections": 1268.5,
+      "source_files": [
+        "outputs/latency/latency_results.csv",
+        "outputs/latency_v2/detector_latency_all_pipelines.csv"
+      ]
+    },
+    "RetinaFace ResNet50:CLAHE_Gamma:session1": {
+      "preprocessing_median_ms": 1.673124497756362,
+      "detector_median_ms": 238.9496664982289,
+      "estimated_total_median_ms": 240.62279099598527,
+      "median_detections": 1206.0,
+      "source_files": [
+        "outputs/latency/latency_results.csv",
+        "outputs/latency_v2/detector_latency_all_pipelines.csv"
+      ]
+    },
+    "RetinaFace ResNet50:Gamma_CLAHE_NLM:session1": {
+      "preprocessing_median_ms": 192.90410401299596,
+      "detector_median_ms": 240.76337498263456,
+      "estimated_total_median_ms": 433.6674789956305,
+      "median_detections": 1357.5,
+      "source_files": [
+        "outputs/latency/latency_results.csv",
+        "outputs/latency_v2/detector_latency_all_pipelines.csv"
+      ]
+    },
+    "RetinaFace ResNet50:NLM_Gamma_CLAHE:session1": {
+      "preprocessing_median_ms": 194.12616651970893,
+      "detector_median_ms": 249.34627098264173,
+      "estimated_total_median_ms": 443.47243750235066,
+      "median_detections": 1480.0,
+      "source_files": [
+        "outputs/latency/latency_results.csv",
+        "outputs/latency_v2/detector_latency_all_pipelines.csv"
+      ]
+    },
+    "YuNet:Raw:session1": {
+      "preprocessing_median_ms": 0.11985452147200704,
+      "detector_median_ms": 17.960500030312687,
+      "estimated_total_median_ms": 18.080354551784694,
+      "median_detections": 1860.5,
+      "source_files": [
+        "outputs/latency/latency_results.csv",
+        "outputs/latency_v2/detector_latency_all_pipelines.csv"
+      ]
+    },
+    "YuNet:Gamma:session1": {
+      "preprocessing_median_ms": 0.13745849719271064,
+      "detector_median_ms": 18.861562508391216,
+      "estimated_total_median_ms": 18.999021005583927,
+      "median_detections": 1976.0,
+      "source_files": [
+        "outputs/latency/latency_results.csv",
+        "outputs/latency_v2/detector_latency_all_pipelines.csv"
+      ]
+    },
+    "YuNet:CLAHE:session1": {
+      "preprocessing_median_ms": 1.5564585046377033,
+      "detector_median_ms": 19.135645969072357,
+      "estimated_total_median_ms": 20.69210447371006,
+      "median_detections": 1992.5,
+      "source_files": [
+        "outputs/latency/latency_results.csv",
+        "outputs/latency_v2/detector_latency_all_pipelines.csv"
+      ]
+    },
+    "YuNet:NLM:session1": {
+      "preprocessing_median_ms": 191.8973330175504,
+      "detector_median_ms": 15.355125011410564,
+      "estimated_total_median_ms": 207.25245802896097,
+      "median_detections": 1559.0,
+      "source_files": [
+        "outputs/latency/latency_results.csv",
+        "outputs/latency_v2/detector_latency_all_pipelines.csv"
+      ]
+    },
+    "YuNet:Gamma_NLM:session1": {
+      "preprocessing_median_ms": 192.25881251622923,
+      "detector_median_ms": 16.497791482834145,
+      "estimated_total_median_ms": 208.75660399906337,
+      "median_detections": 1621.5,
+      "source_files": [
+        "outputs/latency/latency_results.csv",
+        "outputs/latency_v2/detector_latency_all_pipelines.csv"
+      ]
+    },
+    "YuNet:NLM_Gamma:session1": {
+      "preprocessing_median_ms": 192.42068749736063,
+      "detector_median_ms": 15.90650001890026,
+      "estimated_total_median_ms": 208.3271875162609,
+      "median_detections": 1559.0,
+      "source_files": [
+        "outputs/latency/latency_results.csv",
+        "outputs/latency_v2/detector_latency_all_pipelines.csv"
+      ]
+    },
+    "YuNet:CLAHE_NLM:session1": {
+      "preprocessing_median_ms": 193.9056665287353,
+      "detector_median_ms": 16.233645495958626,
+      "estimated_total_median_ms": 210.13931202469394,
+      "median_detections": 1689.5,
+      "source_files": [
+        "outputs/latency/latency_results.csv",
+        "outputs/latency_v2/detector_latency_all_pipelines.csv"
+      ]
+    },
+    "YuNet:NLM_CLAHE:session1": {
+      "preprocessing_median_ms": 194.14497903198935,
+      "detector_median_ms": 15.798270993400365,
+      "estimated_total_median_ms": 209.94325002538972,
+      "median_detections": 1516.5,
+      "source_files": [
+        "outputs/latency/latency_results.csv",
+        "outputs/latency_v2/detector_latency_all_pipelines.csv"
+      ]
+    },
+    "YuNet:Gamma_CLAHE:session1": {
+      "preprocessing_median_ms": 1.7141455027740449,
+      "detector_median_ms": 19.703083467902616,
+      "estimated_total_median_ms": 21.41722897067666,
+      "median_detections": 2163.5,
+      "source_files": [
+        "outputs/latency/latency_results.csv",
+        "outputs/latency_v2/detector_latency_all_pipelines.csv"
+      ]
+    },
+    "YuNet:CLAHE_Gamma:session1": {
+      "preprocessing_median_ms": 1.673124497756362,
+      "detector_median_ms": 18.777395511278883,
+      "estimated_total_median_ms": 20.450520009035245,
+      "median_detections": 1979.5,
+      "source_files": [
+        "outputs/latency/latency_results.csv",
+        "outputs/latency_v2/detector_latency_all_pipelines.csv"
+      ]
+    },
+    "YuNet:Gamma_CLAHE_NLM:session1": {
+      "preprocessing_median_ms": 192.90410401299596,
+      "detector_median_ms": 17.25047902436927,
+      "estimated_total_median_ms": 210.15458303736523,
+      "median_detections": 1736.5,
+      "source_files": [
+        "outputs/latency/latency_results.csv",
+        "outputs/latency_v2/detector_latency_all_pipelines.csv"
+      ]
+    },
+    "YuNet:NLM_Gamma_CLAHE:session1": {
+      "preprocessing_median_ms": 194.12616651970893,
+      "detector_median_ms": 15.97429151297547,
+      "estimated_total_median_ms": 210.1004580326844,
+      "median_detections": 1509.5,
+      "source_files": [
+        "outputs/latency/latency_results.csv",
+        "outputs/latency_v2/detector_latency_all_pipelines.csv"
+      ]
+    },
+    "RetinaFace ResNet50:Raw:session2": {
+      "preprocessing_median_ms": 0.11985452147200704,
+      "detector_median_ms": 241.22231249930337,
+      "estimated_total_median_ms": 241.34216702077538,
+      "median_detections": 1388.0,
+      "source_files": [
+        "outputs/latency/latency_results.csv",
+        "outputs/latency_v2/detector_latency_all_pipelines.csv"
+      ]
+    },
+    "RetinaFace ResNet50:Gamma:session2": {
+      "preprocessing_median_ms": 0.13745849719271064,
+      "detector_median_ms": 238.18520849454217,
+      "estimated_total_median_ms": 238.32266699173488,
+      "median_detections": 1178.5,
+      "source_files": [
+        "outputs/latency/latency_results.csv",
+        "outputs/latency_v2/detector_latency_all_pipelines.csv"
+      ]
+    },
+    "RetinaFace ResNet50:CLAHE:session2": {
+      "preprocessing_median_ms": 1.5564585046377033,
+      "detector_median_ms": 238.3637915190775,
+      "estimated_total_median_ms": 239.9202500237152,
+      "median_detections": 1190.0,
+      "source_files": [
+        "outputs/latency/latency_results.csv",
+        "outputs/latency_v2/detector_latency_all_pipelines.csv"
+      ]
+    },
+    "RetinaFace ResNet50:NLM:session2": {
+      "preprocessing_median_ms": 191.8973330175504,
+      "detector_median_ms": 261.2710829707794,
+      "estimated_total_median_ms": 453.1684159883298,
+      "median_detections": 2082.5,
+      "source_files": [
+        "outputs/latency/latency_results.csv",
+        "outputs/latency_v2/detector_latency_all_pipelines.csv"
+      ]
+    },
+    "RetinaFace ResNet50:Gamma_NLM:session2": {
+      "preprocessing_median_ms": 192.25881251622923,
+      "detector_median_ms": 246.93283397937194,
+      "estimated_total_median_ms": 439.19164649560116,
+      "median_detections": 1483.0,
+      "source_files": [
+        "outputs/latency/latency_results.csv",
+        "outputs/latency_v2/detector_latency_all_pipelines.csv"
+      ]
+    },
+    "RetinaFace ResNet50:NLM_Gamma:session2": {
+      "preprocessing_median_ms": 192.42068749736063,
+      "detector_median_ms": 247.261874465039,
+      "estimated_total_median_ms": 439.68256196239963,
+      "median_detections": 1445.5,
+      "source_files": [
+        "outputs/latency/latency_results.csv",
+        "outputs/latency_v2/detector_latency_all_pipelines.csv"
+      ]
+    },
+    "RetinaFace ResNet50:CLAHE_NLM:session2": {
+      "preprocessing_median_ms": 193.9056665287353,
+      "detector_median_ms": 249.46468800771981,
+      "estimated_total_median_ms": 443.3703545364551,
+      "median_detections": 1685.5,
+      "source_files": [
+        "outputs/latency/latency_results.csv",
+        "outputs/latency_v2/detector_latency_all_pipelines.csv"
+      ]
+    },
+    "RetinaFace ResNet50:NLM_CLAHE:session2": {
+      "preprocessing_median_ms": 194.14497903198935,
+      "detector_median_ms": 249.55906250397675,
+      "estimated_total_median_ms": 443.7040415359661,
+      "median_detections": 1659.5,
+      "source_files": [
+        "outputs/latency/latency_results.csv",
+        "outputs/latency_v2/detector_latency_all_pipelines.csv"
+      ]
+    },
+    "RetinaFace ResNet50:Gamma_CLAHE:session2": {
+      "preprocessing_median_ms": 1.7141455027740449,
+      "detector_median_ms": 240.0406665110495,
+      "estimated_total_median_ms": 241.75481201382354,
+      "median_detections": 1268.5,
+      "source_files": [
+        "outputs/latency/latency_results.csv",
+        "outputs/latency_v2/detector_latency_all_pipelines.csv"
+      ]
+    },
+    "RetinaFace ResNet50:CLAHE_Gamma:session2": {
+      "preprocessing_median_ms": 1.673124497756362,
+      "detector_median_ms": 239.0040835016407,
+      "estimated_total_median_ms": 240.67720799939707,
+      "median_detections": 1206.0,
+      "source_files": [
+        "outputs/latency/latency_results.csv",
+        "outputs/latency_v2/detector_latency_all_pipelines.csv"
+      ]
+    },
+    "RetinaFace ResNet50:Gamma_CLAHE_NLM:session2": {
+      "preprocessing_median_ms": 192.90410401299596,
+      "detector_median_ms": 241.57233349978924,
+      "estimated_total_median_ms": 434.4764375127852,
+      "median_detections": 1357.5,
+      "source_files": [
+        "outputs/latency/latency_results.csv",
+        "outputs/latency_v2/detector_latency_all_pipelines.csv"
+      ]
+    },
+    "RetinaFace ResNet50:NLM_Gamma_CLAHE:session2": {
+      "preprocessing_median_ms": 194.12616651970893,
+      "detector_median_ms": 246.94393746904097,
+      "estimated_total_median_ms": 441.0701039887499,
+      "median_detections": 1480.0,
+      "source_files": [
+        "outputs/latency/latency_results.csv",
+        "outputs/latency_v2/detector_latency_all_pipelines.csv"
+      ]
+    },
+    "YuNet:Raw:session2": {
+      "preprocessing_median_ms": 0.11985452147200704,
+      "detector_median_ms": 18.34404151304625,
+      "estimated_total_median_ms": 18.463896034518257,
+      "median_detections": 1860.5,
+      "source_files": [
+        "outputs/latency/latency_results.csv",
+        "outputs/latency_v2/detector_latency_all_pipelines.csv"
+      ]
+    },
+    "YuNet:Gamma:session2": {
+      "preprocessing_median_ms": 0.13745849719271064,
+      "detector_median_ms": 18.836541974451393,
+      "estimated_total_median_ms": 18.974000471644104,
+      "median_detections": 1976.0,
+      "source_files": [
+        "outputs/latency/latency_results.csv",
+        "outputs/latency_v2/detector_latency_all_pipelines.csv"
+      ]
+    },
+    "YuNet:CLAHE:session2": {
+      "preprocessing_median_ms": 1.5564585046377033,
+      "detector_median_ms": 19.113124522846192,
+      "estimated_total_median_ms": 20.669583027483895,
+      "median_detections": 1992.5,
+      "source_files": [
+        "outputs/latency/latency_results.csv",
+        "outputs/latency_v2/detector_latency_all_pipelines.csv"
+      ]
+    },
+    "YuNet:NLM:session2": {
+      "preprocessing_median_ms": 191.8973330175504,
+      "detector_median_ms": 15.633771021384746,
+      "estimated_total_median_ms": 207.53110403893515,
+      "median_detections": 1559.0,
+      "source_files": [
+        "outputs/latency/latency_results.csv",
+        "outputs/latency_v2/detector_latency_all_pipelines.csv"
+      ]
+    },
+    "YuNet:Gamma_NLM:session2": {
+      "preprocessing_median_ms": 192.25881251622923,
+      "detector_median_ms": 16.4188539783936,
+      "estimated_total_median_ms": 208.67766649462283,
+      "median_detections": 1621.5,
+      "source_files": [
+        "outputs/latency/latency_results.csv",
+        "outputs/latency_v2/detector_latency_all_pipelines.csv"
+      ]
+    },
+    "YuNet:NLM_Gamma:session2": {
+      "preprocessing_median_ms": 192.42068749736063,
+      "detector_median_ms": 16.128062532516196,
+      "estimated_total_median_ms": 208.54875002987683,
+      "median_detections": 1559.0,
+      "source_files": [
+        "outputs/latency/latency_results.csv",
+        "outputs/latency_v2/detector_latency_all_pipelines.csv"
+      ]
+    },
+    "YuNet:CLAHE_NLM:session2": {
+      "preprocessing_median_ms": 193.9056665287353,
+      "detector_median_ms": 16.470895992824808,
+      "estimated_total_median_ms": 210.37656252156012,
+      "median_detections": 1689.5,
+      "source_files": [
+        "outputs/latency/latency_results.csv",
+        "outputs/latency_v2/detector_latency_all_pipelines.csv"
+      ]
+    },
+    "YuNet:NLM_CLAHE:session2": {
+      "preprocessing_median_ms": 194.14497903198935,
+      "detector_median_ms": 16.028166486648843,
+      "estimated_total_median_ms": 210.1731455186382,
+      "median_detections": 1516.5,
+      "source_files": [
+        "outputs/latency/latency_results.csv",
+        "outputs/latency_v2/detector_latency_all_pipelines.csv"
+      ]
+    },
+    "YuNet:Gamma_CLAHE:session2": {
+      "preprocessing_median_ms": 1.7141455027740449,
+      "detector_median_ms": 19.60218750173226,
+      "estimated_total_median_ms": 21.316333004506305,
+      "median_detections": 2163.5,
+      "source_files": [
+        "outputs/latency/latency_results.csv",
+        "outputs/latency_v2/detector_latency_all_pipelines.csv"
+      ]
+    },
+    "YuNet:CLAHE_Gamma:session2": {
+      "preprocessing_median_ms": 1.673124497756362,
+      "detector_median_ms": 19.04758351156488,
+      "estimated_total_median_ms": 20.720708009321243,
+      "median_detections": 1979.5,
+      "source_files": [
+        "outputs/latency/latency_results.csv",
+        "outputs/latency_v2/detector_latency_all_pipelines.csv"
+      ]
+    },
+    "YuNet:Gamma_CLAHE_NLM:session2": {
+      "preprocessing_median_ms": 192.90410401299596,
+      "detector_median_ms": 17.535562510602176,
+      "estimated_total_median_ms": 210.43966652359813,
+      "median_detections": 1736.5,
+      "source_files": [
+        "outputs/latency/latency_results.csv",
+        "outputs/latency_v2/detector_latency_all_pipelines.csv"
+      ]
+    },
+    "YuNet:NLM_Gamma_CLAHE:session2": {
+      "preprocessing_median_ms": 194.12616651970893,
+      "detector_median_ms": 15.87872949312441,
+      "estimated_total_median_ms": 210.00489601283334,
+      "median_detections": 1509.5,
+      "source_files": [
+        "outputs/latency/latency_results.csv",
+        "outputs/latency_v2/detector_latency_all_pipelines.csv"
+      ]
+    }
+  },
+  "preprocessing_medians": {
+    "Raw": {
+      "median_ms": 0.11985452147200704,
+      "mean_ms": 0.11093293904559687,
+      "std_ms": 0.04112951354668322,
+      "p5_ms": 0.05661664472427219,
+      "p95_ms": 0.16288539045490324,
+      "source_files": [
+        "outputs/latency/latency_results.csv"
+      ]
+    },
+    "Gamma": {
+      "median_ms": 0.13745849719271064,
+      "mean_ms": 0.14265161703224294,
+      "std_ms": 0.02623049844260301,
+      "p5_ms": 0.11120385606773198,
+      "p95_ms": 0.19117944466415793,
+      "source_files": [
+        "outputs/latency/latency_results.csv"
+      ]
+    },
+    "CLAHE": {
+      "median_ms": 1.5564585046377033,
+      "mean_ms": 1.6159951207228005,
+      "std_ms": 0.2993362327101846,
+      "p5_ms": 1.2068041163729504,
+      "p95_ms": 2.272052111220546,
+      "source_files": [
+        "outputs/latency/latency_results.csv"
+      ]
+    },
+    "NLM": {
+      "median_ms": 191.8973330175504,
+      "mean_ms": 197.085586751753,
+      "std_ms": 30.66745671879806,
+      "p5_ms": 154.2556901986245,
+      "p95_ms": 280.21388754132204,
+      "source_files": [
+        "outputs/latency/latency_results.csv"
+      ]
+    },
+    "Gamma_NLM": {
+      "median_ms": 192.25881251622923,
+      "mean_ms": 197.275966750487,
+      "std_ms": 29.861329364295027,
+      "p5_ms": 155.98071010608692,
+      "p95_ms": 281.0588711377932,
+      "source_files": [
+        "outputs/latency/latency_results.csv"
+      ]
+    },
+    "NLM_Gamma": {
+      "median_ms": 192.42068749736063,
+      "mean_ms": 198.06440515461145,
+      "std_ms": 31.3129379204714,
+      "p5_ms": 155.49107051920146,
+      "p95_ms": 281.2206597562181,
+      "source_files": [
+        "outputs/latency/latency_results.csv"
+      ]
+    },
+    "CLAHE_NLM": {
+      "median_ms": 193.9056665287353,
+      "mean_ms": 199.2227047837514,
+      "std_ms": 31.434591413947633,
+      "p5_ms": 157.09587471792474,
+      "p95_ms": 282.88065622909926,
+      "source_files": [
+        "outputs/latency/latency_results.csv"
+      ]
+    },
+    "NLM_CLAHE": {
+      "median_ms": 194.14497903198935,
+      "mean_ms": 199.33931838392164,
+      "std_ms": 31.396755923361447,
+      "p5_ms": 156.99941280763596,
+      "p95_ms": 283.76444999012165,
+      "source_files": [
+        "outputs/latency/latency_results.csv"
+      ]
+    },
+    "Gamma_CLAHE": {
+      "median_ms": 1.7141455027740449,
+      "mean_ms": 1.7728474150062539,
+      "std_ms": 0.3231387913654114,
+      "p5_ms": 1.3328246684977785,
+      "p95_ms": 2.4552774062613025,
+      "source_files": [
+        "outputs/latency/latency_results.csv"
+      ]
+    },
+    "CLAHE_Gamma": {
+      "median_ms": 1.673124497756362,
+      "mean_ms": 1.7281913219194394,
+      "std_ms": 0.31024524325175745,
+      "p5_ms": 1.295374971232377,
+      "p95_ms": 2.4318431125720963,
+      "source_files": [
+        "outputs/latency/latency_results.csv"
+      ]
+    },
+    "Gamma_CLAHE_NLM": {
+      "median_ms": 192.90410401299596,
+      "mean_ms": 199.10013950566645,
+      "std_ms": 32.013737686130824,
+      "p5_ms": 155.9341659740312,
+      "p95_ms": 281.8451207858743,
+      "source_files": [
+        "outputs/latency/latency_results.csv"
+      ]
+    },
+    "NLM_Gamma_CLAHE": {
+      "median_ms": 194.12616651970893,
+      "mean_ms": 199.10627287745592,
+      "std_ms": 30.507327054117837,
+      "p5_ms": 156.61868573806714,
+      "p95_ms": 283.5025187843712,
+      "source_files": [
+        "outputs/latency/latency_results.csv"
+      ]
+    }
+  },
+  "coco_crosscheck": {
+    "RetinaFace ResNet50:Raw": {
+      "project_ap50_percent": 27.498281663183583,
+      "coco_ap50_percent": 27.720546405172875,
+      "absolute_ap_gap_pp": 0.22226474198929203,
+      "project_delta_vs_raw_pp": 0.0,
+      "coco_delta_vs_raw_pp": 0.0,
+      "source_files": [
+        "results/retinaface_evaluation_metrics_Raw.json",
+        "outputs/saved_output_audit/ap_coco_crosscheck.csv"
+      ]
+    },
+    "RetinaFace ResNet50:Gamma": {
+      "project_ap50_percent": 34.23807962154817,
+      "coco_ap50_percent": 34.38171743281552,
+      "absolute_ap_gap_pp": 0.14363781126734976,
+      "project_delta_vs_raw_pp": 6.739797958364585,
+      "coco_delta_vs_raw_pp": 6.661171027642643,
+      "source_files": [
+        "results/retinaface_evaluation_metrics_Gamma.json",
+        "outputs/saved_output_audit/ap_coco_crosscheck.csv"
+      ]
+    },
+    "RetinaFace ResNet50:CLAHE": {
+      "project_ap50_percent": 29.448499850396963,
+      "coco_ap50_percent": 29.662649334132567,
+      "absolute_ap_gap_pp": 0.21414948373560394,
+      "project_delta_vs_raw_pp": 1.9502181872133817,
+      "coco_delta_vs_raw_pp": 1.9421029289596936,
+      "source_files": [
+        "results/retinaface_evaluation_metrics_CLAHE.json",
+        "outputs/saved_output_audit/ap_coco_crosscheck.csv"
+      ]
+    },
+    "RetinaFace ResNet50:NLM": {
+      "project_ap50_percent": 20.52165324810837,
+      "coco_ap50_percent": 20.804128655715942,
+      "absolute_ap_gap_pp": 0.2824754076075686,
+      "project_delta_vs_raw_pp": -6.976628415075209,
+      "coco_delta_vs_raw_pp": -6.916417749456932,
+      "source_files": [
+        "results/retinaface_evaluation_metrics_NLM.json",
+        "outputs/saved_output_audit/ap_coco_crosscheck.csv"
+      ]
+    },
+    "RetinaFace ResNet50:Gamma_NLM": {
+      "project_ap50_percent": 27.643640147621053,
+      "coco_ap50_percent": 27.869515771219966,
+      "absolute_ap_gap_pp": 0.22587562359891455,
+      "project_delta_vs_raw_pp": 0.1453584844374689,
+      "coco_delta_vs_raw_pp": 0.14896936604709143,
+      "source_files": [
+        "results/retinaface_evaluation_metrics_Gamma_NLM.json",
+        "outputs/saved_output_audit/ap_coco_crosscheck.csv"
+      ]
+    },
+    "RetinaFace ResNet50:NLM_Gamma": {
+      "project_ap50_percent": 24.601469244001546,
+      "coco_ap50_percent": 24.847081278375462,
+      "absolute_ap_gap_pp": 0.2456120343739182,
+      "project_delta_vs_raw_pp": -2.8968124191820377,
+      "coco_delta_vs_raw_pp": -2.8734651267974116,
+      "source_files": [
+        "results/retinaface_evaluation_metrics_NLM_Gamma.json",
+        "outputs/saved_output_audit/ap_coco_crosscheck.csv"
+      ]
+    },
+    "RetinaFace ResNet50:CLAHE_NLM": {
+      "project_ap50_percent": 21.986952027875695,
+      "coco_ap50_percent": 22.269943850930787,
+      "absolute_ap_gap_pp": 0.28299182305509263,
+      "project_delta_vs_raw_pp": -5.511329635307888,
+      "coco_delta_vs_raw_pp": -5.450602554242087,
+      "source_files": [
+        "results/retinaface_evaluation_metrics_CLAHE_NLM.json",
+        "outputs/saved_output_audit/ap_coco_crosscheck.csv"
+      ]
+    },
+    "RetinaFace ResNet50:NLM_CLAHE": {
+      "project_ap50_percent": 21.678464184545305,
+      "coco_ap50_percent": 21.94614306171407,
+      "absolute_ap_gap_pp": 0.26767887716876715,
+      "project_delta_vs_raw_pp": -5.819817478638278,
+      "coco_delta_vs_raw_pp": -5.774403343458803,
+      "source_files": [
+        "results/retinaface_evaluation_metrics_NLM_CLAHE.json",
+        "outputs/saved_output_audit/ap_coco_crosscheck.csv"
+      ]
+    },
+    "RetinaFace ResNet50:CLAHE_Gamma": {
+      "project_ap50_percent": 32.507738694099565,
+      "coco_ap50_percent": 32.6761093055768,
+      "absolute_ap_gap_pp": 0.16837061147723653,
+      "project_delta_vs_raw_pp": 5.009457030915981,
+      "coco_delta_vs_raw_pp": 4.955562900403926,
+      "source_files": [
+        "results/retinaface_evaluation_metrics_CLAHE_Gamma.json",
+        "outputs/saved_output_audit/ap_coco_crosscheck.csv"
+      ]
+    },
+    "RetinaFace ResNet50:Gamma_CLAHE": {
+      "project_ap50_percent": 34.61627393266708,
+      "coco_ap50_percent": 34.78806021972664,
+      "absolute_ap_gap_pp": 0.17178628705956656,
+      "project_delta_vs_raw_pp": 7.117992269483492,
+      "coco_delta_vs_raw_pp": 7.067513814553767,
+      "source_files": [
+        "results/retinaface_evaluation_metrics_Gamma_CLAHE.json",
+        "outputs/saved_output_audit/ap_coco_crosscheck.csv"
+      ]
+    },
+    "RetinaFace ResNet50:Gamma_CLAHE_NLM": {
+      "project_ap50_percent": 28.241881751835102,
+      "coco_ap50_percent": 28.457648312613955,
+      "absolute_ap_gap_pp": 0.2157665607788517,
+      "project_delta_vs_raw_pp": 0.7436000886515193,
+      "coco_delta_vs_raw_pp": 0.737101907441079,
+      "source_files": [
+        "results/retinaface_evaluation_metrics_Gamma_CLAHE_NLM.json",
+        "outputs/saved_output_audit/ap_coco_crosscheck.csv"
+      ]
+    },
+    "RetinaFace ResNet50:NLM_Gamma_CLAHE": {
+      "project_ap50_percent": 23.398385948196854,
+      "coco_ap50_percent": 23.648628928403692,
+      "absolute_ap_gap_pp": 0.25024298020683844,
+      "project_delta_vs_raw_pp": -4.099895714986729,
+      "coco_delta_vs_raw_pp": -4.071917476769182,
+      "source_files": [
+        "results/retinaface_evaluation_metrics_NLM_Gamma_CLAHE.json",
+        "outputs/saved_output_audit/ap_coco_crosscheck.csv"
+      ]
+    },
+    "YuNet:Raw": {
+      "project_ap50_percent": 14.410477223851748,
+      "coco_ap50_percent": 14.743487914020886,
+      "absolute_ap_gap_pp": 0.33301069016913876,
+      "project_delta_vs_raw_pp": 0.0,
+      "coco_delta_vs_raw_pp": 0.0,
+      "source_files": [
+        "results/yunet_evaluation_metrics_Raw_topk5000.json",
+        "outputs/saved_output_audit/ap_coco_crosscheck.csv"
+      ]
+    },
+    "YuNet:Gamma": {
+      "project_ap50_percent": 24.72707000290541,
+      "coco_ap50_percent": 24.987850688722038,
+      "absolute_ap_gap_pp": 0.26078068581662783,
+      "project_delta_vs_raw_pp": 10.316592779053662,
+      "coco_delta_vs_raw_pp": 10.244362774701152,
+      "source_files": [
+        "results/yunet_evaluation_metrics_Gamma_topk5000.json",
+        "outputs/saved_output_audit/ap_coco_crosscheck.csv"
+      ]
+    },
+    "YuNet:CLAHE": {
+      "project_ap50_percent": 18.158097191610217,
+      "coco_ap50_percent": 18.503080440537502,
+      "absolute_ap_gap_pp": 0.34498324892728305,
+      "project_delta_vs_raw_pp": 3.74761996775847,
+      "coco_delta_vs_raw_pp": 3.759592526516614,
+      "source_files": [
+        "results/yunet_evaluation_metrics_CLAHE_topk5000.json",
+        "outputs/saved_output_audit/ap_coco_crosscheck.csv"
+      ]
+    },
+    "YuNet:NLM": {
+      "project_ap50_percent": 9.389006879544585,
+      "coco_ap50_percent": 9.795878810245608,
+      "absolute_ap_gap_pp": 0.4068719307010235,
+      "project_delta_vs_raw_pp": -5.021470344307163,
+      "coco_delta_vs_raw_pp": -4.947609103775279,
+      "source_files": [
+        "results/yunet_evaluation_metrics_NLM_topk5000.json",
+        "outputs/saved_output_audit/ap_coco_crosscheck.csv"
+      ]
+    },
+    "YuNet:Gamma_NLM": {
+      "project_ap50_percent": 17.226072768816312,
+      "coco_ap50_percent": 17.55323658829661,
+      "absolute_ap_gap_pp": 0.32716381948030004,
+      "project_delta_vs_raw_pp": 2.8155955449645638,
+      "coco_delta_vs_raw_pp": 2.809748674275725,
+      "source_files": [
+        "results/yunet_evaluation_metrics_Gamma_NLM_topk5000.json",
+        "outputs/saved_output_audit/ap_coco_crosscheck.csv"
+      ]
+    },
+    "YuNet:NLM_Gamma": {
+      "project_ap50_percent": 15.391564921546438,
+      "coco_ap50_percent": 15.728364814853634,
+      "absolute_ap_gap_pp": 0.3367998933071964,
+      "project_delta_vs_raw_pp": 0.9810876976946908,
+      "coco_delta_vs_raw_pp": 0.9848769008327485,
+      "source_files": [
+        "results/yunet_evaluation_metrics_NLM_Gamma_topk5000.json",
+        "outputs/saved_output_audit/ap_coco_crosscheck.csv"
+      ]
+    },
+    "YuNet:CLAHE_NLM": {
+      "project_ap50_percent": 11.652365660244268,
+      "coco_ap50_percent": 12.009903597578383,
+      "absolute_ap_gap_pp": 0.35753793733411393,
+      "project_delta_vs_raw_pp": -2.7581115636074793,
+      "coco_delta_vs_raw_pp": -2.733584316442504,
+      "source_files": [
+        "results/yunet_evaluation_metrics_CLAHE_NLM_topk5000.json",
+        "outputs/saved_output_audit/ap_coco_crosscheck.csv"
+      ]
+    },
+    "YuNet:NLM_CLAHE": {
+      "project_ap50_percent": 12.06438113841591,
+      "coco_ap50_percent": 12.4290008420036,
+      "absolute_ap_gap_pp": 0.36461970358768886,
+      "project_delta_vs_raw_pp": -2.3460960854358364,
+      "coco_delta_vs_raw_pp": -2.3144870720172865,
+      "source_files": [
+        "results/yunet_evaluation_metrics_NLM_CLAHE_topk5000.json",
+        "outputs/saved_output_audit/ap_coco_crosscheck.csv"
+      ]
+    },
+    "YuNet:CLAHE_Gamma": {
+      "project_ap50_percent": 21.863547488816074,
+      "coco_ap50_percent": 22.14027188797267,
+      "absolute_ap_gap_pp": 0.2767243991565971,
+      "project_delta_vs_raw_pp": 7.453070264964326,
+      "coco_delta_vs_raw_pp": 7.396783973951784,
+      "source_files": [
+        "results/yunet_evaluation_metrics_CLAHE_Gamma_topk5000.json",
+        "outputs/saved_output_audit/ap_coco_crosscheck.csv"
+      ]
+    },
+    "YuNet:Gamma_CLAHE": {
+      "project_ap50_percent": 24.637757327279107,
+      "coco_ap50_percent": 24.882134761117563,
+      "absolute_ap_gap_pp": 0.24437743383845245,
+      "project_delta_vs_raw_pp": 10.227280103427361,
+      "coco_delta_vs_raw_pp": 10.138646847096675,
+      "source_files": [
+        "results/yunet_evaluation_metrics_Gamma_CLAHE_topk5000.json",
+        "outputs/saved_output_audit/ap_coco_crosscheck.csv"
+      ]
+    },
+    "YuNet:Gamma_CLAHE_NLM": {
+      "project_ap50_percent": 18.81604740614543,
+      "coco_ap50_percent": 19.11643056902532,
+      "absolute_ap_gap_pp": 0.3003831628798914,
+      "project_delta_vs_raw_pp": 4.405570182293681,
+      "coco_delta_vs_raw_pp": 4.372942655004433,
+      "source_files": [
+        "results/yunet_evaluation_metrics_Gamma_CLAHE_NLM_topk5000.json",
+        "outputs/saved_output_audit/ap_coco_crosscheck.csv"
+      ]
+    },
+    "YuNet:NLM_Gamma_CLAHE": {
+      "project_ap50_percent": 15.319218726519374,
+      "coco_ap50_percent": 15.656177152858247,
+      "absolute_ap_gap_pp": 0.33695842633887363,
+      "project_delta_vs_raw_pp": 0.908741502667626,
+      "coco_delta_vs_raw_pp": 0.9126892388373609,
+      "source_files": [
+        "results/yunet_evaluation_metrics_NLM_Gamma_CLAHE_topk5000.json",
+        "outputs/saved_output_audit/ap_coco_crosscheck.csv"
+      ]
+    }
+  },
+  "nlm_sensitivity_ap": {
+    "RetinaFace ResNet50:Raw": {
+      "ap50_percent": 23.841406221573035,
+      "bootstrap_se_pp": 2.369705433773068,
+      "ci_low_percent": 19.272000546005895,
+      "ci_high_percent": 28.524887709827226,
+      "h": null,
+      "hColor": null,
+      "source_files": [
+        "outputs/nlm_sensitivity/nlm_sensitivity_ap.csv",
+        "outputs/nlm_sensitivity/nlm_sensitivity_bootstrap_distributions.npz"
+      ]
+    },
+    "RetinaFace ResNet50:Gamma": {
+      "ap50_percent": 31.81954662513314,
+      "bootstrap_se_pp": 2.591788414069444,
+      "ci_low_percent": 26.920073598850795,
+      "ci_high_percent": 37.129989169470086,
+      "h": null,
+      "hColor": null,
+      "source_files": [
+        "outputs/nlm_sensitivity/nlm_sensitivity_ap.csv",
+        "outputs/nlm_sensitivity/nlm_sensitivity_bootstrap_distributions.npz"
+      ]
+    },
+    "RetinaFace ResNet50:NLM_h3": {
+      "ap50_percent": 22.660594208055343,
+      "bootstrap_se_pp": 2.326045015334169,
+      "ci_low_percent": 18.226049100457203,
+      "ci_high_percent": 27.247808428874343,
+      "h": 3.0,
+      "hColor": 3.0,
+      "source_files": [
+        "outputs/nlm_sensitivity/nlm_sensitivity_ap.csv",
+        "outputs/nlm_sensitivity/nlm_sensitivity_bootstrap_distributions.npz"
+      ]
+    },
+    "RetinaFace ResNet50:Gamma_NLM_h3": {
+      "ap50_percent": 30.77679391315765,
+      "bootstrap_se_pp": 2.574477063574622,
+      "ci_low_percent": 25.939128202204017,
+      "ci_high_percent": 36.21194810193185,
+      "h": 3.0,
+      "hColor": 3.0,
+      "source_files": [
+        "outputs/nlm_sensitivity/nlm_sensitivity_ap.csv",
+        "outputs/nlm_sensitivity/nlm_sensitivity_bootstrap_distributions.npz"
+      ]
+    },
+    "RetinaFace ResNet50:NLM_Gamma_h3": {
+      "ap50_percent": 30.55448150906979,
+      "bootstrap_se_pp": 2.611420834380494,
+      "ci_low_percent": 25.682209480910743,
+      "ci_high_percent": 36.029340384540276,
+      "h": 3.0,
+      "hColor": 3.0,
+      "source_files": [
+        "outputs/nlm_sensitivity/nlm_sensitivity_ap.csv",
+        "outputs/nlm_sensitivity/nlm_sensitivity_bootstrap_distributions.npz"
+      ]
+    },
+    "RetinaFace ResNet50:NLM_h5": {
+      "ap50_percent": 21.57166840097051,
+      "bootstrap_se_pp": 2.267619462619022,
+      "ci_low_percent": 17.037332229134822,
+      "ci_high_percent": 26.045504853347406,
+      "h": 5.0,
+      "hColor": 5.0,
+      "source_files": [
+        "outputs/nlm_sensitivity/nlm_sensitivity_ap.csv",
+        "outputs/nlm_sensitivity/nlm_sensitivity_bootstrap_distributions.npz"
+      ]
+    },
+    "RetinaFace ResNet50:Gamma_NLM_h5": {
+      "ap50_percent": 30.21993515471942,
+      "bootstrap_se_pp": 2.5961056972894605,
+      "ci_low_percent": 25.12946964075925,
+      "ci_high_percent": 35.31590079488771,
+      "h": 5.0,
+      "hColor": 5.0,
+      "source_files": [
+        "outputs/nlm_sensitivity/nlm_sensitivity_ap.csv",
+        "outputs/nlm_sensitivity/nlm_sensitivity_bootstrap_distributions.npz"
+      ]
+    },
+    "RetinaFace ResNet50:NLM_Gamma_h5": {
+      "ap50_percent": 27.206129534055794,
+      "bootstrap_se_pp": 2.51440419139207,
+      "ci_low_percent": 22.421352922961116,
+      "ci_high_percent": 32.31692386279662,
+      "h": 5.0,
+      "hColor": 5.0,
+      "source_files": [
+        "outputs/nlm_sensitivity/nlm_sensitivity_ap.csv",
+        "outputs/nlm_sensitivity/nlm_sensitivity_bootstrap_distributions.npz"
+      ]
+    },
+    "RetinaFace ResNet50:NLM_h10": {
+      "ap50_percent": 16.229024054051237,
+      "bootstrap_se_pp": 2.25239457788779,
+      "ci_low_percent": 12.111243956828583,
+      "ci_high_percent": 20.68429519182826,
+      "h": 10.0,
+      "hColor": 10.0,
+      "source_files": [
+        "outputs/nlm_sensitivity/nlm_sensitivity_ap.csv",
+        "outputs/nlm_sensitivity/nlm_sensitivity_bootstrap_distributions.npz"
+      ]
+    },
+    "RetinaFace ResNet50:Gamma_NLM_h10": {
+      "ap50_percent": 26.55916570238368,
+      "bootstrap_se_pp": 2.475733606483913,
+      "ci_low_percent": 21.92452692015392,
+      "ci_high_percent": 31.630384745701274,
+      "h": 10.0,
+      "hColor": 10.0,
+      "source_files": [
+        "outputs/nlm_sensitivity/nlm_sensitivity_ap.csv",
+        "outputs/nlm_sensitivity/nlm_sensitivity_bootstrap_distributions.npz"
+      ]
+    },
+    "RetinaFace ResNet50:NLM_Gamma_h10": {
+      "ap50_percent": 21.896512246135067,
+      "bootstrap_se_pp": 2.299801054747434,
+      "ci_low_percent": 17.457688646547794,
+      "ci_high_percent": 26.335501181881522,
+      "h": 10.0,
+      "hColor": 10.0,
+      "source_files": [
+        "outputs/nlm_sensitivity/nlm_sensitivity_ap.csv",
+        "outputs/nlm_sensitivity/nlm_sensitivity_bootstrap_distributions.npz"
+      ]
+    },
+    "YuNet:Raw": {
+      "ap50_percent": 9.660817354367776,
+      "bootstrap_se_pp": 1.9356241077511682,
+      "ci_low_percent": 6.106892010149472,
+      "ci_high_percent": 13.74224611627129,
+      "h": null,
+      "hColor": null,
+      "source_files": [
+        "outputs/nlm_sensitivity/nlm_sensitivity_ap.csv",
+        "outputs/nlm_sensitivity/nlm_sensitivity_bootstrap_distributions.npz"
+      ]
+    },
+    "YuNet:Gamma": {
+      "ap50_percent": 21.425815847060488,
+      "bootstrap_se_pp": 2.1520040997364096,
+      "ci_low_percent": 17.33826277226228,
+      "ci_high_percent": 25.64517913041969,
+      "h": null,
+      "hColor": null,
+      "source_files": [
+        "outputs/nlm_sensitivity/nlm_sensitivity_ap.csv",
+        "outputs/nlm_sensitivity/nlm_sensitivity_bootstrap_distributions.npz"
+      ]
+    },
+    "YuNet:NLM_h3": {
+      "ap50_percent": 9.314067528147316,
+      "bootstrap_se_pp": 1.871940350149345,
+      "ci_low_percent": 5.89923373310605,
+      "ci_high_percent": 13.134957846773247,
+      "h": 3.0,
+      "hColor": 3.0,
+      "source_files": [
+        "outputs/nlm_sensitivity/nlm_sensitivity_ap.csv",
+        "outputs/nlm_sensitivity/nlm_sensitivity_bootstrap_distributions.npz"
+      ]
+    },
+    "YuNet:Gamma_NLM_h3": {
+      "ap50_percent": 20.343649383588406,
+      "bootstrap_se_pp": 2.080942566519838,
+      "ci_low_percent": 16.235462612051304,
+      "ci_high_percent": 24.449701825855236,
+      "h": 3.0,
+      "hColor": 3.0,
+      "source_files": [
+        "outputs/nlm_sensitivity/nlm_sensitivity_ap.csv",
+        "outputs/nlm_sensitivity/nlm_sensitivity_bootstrap_distributions.npz"
+      ]
+    },
+    "YuNet:NLM_Gamma_h3": {
+      "ap50_percent": 18.930358327481752,
+      "bootstrap_se_pp": 2.1034320304653233,
+      "ci_low_percent": 14.77116212815018,
+      "ci_high_percent": 22.919472860174526,
+      "h": 3.0,
+      "hColor": 3.0,
+      "source_files": [
+        "outputs/nlm_sensitivity/nlm_sensitivity_ap.csv",
+        "outputs/nlm_sensitivity/nlm_sensitivity_bootstrap_distributions.npz"
+      ]
+    },
+    "YuNet:NLM_h5": {
+      "ap50_percent": 8.405967938674383,
+      "bootstrap_se_pp": 1.8203982026793217,
+      "ci_low_percent": 5.103698896824169,
+      "ci_high_percent": 12.120362093314538,
+      "h": 5.0,
+      "hColor": 5.0,
+      "source_files": [
+        "outputs/nlm_sensitivity/nlm_sensitivity_ap.csv",
+        "outputs/nlm_sensitivity/nlm_sensitivity_bootstrap_distributions.npz"
+      ]
+    },
+    "YuNet:Gamma_NLM_h5": {
+      "ap50_percent": 19.118331162076224,
+      "bootstrap_se_pp": 2.0537949427207547,
+      "ci_low_percent": 14.94969584567956,
+      "ci_high_percent": 23.092694108121712,
+      "h": 5.0,
+      "hColor": 5.0,
+      "source_files": [
+        "outputs/nlm_sensitivity/nlm_sensitivity_ap.csv",
+        "outputs/nlm_sensitivity/nlm_sensitivity_bootstrap_distributions.npz"
+      ]
+    },
+    "YuNet:NLM_Gamma_h5": {
+      "ap50_percent": 17.412985122315746,
+      "bootstrap_se_pp": 2.007800728554867,
+      "ci_low_percent": 13.406128887737072,
+      "ci_high_percent": 21.266301776497457,
+      "h": 5.0,
+      "hColor": 5.0,
+      "source_files": [
+        "outputs/nlm_sensitivity/nlm_sensitivity_ap.csv",
+        "outputs/nlm_sensitivity/nlm_sensitivity_bootstrap_distributions.npz"
+      ]
+    },
+    "YuNet:NLM_h10": {
+      "ap50_percent": 6.133897420684262,
+      "bootstrap_se_pp": 1.662309663022293,
+      "ci_low_percent": 3.3015443765386254,
+      "ci_high_percent": 9.43988153781492,
+      "h": 10.0,
+      "hColor": 10.0,
+      "source_files": [
+        "outputs/nlm_sensitivity/nlm_sensitivity_ap.csv",
+        "outputs/nlm_sensitivity/nlm_sensitivity_bootstrap_distributions.npz"
+      ]
+    },
+    "YuNet:Gamma_NLM_h10": {
+      "ap50_percent": 13.836846983849124,
+      "bootstrap_se_pp": 1.8651694816861104,
+      "ci_low_percent": 10.28556750087872,
+      "ci_high_percent": 17.557902675345083,
+      "h": 10.0,
+      "hColor": 10.0,
+      "source_files": [
+        "outputs/nlm_sensitivity/nlm_sensitivity_ap.csv",
+        "outputs/nlm_sensitivity/nlm_sensitivity_bootstrap_distributions.npz"
+      ]
+    },
+    "YuNet:NLM_Gamma_h10": {
+      "ap50_percent": 11.807187476341205,
+      "bootstrap_se_pp": 1.8967073422997645,
+      "ci_low_percent": 8.256338869485848,
+      "ci_high_percent": 15.582573308094195,
+      "h": 10.0,
+      "hColor": 10.0,
+      "source_files": [
+        "outputs/nlm_sensitivity/nlm_sensitivity_ap.csv",
+        "outputs/nlm_sensitivity/nlm_sensitivity_bootstrap_distributions.npz"
+      ]
+    }
+  },
+  "nlm_sensitivity_comparisons": {
+    "RetinaFace ResNet50:NLM_h3 - Raw": {
+      "estimate_pp": -1.1808120135176932,
+      "bootstrap_se_pp": 0.5403222552881705,
+      "ci_low_pp": -2.254545519642521,
+      "ci_high_pp": -0.23683314169034994,
+      "excludes_zero": true,
+      "inside_pm1": false,
+      "label": "excludes zero",
+      "source_files": [
+        "outputs/nlm_sensitivity/nlm_sensitivity_comparisons.csv",
+        "outputs/nlm_sensitivity/nlm_sensitivity_bootstrap_distributions.npz"
+      ]
+    },
+    "RetinaFace ResNet50:Gamma_NLM_h3 - Raw": {
+      "estimate_pp": 6.935387691584616,
+      "bootstrap_se_pp": 1.5453137079092756,
+      "ci_low_pp": 4.027779179616175,
+      "ci_high_pp": 10.141483478284377,
+      "excludes_zero": true,
+      "inside_pm1": false,
+      "label": "excludes zero",
+      "source_files": [
+        "outputs/nlm_sensitivity/nlm_sensitivity_comparisons.csv",
+        "outputs/nlm_sensitivity/nlm_sensitivity_bootstrap_distributions.npz"
+      ]
+    },
+    "RetinaFace ResNet50:NLM_Gamma_h3 - Raw": {
+      "estimate_pp": 6.713075287496756,
+      "bootstrap_se_pp": 1.564113736142616,
+      "ci_low_pp": 3.781665210087223,
+      "ci_high_pp": 9.820292290907132,
+      "excludes_zero": true,
+      "inside_pm1": false,
+      "label": "excludes zero",
+      "source_files": [
+        "outputs/nlm_sensitivity/nlm_sensitivity_comparisons.csv",
+        "outputs/nlm_sensitivity/nlm_sensitivity_bootstrap_distributions.npz"
+      ]
+    },
+    "RetinaFace ResNet50:NLM_h5 - Raw": {
+      "estimate_pp": -2.269737820602527,
+      "bootstrap_se_pp": 0.5768726823000638,
+      "ci_low_pp": -3.474613566867269,
+      "ci_high_pp": -1.266752964958207,
+      "excludes_zero": true,
+      "inside_pm1": false,
+      "label": "excludes zero",
+      "source_files": [
+        "outputs/nlm_sensitivity/nlm_sensitivity_comparisons.csv",
+        "outputs/nlm_sensitivity/nlm_sensitivity_bootstrap_distributions.npz"
+      ]
+    },
+    "RetinaFace ResNet50:Gamma_NLM_h5 - Raw": {
+      "estimate_pp": 6.378528933146383,
+      "bootstrap_se_pp": 1.6229686310897264,
+      "ci_low_pp": 3.3758791984067074,
+      "ci_high_pp": 9.642011874957193,
+      "excludes_zero": true,
+      "inside_pm1": false,
+      "label": "excludes zero",
+      "source_files": [
+        "outputs/nlm_sensitivity/nlm_sensitivity_comparisons.csv",
+        "outputs/nlm_sensitivity/nlm_sensitivity_bootstrap_distributions.npz"
+      ]
+    },
+    "RetinaFace ResNet50:NLM_Gamma_h5 - Raw": {
+      "estimate_pp": 3.3647233124827594,
+      "bootstrap_se_pp": 1.2448377664981682,
+      "ci_low_pp": 0.9698656803201465,
+      "ci_high_pp": 5.892717636772515,
+      "excludes_zero": true,
+      "inside_pm1": false,
+      "label": "excludes zero",
+      "source_files": [
+        "outputs/nlm_sensitivity/nlm_sensitivity_comparisons.csv",
+        "outputs/nlm_sensitivity/nlm_sensitivity_bootstrap_distributions.npz"
+      ]
+    },
+    "RetinaFace ResNet50:NLM_h10 - Raw": {
+      "estimate_pp": -7.6123821675218,
+      "bootstrap_se_pp": 1.1204313039658276,
+      "ci_low_pp": -9.815142553211283,
+      "ci_high_pp": -5.452367934137409,
+      "excludes_zero": true,
+      "inside_pm1": false,
+      "label": "excludes zero",
+      "source_files": [
+        "outputs/nlm_sensitivity/nlm_sensitivity_comparisons.csv",
+        "outputs/nlm_sensitivity/nlm_sensitivity_bootstrap_distributions.npz"
+      ]
+    },
+    "RetinaFace ResNet50:Gamma_NLM_h10 - Raw": {
+      "estimate_pp": 2.7177594808106442,
+      "bootstrap_se_pp": 1.6264883440784177,
+      "ci_low_pp": -0.25184943667842447,
+      "ci_high_pp": 6.116361319649818,
+      "excludes_zero": false,
+      "inside_pm1": false,
+      "label": "inconclusive",
+      "source_files": [
+        "outputs/nlm_sensitivity/nlm_sensitivity_comparisons.csv",
+        "outputs/nlm_sensitivity/nlm_sensitivity_bootstrap_distributions.npz"
+      ]
+    },
+    "RetinaFace ResNet50:NLM_Gamma_h10 - Raw": {
+      "estimate_pp": -1.9448939754379668,
+      "bootstrap_se_pp": 0.7867475031827343,
+      "ci_low_pp": -3.5434990253761334,
+      "ci_high_pp": -0.32191423335882463,
+      "excludes_zero": true,
+      "inside_pm1": false,
+      "label": "excludes zero",
+      "source_files": [
+        "outputs/nlm_sensitivity/nlm_sensitivity_comparisons.csv",
+        "outputs/nlm_sensitivity/nlm_sensitivity_bootstrap_distributions.npz"
+      ]
+    },
+    "RetinaFace ResNet50:Gamma_NLM_h3 - NLM_Gamma_h3": {
+      "estimate_pp": 0.2223124040878599,
+      "bootstrap_se_pp": 0.6710738058637774,
+      "ci_low_pp": -1.072054424493341,
+      "ci_high_pp": 1.6046587139968709,
+      "excludes_zero": false,
+      "inside_pm1": false,
+      "label": "inconclusive",
+      "source_files": [
+        "outputs/nlm_sensitivity/nlm_sensitivity_comparisons.csv",
+        "outputs/nlm_sensitivity/nlm_sensitivity_bootstrap_distributions.npz"
+      ]
+    },
+    "RetinaFace ResNet50:Gamma_NLM_h5 - NLM_Gamma_h5": {
+      "estimate_pp": 3.0138056206636232,
+      "bootstrap_se_pp": 1.0922994771520327,
+      "ci_low_pp": 1.073412625493711,
+      "ci_high_pp": 5.331946937093132,
+      "excludes_zero": true,
+      "inside_pm1": false,
+      "label": "excludes zero",
+      "source_files": [
+        "outputs/nlm_sensitivity/nlm_sensitivity_comparisons.csv",
+        "outputs/nlm_sensitivity/nlm_sensitivity_bootstrap_distributions.npz"
+      ]
+    },
+    "RetinaFace ResNet50:Gamma_NLM_h10 - NLM_Gamma_h10": {
+      "estimate_pp": 4.662653456248611,
+      "bootstrap_se_pp": 1.45579067048228,
+      "ci_low_pp": 1.9502193626868283,
+      "ci_high_pp": 7.619640317963339,
+      "excludes_zero": true,
+      "inside_pm1": false,
+      "label": "excludes zero",
+      "source_files": [
+        "outputs/nlm_sensitivity/nlm_sensitivity_comparisons.csv",
+        "outputs/nlm_sensitivity/nlm_sensitivity_bootstrap_distributions.npz"
+      ]
+    },
+    "RetinaFace ResNet50:NLM_h3 - NLM_h10": {
+      "estimate_pp": 6.431570154004107,
+      "bootstrap_se_pp": 1.1083717631686303,
+      "ci_low_pp": 4.35262626702017,
+      "ci_high_pp": 8.634375744056575,
+      "excludes_zero": true,
+      "inside_pm1": false,
+      "label": "excludes zero",
+      "source_files": [
+        "outputs/nlm_sensitivity/nlm_sensitivity_comparisons.csv",
+        "outputs/nlm_sensitivity/nlm_sensitivity_bootstrap_distributions.npz"
+      ]
+    },
+    "RetinaFace ResNet50:NLM_h5 - NLM_h10": {
+      "estimate_pp": 5.342644346919273,
+      "bootstrap_se_pp": 1.034727520220265,
+      "ci_low_pp": 3.3038071054509,
+      "ci_high_pp": 7.449106179765209,
+      "excludes_zero": true,
+      "inside_pm1": false,
+      "label": "excludes zero",
+      "source_files": [
+        "outputs/nlm_sensitivity/nlm_sensitivity_comparisons.csv",
+        "outputs/nlm_sensitivity/nlm_sensitivity_bootstrap_distributions.npz"
+      ]
+    },
+    "RetinaFace ResNet50:Gamma_NLM_h3 - Gamma": {
+      "estimate_pp": -1.0427527119754865,
+      "bootstrap_se_pp": 0.4680964060191209,
+      "ci_low_pp": -1.9475377692430702,
+      "ci_high_pp": -0.17495228266303733,
+      "excludes_zero": true,
+      "inside_pm1": false,
+      "label": "excludes zero",
+      "source_files": [
+        "outputs/nlm_sensitivity/nlm_sensitivity_comparisons.csv",
+        "outputs/nlm_sensitivity/nlm_sensitivity_bootstrap_distributions.npz"
+      ]
+    },
+    "RetinaFace ResNet50:Gamma_NLM_h5 - Gamma": {
+      "estimate_pp": -1.5996114704137199,
+      "bootstrap_se_pp": 0.6355950266561466,
+      "ci_low_pp": -2.8133102453202774,
+      "ci_high_pp": -0.3056843865587249,
+      "excludes_zero": true,
+      "inside_pm1": false,
+      "label": "excludes zero",
+      "source_files": [
+        "outputs/nlm_sensitivity/nlm_sensitivity_comparisons.csv",
+        "outputs/nlm_sensitivity/nlm_sensitivity_bootstrap_distributions.npz"
+      ]
+    },
+    "RetinaFace ResNet50:Gamma_NLM_h10 - Gamma": {
+      "estimate_pp": -5.260380922749458,
+      "bootstrap_se_pp": 1.0449662827398014,
+      "ci_low_pp": -7.278046036786946,
+      "ci_high_pp": -3.150601359712156,
+      "excludes_zero": true,
+      "inside_pm1": false,
+      "label": "excludes zero",
+      "source_files": [
+        "outputs/nlm_sensitivity/nlm_sensitivity_comparisons.csv",
+        "outputs/nlm_sensitivity/nlm_sensitivity_bootstrap_distributions.npz"
+      ]
+    },
+    "YuNet:NLM_h3 - Raw": {
+      "estimate_pp": -0.34674982622046047,
+      "bootstrap_se_pp": 0.32345356670475794,
+      "ci_low_pp": -0.9967941266055731,
+      "ci_high_pp": 0.25459504044299297,
+      "excludes_zero": false,
+      "inside_pm1": true,
+      "label": "inside +/-1",
+      "source_files": [
+        "outputs/nlm_sensitivity/nlm_sensitivity_comparisons.csv",
+        "outputs/nlm_sensitivity/nlm_sensitivity_bootstrap_distributions.npz"
+      ]
+    },
+    "YuNet:Gamma_NLM_h3 - Raw": {
+      "estimate_pp": 10.682832029220632,
+      "bootstrap_se_pp": 1.454090709344845,
+      "ci_low_pp": 7.934737518350375,
+      "ci_high_pp": 13.694774652273924,
+      "excludes_zero": true,
+      "inside_pm1": false,
+      "label": "excludes zero",
+      "source_files": [
+        "outputs/nlm_sensitivity/nlm_sensitivity_comparisons.csv",
+        "outputs/nlm_sensitivity/nlm_sensitivity_bootstrap_distributions.npz"
+      ]
+    },
+    "YuNet:NLM_Gamma_h3 - Raw": {
+      "estimate_pp": 9.269540973113976,
+      "bootstrap_se_pp": 1.3889828426893998,
+      "ci_low_pp": 6.650265206012211,
+      "ci_high_pp": 12.085893661938796,
+      "excludes_zero": true,
+      "inside_pm1": false,
+      "label": "excludes zero",
+      "source_files": [
+        "outputs/nlm_sensitivity/nlm_sensitivity_comparisons.csv",
+        "outputs/nlm_sensitivity/nlm_sensitivity_bootstrap_distributions.npz"
+      ]
+    },
+    "YuNet:NLM_h5 - Raw": {
+      "estimate_pp": -1.2548494156933931,
+      "bootstrap_se_pp": 0.512108678709834,
+      "ci_low_pp": -2.3746094409266276,
+      "ci_high_pp": -0.36204150307239263,
+      "excludes_zero": true,
+      "inside_pm1": false,
+      "label": "excludes zero",
+      "source_files": [
+        "outputs/nlm_sensitivity/nlm_sensitivity_comparisons.csv",
+        "outputs/nlm_sensitivity/nlm_sensitivity_bootstrap_distributions.npz"
+      ]
+    },
+    "YuNet:Gamma_NLM_h5 - Raw": {
+      "estimate_pp": 9.457513807708448,
+      "bootstrap_se_pp": 1.4688522138728357,
+      "ci_low_pp": 6.510092526383241,
+      "ci_high_pp": 12.380491779352889,
+      "excludes_zero": true,
+      "inside_pm1": false,
+      "label": "excludes zero",
+      "source_files": [
+        "outputs/nlm_sensitivity/nlm_sensitivity_comparisons.csv",
+        "outputs/nlm_sensitivity/nlm_sensitivity_bootstrap_distributions.npz"
+      ]
+    },
+    "YuNet:NLM_Gamma_h5 - Raw": {
+      "estimate_pp": 7.75216776794797,
+      "bootstrap_se_pp": 1.3097593628051214,
+      "ci_low_pp": 5.149013122283463,
+      "ci_high_pp": 10.335757910915778,
+      "excludes_zero": true,
+      "inside_pm1": false,
+      "label": "excludes zero",
+      "source_files": [
+        "outputs/nlm_sensitivity/nlm_sensitivity_comparisons.csv",
+        "outputs/nlm_sensitivity/nlm_sensitivity_bootstrap_distributions.npz"
+      ]
+    },
+    "YuNet:NLM_h10 - Raw": {
+      "estimate_pp": -3.5269199336835144,
+      "bootstrap_se_pp": 0.9195659099901204,
+      "ci_low_pp": -5.502820299972366,
+      "ci_high_pp": -1.7940163788706887,
+      "excludes_zero": true,
+      "inside_pm1": false,
+      "label": "excludes zero",
+      "source_files": [
+        "outputs/nlm_sensitivity/nlm_sensitivity_comparisons.csv",
+        "outputs/nlm_sensitivity/nlm_sensitivity_bootstrap_distributions.npz"
+      ]
+    },
+    "YuNet:Gamma_NLM_h10 - Raw": {
+      "estimate_pp": 4.176029629481349,
+      "bootstrap_se_pp": 1.332396181842107,
+      "ci_low_pp": 1.5669132110116615,
+      "ci_high_pp": 6.74009166269934,
+      "excludes_zero": true,
+      "inside_pm1": false,
+      "label": "excludes zero",
+      "source_files": [
+        "outputs/nlm_sensitivity/nlm_sensitivity_comparisons.csv",
+        "outputs/nlm_sensitivity/nlm_sensitivity_bootstrap_distributions.npz"
+      ]
+    },
+    "YuNet:NLM_Gamma_h10 - Raw": {
+      "estimate_pp": 2.146370121973429,
+      "bootstrap_se_pp": 0.9610707729782518,
+      "ci_low_pp": 0.26363237649266347,
+      "ci_high_pp": 3.963876344519273,
+      "excludes_zero": true,
+      "inside_pm1": false,
+      "label": "excludes zero",
+      "source_files": [
+        "outputs/nlm_sensitivity/nlm_sensitivity_comparisons.csv",
+        "outputs/nlm_sensitivity/nlm_sensitivity_bootstrap_distributions.npz"
+      ]
+    },
+    "YuNet:Gamma_NLM_h3 - NLM_Gamma_h3": {
+      "estimate_pp": 1.4132910561066554,
+      "bootstrap_se_pp": 0.4533785012087351,
+      "ci_low_pp": 0.5570898315507418,
+      "ci_high_pp": 2.2825100106237506,
+      "excludes_zero": true,
+      "inside_pm1": false,
+      "label": "excludes zero",
+      "source_files": [
+        "outputs/nlm_sensitivity/nlm_sensitivity_comparisons.csv",
+        "outputs/nlm_sensitivity/nlm_sensitivity_bootstrap_distributions.npz"
+      ]
+    },
+    "YuNet:Gamma_NLM_h5 - NLM_Gamma_h5": {
+      "estimate_pp": 1.7053460397604776,
+      "bootstrap_se_pp": 0.6241363595295905,
+      "ci_low_pp": 0.5461019807392347,
+      "ci_high_pp": 2.960423250534078,
+      "excludes_zero": true,
+      "inside_pm1": false,
+      "label": "excludes zero",
+      "source_files": [
+        "outputs/nlm_sensitivity/nlm_sensitivity_comparisons.csv",
+        "outputs/nlm_sensitivity/nlm_sensitivity_bootstrap_distributions.npz"
+      ]
+    },
+    "YuNet:Gamma_NLM_h10 - NLM_Gamma_h10": {
+      "estimate_pp": 2.0296595075079193,
+      "bootstrap_se_pp": 0.6847677685805439,
+      "ci_low_pp": 0.7604872202391807,
+      "ci_high_pp": 3.3449582792728343,
+      "excludes_zero": true,
+      "inside_pm1": false,
+      "label": "excludes zero",
+      "source_files": [
+        "outputs/nlm_sensitivity/nlm_sensitivity_comparisons.csv",
+        "outputs/nlm_sensitivity/nlm_sensitivity_bootstrap_distributions.npz"
+      ]
+    },
+    "YuNet:NLM_h3 - NLM_h10": {
+      "estimate_pp": 3.180170107463054,
+      "bootstrap_se_pp": 0.8608838609711443,
+      "ci_low_pp": 1.5774518461659155,
+      "ci_high_pp": 5.035725087873725,
+      "excludes_zero": true,
+      "inside_pm1": false,
+      "label": "excludes zero",
+      "source_files": [
+        "outputs/nlm_sensitivity/nlm_sensitivity_comparisons.csv",
+        "outputs/nlm_sensitivity/nlm_sensitivity_bootstrap_distributions.npz"
+      ]
+    },
+    "YuNet:NLM_h5 - NLM_h10": {
+      "estimate_pp": 2.2720705179901213,
+      "bootstrap_se_pp": 0.7598351395151003,
+      "ci_low_pp": 0.8437602245200311,
+      "ci_high_pp": 3.866360294690387,
+      "excludes_zero": true,
+      "inside_pm1": false,
+      "label": "excludes zero",
+      "source_files": [
+        "outputs/nlm_sensitivity/nlm_sensitivity_comparisons.csv",
+        "outputs/nlm_sensitivity/nlm_sensitivity_bootstrap_distributions.npz"
+      ]
+    },
+    "YuNet:Gamma_NLM_h3 - Gamma": {
+      "estimate_pp": -1.0821664634720785,
+      "bootstrap_se_pp": 0.3788276848461412,
+      "ci_low_pp": -1.8364828878979196,
+      "ci_high_pp": -0.34637634825929525,
+      "excludes_zero": true,
+      "inside_pm1": false,
+      "label": "excludes zero",
+      "source_files": [
+        "outputs/nlm_sensitivity/nlm_sensitivity_comparisons.csv",
+        "outputs/nlm_sensitivity/nlm_sensitivity_bootstrap_distributions.npz"
+      ]
+    },
+    "YuNet:Gamma_NLM_h5 - Gamma": {
+      "estimate_pp": -2.3074846849842623,
+      "bootstrap_se_pp": 0.6918952290408902,
+      "ci_low_pp": -3.7592894879597796,
+      "ci_high_pp": -0.991272348695581,
+      "excludes_zero": true,
+      "inside_pm1": false,
+      "label": "excludes zero",
+      "source_files": [
+        "outputs/nlm_sensitivity/nlm_sensitivity_comparisons.csv",
+        "outputs/nlm_sensitivity/nlm_sensitivity_bootstrap_distributions.npz"
+      ]
+    },
+    "YuNet:Gamma_NLM_h10 - Gamma": {
+      "estimate_pp": -7.588968863211362,
+      "bootstrap_se_pp": 1.1066222834831383,
+      "ci_low_pp": -9.76817040270696,
+      "ci_high_pp": -5.488533150531529,
+      "excludes_zero": true,
+      "inside_pm1": false,
+      "label": "excludes zero",
+      "source_files": [
+        "outputs/nlm_sensitivity/nlm_sensitivity_comparisons.csv",
+        "outputs/nlm_sensitivity/nlm_sensitivity_bootstrap_distributions.npz"
+      ]
+    }
+  },
+  "nlm_runtime_by_strength": {
+    "3": {
+      "median_ms": 165.181,
+      "source_files": [
+        "outputs/nlm_sensitivity/README.txt"
+      ]
+    },
+    "5": {
+      "median_ms": 164.65,
+      "source_files": [
+        "outputs/nlm_sensitivity/README.txt"
+      ]
+    },
+    "10": {
+      "median_ms": 164.942,
+      "source_files": [
+        "outputs/nlm_sensitivity/README.txt"
+      ]
+    }
+  },
+  "saved_detection_caps": {
+    "retinaface:Raw": {
+      "max_saved_detections_per_image": 3223,
+      "saved_output_cap": 10000,
+      "fraction_of_cap": 0.3223,
+      "images_at_cap": 0,
+      "source_files": [
+        "outputs/saved_output_audit/saved_detection_caps.csv"
+      ]
+    },
+    "retinaface:Gamma": {
+      "max_saved_detections_per_image": 2887,
+      "saved_output_cap": 10000,
+      "fraction_of_cap": 0.2887,
+      "images_at_cap": 0,
+      "source_files": [
+        "outputs/saved_output_audit/saved_detection_caps.csv"
+      ]
+    },
+    "retinaface:CLAHE": {
+      "max_saved_detections_per_image": 2575,
+      "saved_output_cap": 10000,
+      "fraction_of_cap": 0.2575,
+      "images_at_cap": 0,
+      "source_files": [
+        "outputs/saved_output_audit/saved_detection_caps.csv"
+      ]
+    },
+    "retinaface:NLM": {
+      "max_saved_detections_per_image": 3959,
+      "saved_output_cap": 10000,
+      "fraction_of_cap": 0.3959,
+      "images_at_cap": 0,
+      "source_files": [
+        "outputs/saved_output_audit/saved_detection_caps.csv"
+      ]
+    },
+    "retinaface:Gamma_NLM": {
+      "max_saved_detections_per_image": 4658,
+      "saved_output_cap": 10000,
+      "fraction_of_cap": 0.4658,
+      "images_at_cap": 0,
+      "source_files": [
+        "outputs/saved_output_audit/saved_detection_caps.csv"
+      ]
+    },
+    "retinaface:NLM_Gamma": {
+      "max_saved_detections_per_image": 4804,
+      "saved_output_cap": 10000,
+      "fraction_of_cap": 0.4804,
+      "images_at_cap": 0,
+      "source_files": [
+        "outputs/saved_output_audit/saved_detection_caps.csv"
+      ]
+    },
+    "retinaface:CLAHE_NLM": {
+      "max_saved_detections_per_image": 3986,
+      "saved_output_cap": 10000,
+      "fraction_of_cap": 0.3986,
+      "images_at_cap": 0,
+      "source_files": [
+        "outputs/saved_output_audit/saved_detection_caps.csv"
+      ]
+    },
+    "retinaface:NLM_CLAHE": {
+      "max_saved_detections_per_image": 4581,
+      "saved_output_cap": 10000,
+      "fraction_of_cap": 0.4581,
+      "images_at_cap": 0,
+      "source_files": [
+        "outputs/saved_output_audit/saved_detection_caps.csv"
+      ]
+    },
+    "retinaface:CLAHE_Gamma": {
+      "max_saved_detections_per_image": 2640,
+      "saved_output_cap": 10000,
+      "fraction_of_cap": 0.264,
+      "images_at_cap": 0,
+      "source_files": [
+        "outputs/saved_output_audit/saved_detection_caps.csv"
+      ]
+    },
+    "retinaface:Gamma_CLAHE": {
+      "max_saved_detections_per_image": 2629,
+      "saved_output_cap": 10000,
+      "fraction_of_cap": 0.2629,
+      "images_at_cap": 0,
+      "source_files": [
+        "outputs/saved_output_audit/saved_detection_caps.csv"
+      ]
+    },
+    "retinaface:Gamma_CLAHE_NLM": {
+      "max_saved_detections_per_image": 4242,
+      "saved_output_cap": 10000,
+      "fraction_of_cap": 0.4242,
+      "images_at_cap": 0,
+      "source_files": [
+        "outputs/saved_output_audit/saved_detection_caps.csv"
+      ]
+    },
+    "retinaface:NLM_Gamma_CLAHE": {
+      "max_saved_detections_per_image": 5653,
+      "saved_output_cap": 10000,
+      "fraction_of_cap": 0.5653,
+      "images_at_cap": 0,
+      "source_files": [
+        "outputs/saved_output_audit/saved_detection_caps.csv"
+      ]
+    },
+    "yunet:Raw": {
+      "max_saved_detections_per_image": 2943,
+      "saved_output_cap": 5000,
+      "fraction_of_cap": 0.5886,
+      "images_at_cap": 0,
+      "source_files": [
+        "outputs/saved_output_audit/saved_detection_caps.csv"
+      ]
+    },
+    "yunet:Gamma": {
+      "max_saved_detections_per_image": 2975,
+      "saved_output_cap": 5000,
+      "fraction_of_cap": 0.595,
+      "images_at_cap": 0,
+      "source_files": [
+        "outputs/saved_output_audit/saved_detection_caps.csv"
+      ]
+    },
+    "yunet:CLAHE": {
+      "max_saved_detections_per_image": 2994,
+      "saved_output_cap": 5000,
+      "fraction_of_cap": 0.5988,
+      "images_at_cap": 0,
+      "source_files": [
+        "outputs/saved_output_audit/saved_detection_caps.csv"
+      ]
+    },
+    "yunet:NLM": {
+      "max_saved_detections_per_image": 2418,
+      "saved_output_cap": 5000,
+      "fraction_of_cap": 0.4836,
+      "images_at_cap": 0,
+      "source_files": [
+        "outputs/saved_output_audit/saved_detection_caps.csv"
+      ]
+    },
+    "yunet:Gamma_NLM": {
+      "max_saved_detections_per_image": 2392,
+      "saved_output_cap": 5000,
+      "fraction_of_cap": 0.4784,
+      "images_at_cap": 0,
+      "source_files": [
+        "outputs/saved_output_audit/saved_detection_caps.csv"
+      ]
+    },
+    "yunet:NLM_Gamma": {
+      "max_saved_detections_per_image": 2417,
+      "saved_output_cap": 5000,
+      "fraction_of_cap": 0.4834,
+      "images_at_cap": 0,
+      "source_files": [
+        "outputs/saved_output_audit/saved_detection_caps.csv"
+      ]
+    },
+    "yunet:CLAHE_NLM": {
+      "max_saved_detections_per_image": 2581,
+      "saved_output_cap": 5000,
+      "fraction_of_cap": 0.5162,
+      "images_at_cap": 0,
+      "source_files": [
+        "outputs/saved_output_audit/saved_detection_caps.csv"
+      ]
+    },
+    "yunet:NLM_CLAHE": {
+      "max_saved_detections_per_image": 2382,
+      "saved_output_cap": 5000,
+      "fraction_of_cap": 0.4764,
+      "images_at_cap": 0,
+      "source_files": [
+        "outputs/saved_output_audit/saved_detection_caps.csv"
+      ]
+    },
+    "yunet:CLAHE_Gamma": {
+      "max_saved_detections_per_image": 2969,
+      "saved_output_cap": 5000,
+      "fraction_of_cap": 0.5938,
+      "images_at_cap": 0,
+      "source_files": [
+        "outputs/saved_output_audit/saved_detection_caps.csv"
+      ]
+    },
+    "yunet:Gamma_CLAHE": {
+      "max_saved_detections_per_image": 3031,
+      "saved_output_cap": 5000,
+      "fraction_of_cap": 0.6062,
+      "images_at_cap": 0,
+      "source_files": [
+        "outputs/saved_output_audit/saved_detection_caps.csv"
+      ]
+    },
+    "yunet:Gamma_CLAHE_NLM": {
+      "max_saved_detections_per_image": 2532,
+      "saved_output_cap": 5000,
+      "fraction_of_cap": 0.5064,
+      "images_at_cap": 0,
+      "source_files": [
+        "outputs/saved_output_audit/saved_detection_caps.csv"
+      ]
+    },
+    "yunet:NLM_Gamma_CLAHE": {
+      "max_saved_detections_per_image": 2182,
+      "saved_output_cap": 5000,
+      "fraction_of_cap": 0.4364,
+      "images_at_cap": 0,
+      "source_files": [
+        "outputs/saved_output_audit/saved_detection_caps.csv"
+      ]
+    }
+  },
+  "detector_session_changes": {
+    "RetinaFace ResNet50:Raw": {
+      "session1_median_ms": 241.96364649105817,
+      "session2_median_ms": 241.22231249930337,
+      "percent_change": -0.30638238533167267,
+      "source_files": [
+        "outputs/latency_v2/detector_session_changes.csv"
+      ]
+    },
+    "RetinaFace ResNet50:Gamma": {
+      "session1_median_ms": 238.35087503539398,
+      "session2_median_ms": 238.18520849454217,
+      "percent_change": -0.06950532102188248,
+      "source_files": [
+        "outputs/latency_v2/detector_session_changes.csv"
+      ]
+    },
+    "RetinaFace ResNet50:CLAHE": {
+      "session1_median_ms": 237.06475002109073,
+      "session2_median_ms": 238.3637915190775,
+      "percent_change": 0.5479690666247061,
+      "source_files": [
+        "outputs/latency_v2/detector_session_changes.csv"
+      ]
+    },
+    "RetinaFace ResNet50:NLM": {
+      "session1_median_ms": 261.7539170314558,
+      "session2_median_ms": 261.2710829707794,
+      "percent_change": -0.1844610640987551,
+      "source_files": [
+        "outputs/latency_v2/detector_session_changes.csv"
+      ]
+    },
+    "RetinaFace ResNet50:Gamma_NLM": {
+      "session1_median_ms": 245.26560402591713,
+      "session2_median_ms": 246.93283397937194,
+      "percent_change": 0.679765089799804,
+      "source_files": [
+        "outputs/latency_v2/detector_session_changes.csv"
+      ]
+    },
+    "RetinaFace ResNet50:NLM_Gamma": {
+      "session1_median_ms": 244.3209995108191,
+      "session2_median_ms": 247.261874465039,
+      "percent_change": 1.20369307595669,
+      "source_files": [
+        "outputs/latency_v2/detector_session_changes.csv"
+      ]
+    },
+    "RetinaFace ResNet50:CLAHE_NLM": {
+      "session1_median_ms": 249.1645205009263,
+      "session2_median_ms": 249.46468800771981,
+      "percent_change": 0.12046960224916853,
+      "source_files": [
+        "outputs/latency_v2/detector_session_changes.csv"
+      ]
+    },
+    "RetinaFace ResNet50:NLM_CLAHE": {
+      "session1_median_ms": 249.0518955164589,
+      "session2_median_ms": 249.55906250397675,
+      "percent_change": 0.20363907950434845,
+      "source_files": [
+        "outputs/latency_v2/detector_session_changes.csv"
+      ]
+    },
+    "RetinaFace ResNet50:Gamma_CLAHE": {
+      "session1_median_ms": 242.43704200489447,
+      "session2_median_ms": 240.0406665110495,
+      "percent_change": -0.988452702618188,
+      "source_files": [
+        "outputs/latency_v2/detector_session_changes.csv"
+      ]
+    },
+    "RetinaFace ResNet50:CLAHE_Gamma": {
+      "session1_median_ms": 238.9496664982289,
+      "session2_median_ms": 239.0040835016407,
+      "percent_change": 0.0227734167656614,
+      "source_files": [
+        "outputs/latency_v2/detector_session_changes.csv"
+      ]
+    },
+    "RetinaFace ResNet50:Gamma_CLAHE_NLM": {
+      "session1_median_ms": 240.76337498263456,
+      "session2_median_ms": 241.57233349978924,
+      "percent_change": 0.33599733232391604,
+      "source_files": [
+        "outputs/latency_v2/detector_session_changes.csv"
+      ]
+    },
+    "RetinaFace ResNet50:NLM_Gamma_CLAHE": {
+      "session1_median_ms": 249.34627098264173,
+      "session2_median_ms": 246.94393746904097,
+      "percent_change": -0.9634527535276396,
+      "source_files": [
+        "outputs/latency_v2/detector_session_changes.csv"
+      ]
+    },
+    "YuNet:Raw": {
+      "session1_median_ms": 17.960500030312687,
+      "session2_median_ms": 18.34404151304625,
+      "percent_change": 2.1354721866665383,
+      "source_files": [
+        "outputs/latency_v2/detector_session_changes.csv"
+      ]
+    },
+    "YuNet:Gamma": {
+      "session1_median_ms": 18.861562508391216,
+      "session2_median_ms": 18.836541974451393,
+      "percent_change": -0.1326535589439754,
+      "source_files": [
+        "outputs/latency_v2/detector_session_changes.csv"
+      ]
+    },
+    "YuNet:CLAHE": {
+      "session1_median_ms": 19.135645969072357,
+      "session2_median_ms": 19.113124522846192,
+      "percent_change": -0.11769368153322118,
+      "source_files": [
+        "outputs/latency_v2/detector_session_changes.csv"
+      ]
+    },
+    "YuNet:NLM": {
+      "session1_median_ms": 15.355125011410564,
+      "session2_median_ms": 15.633771021384746,
+      "percent_change": 1.8146775735600764,
+      "source_files": [
+        "outputs/latency_v2/detector_session_changes.csv"
+      ]
+    },
+    "YuNet:Gamma_NLM": {
+      "session1_median_ms": 16.497791482834145,
+      "session2_median_ms": 16.4188539783936,
+      "percent_change": -0.4784731612269439,
+      "source_files": [
+        "outputs/latency_v2/detector_session_changes.csv"
+      ]
+    },
+    "YuNet:NLM_Gamma": {
+      "session1_median_ms": 15.90650001890026,
+      "session2_median_ms": 16.128062532516196,
+      "percent_change": 1.3929054999696555,
+      "source_files": [
+        "outputs/latency_v2/detector_session_changes.csv"
+      ]
+    },
+    "YuNet:CLAHE_NLM": {
+      "session1_median_ms": 16.233645495958626,
+      "session2_median_ms": 16.470895992824808,
+      "percent_change": 1.4614739303334245,
+      "source_files": [
+        "outputs/latency_v2/detector_session_changes.csv"
+      ]
+    },
+    "YuNet:NLM_CLAHE": {
+      "session1_median_ms": 15.798270993400365,
+      "session2_median_ms": 16.028166486648843,
+      "percent_change": 1.4551940104364274,
+      "source_files": [
+        "outputs/latency_v2/detector_session_changes.csv"
+      ]
+    },
+    "YuNet:Gamma_CLAHE": {
+      "session1_median_ms": 19.703083467902616,
+      "session2_median_ms": 19.60218750173226,
+      "percent_change": -0.5120821131104715,
+      "source_files": [
+        "outputs/latency_v2/detector_session_changes.csv"
+      ]
+    },
+    "YuNet:CLAHE_Gamma": {
+      "session1_median_ms": 18.777395511278883,
+      "session2_median_ms": 19.04758351156488,
+      "percent_change": 1.4389002996912224,
+      "source_files": [
+        "outputs/latency_v2/detector_session_changes.csv"
+      ]
+    },
+    "YuNet:Gamma_CLAHE_NLM": {
+      "session1_median_ms": 17.25047902436927,
+      "session2_median_ms": 17.535562510602176,
+      "percent_change": 1.6526119989489978,
+      "source_files": [
+        "outputs/latency_v2/detector_session_changes.csv"
+      ]
+    },
+    "YuNet:NLM_Gamma_CLAHE": {
+      "session1_median_ms": 15.97429151297547,
+      "session2_median_ms": 15.87872949312441,
+      "percent_change": -0.5982238384308711,
+      "source_files": [
+        "outputs/latency_v2/detector_session_changes.csv"
+      ]
+    }
+  },
+  "detector_pipeline_orders": [
+    {
+      "detector": "RetinaFace ResNet50",
+      "session": 1,
+      "repeat": 1,
+      "pipeline_order": "CLAHE_NLM|Gamma_NLM|Gamma_CLAHE_NLM|Raw|NLM_Gamma|CLAHE|NLM|CLAHE_Gamma|NLM_CLAHE|Gamma|Gamma_CLAHE|NLM_Gamma_CLAHE"
+    },
+    {
+      "detector": "RetinaFace ResNet50",
+      "session": 1,
+      "repeat": 2,
+      "pipeline_order": "NLM|CLAHE_Gamma|CLAHE_NLM|NLM_Gamma|Raw|CLAHE|Gamma_NLM|NLM_Gamma_CLAHE|Gamma_CLAHE_NLM|Gamma_CLAHE|Gamma|NLM_CLAHE"
+    },
+    {
+      "detector": "RetinaFace ResNet50",
+      "session": 1,
+      "repeat": 3,
+      "pipeline_order": "Gamma_CLAHE|NLM_CLAHE|CLAHE|Gamma_NLM|Gamma|Raw|Gamma_CLAHE_NLM|NLM_Gamma|CLAHE_Gamma|CLAHE_NLM|NLM_Gamma_CLAHE|NLM"
+    },
+    {
+      "detector": "YuNet",
+      "session": 1,
+      "repeat": 1,
+      "pipeline_order": "CLAHE|Gamma_NLM|Gamma_CLAHE|Gamma_CLAHE_NLM|NLM|Gamma|NLM_Gamma_CLAHE|CLAHE_Gamma|CLAHE_NLM|Raw|NLM_Gamma|NLM_CLAHE"
+    },
+    {
+      "detector": "YuNet",
+      "session": 1,
+      "repeat": 2,
+      "pipeline_order": "NLM_Gamma|Gamma_NLM|CLAHE_NLM|Gamma_CLAHE|Raw|NLM_Gamma_CLAHE|Gamma|CLAHE_Gamma|NLM_CLAHE|CLAHE|Gamma_CLAHE_NLM|NLM"
+    },
+    {
+      "detector": "YuNet",
+      "session": 1,
+      "repeat": 3,
+      "pipeline_order": "NLM_CLAHE|CLAHE_NLM|CLAHE_Gamma|Raw|NLM_Gamma_CLAHE|Gamma_NLM|NLM|Gamma_CLAHE_NLM|CLAHE|Gamma_CLAHE|NLM_Gamma|Gamma"
+    },
+    {
+      "detector": "RetinaFace ResNet50",
+      "session": 2,
+      "repeat": 1,
+      "pipeline_order": "NLM|Gamma_CLAHE_NLM|Gamma_CLAHE|NLM_Gamma_CLAHE|Gamma|Gamma_NLM|NLM_CLAHE|Raw|CLAHE_Gamma|CLAHE_NLM|CLAHE|NLM_Gamma"
+    },
+    {
+      "detector": "RetinaFace ResNet50",
+      "session": 2,
+      "repeat": 2,
+      "pipeline_order": "CLAHE_NLM|Raw|NLM|Gamma_CLAHE_NLM|CLAHE|NLM_CLAHE|NLM_Gamma|CLAHE_Gamma|NLM_Gamma_CLAHE|Gamma|Gamma_CLAHE|Gamma_NLM"
+    },
+    {
+      "detector": "RetinaFace ResNet50",
+      "session": 2,
+      "repeat": 3,
+      "pipeline_order": "CLAHE_NLM|CLAHE_Gamma|Gamma_CLAHE_NLM|NLM_Gamma|NLM_CLAHE|NLM|Gamma_CLAHE|Gamma_NLM|Raw|NLM_Gamma_CLAHE|CLAHE|Gamma"
+    },
+    {
+      "detector": "YuNet",
+      "session": 2,
+      "repeat": 1,
+      "pipeline_order": "CLAHE_Gamma|Gamma|Raw|Gamma_CLAHE_NLM|Gamma_NLM|Gamma_CLAHE|CLAHE_NLM|NLM_Gamma|NLM_Gamma_CLAHE|NLM|CLAHE|NLM_CLAHE"
+    },
+    {
+      "detector": "YuNet",
+      "session": 2,
+      "repeat": 2,
+      "pipeline_order": "NLM_Gamma_CLAHE|CLAHE_Gamma|Gamma_CLAHE_NLM|Gamma_CLAHE|Gamma|CLAHE|NLM_CLAHE|Gamma_NLM|CLAHE_NLM|NLM_Gamma|NLM|Raw"
+    },
+    {
+      "detector": "YuNet",
+      "session": 2,
+      "repeat": 3,
+      "pipeline_order": "Raw|CLAHE|NLM_CLAHE|CLAHE_NLM|NLM_Gamma_CLAHE|Gamma_CLAHE|Gamma_CLAHE_NLM|Gamma_NLM|NLM|CLAHE_Gamma|NLM_Gamma|Gamma"
+    }
+  ],
+  "latency_repeatability": {
+    "Raw": {
+      "primary_n": 50.0,
+      "repeat_n": 50.0,
+      "primary_median_ms": 0.07206198642961681,
+      "repeat_median_ms": 0.04847897798754275,
+      "absolute_median_change_percent": 32.72600383436233,
+      "within_10_percent": false
+    },
+    "Gamma": {
+      "primary_n": 50.0,
+      "repeat_n": 50.0,
+      "primary_median_ms": 0.13710401253774762,
+      "repeat_median_ms": 0.10793798719532788,
+      "absolute_median_change_percent": 21.272918861065225,
+      "within_10_percent": false
+    },
+    "CLAHE": {
+      "primary_n": 50.0,
+      "repeat_n": 50.0,
+      "primary_median_ms": 1.5638125187251717,
+      "repeat_median_ms": 1.261291472474113,
+      "absolute_median_change_percent": 19.3450968468826,
+      "within_10_percent": false
+    },
+    "NLM": {
+      "primary_n": 50.0,
+      "repeat_n": 50.0,
+      "primary_median_ms": 207.73856251616962,
+      "repeat_median_ms": 171.52199998963624,
+      "absolute_median_change_percent": 17.433721543016077,
+      "within_10_percent": false
+    },
+    "Gamma_NLM": {
+      "primary_n": 50.0,
+      "repeat_n": 50.0,
+      "primary_median_ms": 208.1078119954327,
+      "repeat_median_ms": 172.08287498215213,
+      "absolute_median_change_percent": 17.310708650413954,
+      "within_10_percent": false
+    },
+    "NLM_Gamma": {
+      "primary_n": 50.0,
+      "repeat_n": 50.0,
+      "primary_median_ms": 205.9885420021601,
+      "repeat_median_ms": 172.92027102666907,
+      "absolute_median_change_percent": 16.05345164059866,
+      "within_10_percent": false
+    },
+    "CLAHE_NLM": {
+      "primary_n": 50.0,
+      "repeat_n": 50.0,
+      "primary_median_ms": 210.26445800089277,
+      "repeat_median_ms": 173.78531300346367,
+      "absolute_median_change_percent": 17.349173200386637,
+      "within_10_percent": false
+    },
+    "NLM_CLAHE": {
+      "primary_n": 50.0,
+      "repeat_n": 50.0,
+      "primary_median_ms": 209.63697947445326,
+      "repeat_median_ms": 174.19933300698176,
+      "absolute_median_change_percent": 16.904291674260644,
+      "within_10_percent": false
+    },
+    "Gamma_CLAHE": {
+      "primary_n": 50.0,
+      "repeat_n": 50.0,
+      "primary_median_ms": 1.6768130008131266,
+      "repeat_median_ms": 1.396354491589591,
+      "absolute_median_change_percent": 16.725687902439606,
+      "within_10_percent": false
+    },
+    "CLAHE_Gamma": {
+      "primary_n": 50.0,
+      "repeat_n": 50.0,
+      "primary_median_ms": 1.6884794895304367,
+      "repeat_median_ms": 1.419249951140955,
+      "absolute_median_change_percent": 15.94508787692493,
+      "within_10_percent": false
+    },
+    "Gamma_CLAHE_NLM": {
+      "primary_n": 50.0,
+      "repeat_n": 50.0,
+      "primary_median_ms": 208.6881249997532,
+      "repeat_median_ms": 173.98349996074103,
+      "absolute_median_change_percent": 16.629899300237238,
+      "within_10_percent": false
+    },
+    "NLM_Gamma_CLAHE": {
+      "primary_n": 50.0,
+      "repeat_n": 50.0,
+      "primary_median_ms": 209.72170851018745,
+      "repeat_median_ms": 175.8504995086696,
+      "absolute_median_change_percent": 16.15054981295488,
+      "within_10_percent": false
+    },
+    "RetinaFace ResNet50 Raw": {
+      "primary_n": 15.0,
+      "repeat_n": 15.0,
+      "primary_median_ms": 241.0807500127703,
+      "repeat_median_ms": 238.39595797471702,
+      "absolute_median_change_percent": 1.1136484509489282,
+      "within_10_percent": true
+    },
+    "RetinaFace ResNet50 Gamma": {
+      "primary_n": 15.0,
+      "repeat_n": 15.0,
+      "primary_median_ms": 242.81254201196134,
+      "repeat_median_ms": 237.41250002058223,
+      "absolute_median_change_percent": 2.2239551328914047,
+      "within_10_percent": true
+    },
+    "YuNet Raw": {
+      "primary_n": 15.0,
+      "repeat_n": 15.0,
+      "primary_median_ms": 17.568000010214746,
+      "repeat_median_ms": 16.77212497452274,
+      "absolute_median_change_percent": 4.530254071204761,
+      "within_10_percent": true
+    },
+    "YuNet Gamma": {
+      "primary_n": 15.0,
+      "repeat_n": 15.0,
+      "primary_median_ms": 17.495584033895284,
+      "repeat_median_ms": 17.192917002830654,
+      "absolute_median_change_percent": 1.7299624321100333,
+      "within_10_percent": true
+    }
+  },
+  "preprocessing_reproducibility": {
+    "purpose": "In-memory reproducibility of the current centralized preprocessing implementation.",
+    "historical_output_identity": "This validates the current preprocessing implementation; it does not establish byte-for-byte identity with preprocessing outputs from historical evaluation runs.",
+    "image_count": 500,
+    "comparison_count": 6000,
+    "success_count": 6000,
+    "failure_count": 0,
+    "source_files": [
+      "outputs/latency/preprocessing_reproducibility.json"
+    ]
+  },
+  "detector_pipeline_order_source": "outputs/latency_v2/detector_pipeline_orders.csv",
+  "latency_repeatability_source": "outputs/latency/latency_repeatability.csv",
+  "claim_checks": {
+    "C1:RetinaFace ResNet50:Gamma - Raw": {
+      "estimate_pp": 6.739797958364585,
+      "ci_low_pp": 5.678464123100415,
+      "ci_high_pp": 7.933957827221777,
+      "status": "PASS",
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "outputs/bootstrap/bootstrap_ap_distributions.npz"
+      ]
+    },
+    "C1:RetinaFace ResNet50:CLAHE - Raw": {
+      "estimate_pp": 1.9502181872133817,
+      "ci_low_pp": 1.2648002786843995,
+      "ci_high_pp": 2.6774482197537517,
+      "status": "PASS",
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "outputs/bootstrap/bootstrap_ap_distributions.npz"
+      ]
+    },
+    "C1:RetinaFace ResNet50:NLM - Raw": {
+      "estimate_pp": -6.976628415075209,
+      "ci_low_pp": -7.909874484706688,
+      "ci_high_pp": -6.1114423899082375,
+      "status": "PASS",
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "outputs/bootstrap/bootstrap_ap_distributions.npz"
+      ]
+    },
+    "C2:RetinaFace ResNet50:Gamma_NLM - NLM_Gamma": {
+      "estimate_pp": 3.042170903619507,
+      "ci_low_pp": 2.1317020682017045,
+      "ci_high_pp": 4.11862067474297,
+      "status": "PASS",
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "outputs/bootstrap/bootstrap_ap_distributions.npz"
+      ]
+    },
+    "C2:RetinaFace ResNet50:Gamma_CLAHE - CLAHE_Gamma": {
+      "estimate_pp": 2.1085352385675105,
+      "ci_low_pp": 1.3475731861602527,
+      "ci_high_pp": 2.924355328245029,
+      "status": "PASS",
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "outputs/bootstrap/bootstrap_ap_distributions.npz"
+      ]
+    },
+    "C2:RetinaFace ResNet50:Gamma_CLAHE_NLM - NLM_Gamma_CLAHE": {
+      "estimate_pp": 4.843495803638248,
+      "ci_low_pp": 3.844229704755306,
+      "ci_high_pp": 5.897172102447049,
+      "status": "PASS",
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "outputs/bootstrap/bootstrap_ap_distributions.npz"
+      ]
+    },
+    "C1:YuNet:Gamma - Raw": {
+      "estimate_pp": 10.316592779053662,
+      "ci_low_pp": 8.958371683856608,
+      "ci_high_pp": 11.728757534101417,
+      "status": "PASS",
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "outputs/bootstrap/bootstrap_ap_distributions.npz"
+      ]
+    },
+    "C1:YuNet:CLAHE - Raw": {
+      "estimate_pp": 3.74761996775847,
+      "ci_low_pp": 2.9472769709431677,
+      "ci_high_pp": 4.537766231900804,
+      "status": "PASS",
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "outputs/bootstrap/bootstrap_ap_distributions.npz"
+      ]
+    },
+    "C1:YuNet:NLM - Raw": {
+      "estimate_pp": -5.021470344307163,
+      "ci_low_pp": -5.873073384376535,
+      "ci_high_pp": -4.249695879111023,
+      "status": "PASS",
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "outputs/bootstrap/bootstrap_ap_distributions.npz"
+      ]
+    },
+    "C2:YuNet:Gamma_NLM - NLM_Gamma": {
+      "estimate_pp": 1.8345078472698728,
+      "ci_low_pp": 1.1828393665111172,
+      "ci_high_pp": 2.5082317672358223,
+      "status": "PASS",
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "outputs/bootstrap/bootstrap_ap_distributions.npz"
+      ]
+    },
+    "C2:YuNet:Gamma_CLAHE - CLAHE_Gamma": {
+      "estimate_pp": 2.774209838463035,
+      "ci_low_pp": 2.059097006571488,
+      "ci_high_pp": 3.577848663627007,
+      "status": "PASS",
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "outputs/bootstrap/bootstrap_ap_distributions.npz"
+      ]
+    },
+    "C2:YuNet:Gamma_CLAHE_NLM - NLM_Gamma_CLAHE": {
+      "estimate_pp": 3.4968286796260544,
+      "ci_low_pp": 2.5907659124557267,
+      "ci_high_pp": 4.37240228797091,
+      "status": "PASS",
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "outputs/bootstrap/bootstrap_ap_distributions.npz"
+      ]
+    },
+    "C3a:RetinaFace ResNet50:CLAHE_NLM - NLM_CLAHE": {
+      "estimate_pp": 0.3084878433303906,
+      "ci_low_pp": -0.2529439574419729,
+      "ci_high_pp": 0.9099470385437806,
+      "status": "PASS",
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "outputs/bootstrap/bootstrap_ap_distributions.npz"
+      ]
+    },
+    "C3b:Both detectors:opposite point-estimate signs": {
+      "estimate_pp": 0.3084878433303906,
+      "ci_low_pp": -0.2529439574419729,
+      "ci_high_pp": 0.9099470385437806,
+      "status": "PASS",
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "outputs/bootstrap/bootstrap_ap_distributions.npz"
+      ]
+    },
+    "C4:RetinaFace ResNet50:Gamma_CLAHE - Gamma": {
+      "estimate_pp": 0.3781943111189068,
+      "ci_low_pp": -0.31323529647817383,
+      "ci_high_pp": 1.0350787708639666,
+      "status": "PASS",
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "outputs/bootstrap/bootstrap_ap_distributions.npz"
+      ]
+    },
+    "C4:YuNet:Gamma_CLAHE - Gamma": {
+      "estimate_pp": -0.08931267562630185,
+      "ci_low_pp": -0.9101641176846906,
+      "ci_high_pp": 0.7161386577627945,
+      "status": "PASS",
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "outputs/bootstrap/bootstrap_ap_distributions.npz"
+      ]
+    },
+    "C5:RetinaFace ResNet50:NLM - Gamma": {
+      "estimate_pp": -13.716426373439795,
+      "ci_low_pp": -15.252699512088109,
+      "ci_high_pp": -12.380670022577386,
+      "status": "PASS",
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "outputs/bootstrap/bootstrap_ap_distributions.npz"
+      ]
+    },
+    "C5:RetinaFace ResNet50:Gamma_NLM - Gamma": {
+      "estimate_pp": -6.594439473927116,
+      "ci_low_pp": -7.656117879835732,
+      "ci_high_pp": -5.617290260490598,
+      "status": "PASS",
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "outputs/bootstrap/bootstrap_ap_distributions.npz"
+      ]
+    },
+    "C5:RetinaFace ResNet50:NLM_Gamma - Gamma": {
+      "estimate_pp": -9.636610377546623,
+      "ci_low_pp": -10.867276768528479,
+      "ci_high_pp": -8.504503592801287,
+      "status": "PASS",
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "outputs/bootstrap/bootstrap_ap_distributions.npz"
+      ]
+    },
+    "C5:RetinaFace ResNet50:CLAHE_NLM - Gamma": {
+      "estimate_pp": -12.251127593672473,
+      "ci_low_pp": -13.644184381222942,
+      "ci_high_pp": -11.03565852909265,
+      "status": "PASS",
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "outputs/bootstrap/bootstrap_ap_distributions.npz"
+      ]
+    },
+    "C5:RetinaFace ResNet50:NLM_CLAHE - Gamma": {
+      "estimate_pp": -12.559615437002863,
+      "ci_low_pp": -13.855357084850725,
+      "ci_high_pp": -11.279539730453537,
+      "status": "PASS",
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "outputs/bootstrap/bootstrap_ap_distributions.npz"
+      ]
+    },
+    "C5:RetinaFace ResNet50:Gamma_CLAHE_NLM - Gamma": {
+      "estimate_pp": -5.996197869713066,
+      "ci_low_pp": -7.010771367112152,
+      "ci_high_pp": -5.063486564423857,
+      "status": "PASS",
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "outputs/bootstrap/bootstrap_ap_distributions.npz"
+      ]
+    },
+    "C5:RetinaFace ResNet50:NLM_Gamma_CLAHE - Gamma": {
+      "estimate_pp": -10.839693673351313,
+      "ci_low_pp": -12.216728479969186,
+      "ci_high_pp": -9.46243867889872,
+      "status": "PASS",
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "outputs/bootstrap/bootstrap_ap_distributions.npz"
+      ]
+    },
+    "C5:YuNet:NLM - Gamma": {
+      "estimate_pp": -15.338063123360826,
+      "ci_low_pp": -16.90031140985167,
+      "ci_high_pp": -13.886645166163634,
+      "status": "PASS",
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "outputs/bootstrap/bootstrap_ap_distributions.npz"
+      ]
+    },
+    "C5:YuNet:Gamma_NLM - Gamma": {
+      "estimate_pp": -7.500997234089099,
+      "ci_low_pp": -8.550089309855625,
+      "ci_high_pp": -6.529790391078054,
+      "status": "PASS",
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "outputs/bootstrap/bootstrap_ap_distributions.npz"
+      ]
+    },
+    "C5:YuNet:NLM_Gamma - Gamma": {
+      "estimate_pp": -9.335505081358972,
+      "ci_low_pp": -10.534489374725094,
+      "ci_high_pp": -8.195836038482998,
+      "status": "PASS",
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "outputs/bootstrap/bootstrap_ap_distributions.npz"
+      ]
+    },
+    "C5:YuNet:CLAHE_NLM - Gamma": {
+      "estimate_pp": -13.074704342661143,
+      "ci_low_pp": -14.41978020775879,
+      "ci_high_pp": -11.757126260008633,
+      "status": "PASS",
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "outputs/bootstrap/bootstrap_ap_distributions.npz"
+      ]
+    },
+    "C5:YuNet:NLM_CLAHE - Gamma": {
+      "estimate_pp": -12.6626888644895,
+      "ci_low_pp": -13.975917700196772,
+      "ci_high_pp": -11.316653440695832,
+      "status": "PASS",
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "outputs/bootstrap/bootstrap_ap_distributions.npz"
+      ]
+    },
+    "C5:YuNet:Gamma_CLAHE_NLM - Gamma": {
+      "estimate_pp": -5.911022596759982,
+      "ci_low_pp": -6.861242160824417,
+      "ci_high_pp": -4.945093413999584,
+      "status": "PASS",
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "outputs/bootstrap/bootstrap_ap_distributions.npz"
+      ]
+    },
+    "C5:YuNet:NLM_Gamma_CLAHE - Gamma": {
+      "estimate_pp": -9.407851276386037,
+      "ci_low_pp": -10.516901280090462,
+      "ci_high_pp": -8.386790444053101,
+      "status": "PASS",
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "outputs/bootstrap/bootstrap_ap_distributions.npz"
+      ]
+    },
+    "C6:RetinaFace ResNet50:NLM_h3 - Raw (tuning)": {
+      "estimate_pp": -1.1808120135176932,
+      "ci_low_pp": -2.254545519642521,
+      "ci_high_pp": -0.23683314169034994,
+      "status": "PASS",
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "outputs/nlm_sensitivity/nlm_sensitivity_comparisons.csv"
+      ]
+    },
+    "C6:RetinaFace ResNet50:NLM_h5 - Raw (tuning)": {
+      "estimate_pp": -2.269737820602527,
+      "ci_low_pp": -3.474613566867269,
+      "ci_high_pp": -1.266752964958207,
+      "status": "PASS",
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "outputs/nlm_sensitivity/nlm_sensitivity_comparisons.csv"
+      ]
+    },
+    "C6:RetinaFace ResNet50:NLM_h10 - Raw (tuning)": {
+      "estimate_pp": -7.6123821675218,
+      "ci_low_pp": -9.815142553211283,
+      "ci_high_pp": -5.452367934137409,
+      "status": "PASS",
+      "source_files": [
+        "outputs/bootstrap/bootstrap_ap_distributions.npz",
+        "outputs/bootstrap/ap_with_intervals.csv",
+        "outputs/nlm_sensitivity/nlm_sensitivity_comparisons.csv"
+      ]
+    }
+  }
+}

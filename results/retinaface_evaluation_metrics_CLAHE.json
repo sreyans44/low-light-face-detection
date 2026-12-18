@@ -1,0 +1,1 @@
+{"detector": "RetinaFace ResNet50", "pipeline": "CLAHE", "split": "evaluation", "images": 500, "ground_truth_faces": 4286, "predictions": 598655, "iou_threshold": 0.5, "ap50": 0.29448499850396964, "detector_parameters": {"confidence_threshold": 0.001, "nms_threshold": 0.4, "top_k": 15000, "keep_top_k": 10000}}

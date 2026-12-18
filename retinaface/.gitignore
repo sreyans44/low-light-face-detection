@@ -1,0 +1,11 @@
+*/**/__pycache__
+/.idea
+*.pth
+*.onnx
+*.tar
+/data/widerface/val/images
+/widerface_evaluate/widerface_txt
+/widerface_evaluate/box_overlaps.c
+/widerface_evaluate/**/*.so
+/widerface_evaluate/**/*.o
+/runs
