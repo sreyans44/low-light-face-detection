@@ -1,58 +1,310 @@
-# DARK FACE low-light detector project
+# Low-Light Face Detection: Preprocessing Order and Computational Cost
 
-## Project map
+A research project investigating how lightweight image preprocessing
+techniques and their ordering affect face detection accuracy and
+computational cost under low-light conditions.
 
-- `data/`: fixed tuning and evaluation image IDs.
-- `models/yunet/`: YuNet ONNX model.
-- `retinaface/`: RetinaFace implementation, checkpoint, collector, and
-  visual checker.
-- `results/`: saved predictions, metrics, preprocessing timings, and visual
-  checks.
-- `project_config.py`: shared dataset paths and detector baselines.
+**Detectors:** RetinaFace ResNet-50 and YuNet\
+**Dataset:** DARK FACE\
+**Evaluation metric:** AP@0.5
 
-### Root scripts by task
+## Overview
 
-| Task | Files |
-|---|---|
-| Dataset and splits | `check_dataset.py`, `create_splits.py`, `dataset_loader.py`, `validate_annotations.py` |
-| Detection and evaluation | `collect_yunet_predictions.py`, `evaluate_yunet.py`, `evaluate_retinaface.py` |
-| Benchmarks | `benchmark_preprocessing.py`, `benchmark_yunet.py` |
-| Analysis | `analyze_face_sizes.py`, `analyze_size_recall.py` |
-| YuNet diagnostics | `inspect_yunet_output.py`, `test_yunet.py`, `test_yunet_threshold.py`, `visualize_yunet.py` |
-| Environment checks | `test.py`, `test_opencv.py`, `test_pytorch.py` |
+Face detection under low-light conditions is challenging because poor
+illumination, reduced contrast, and image noise can negatively affect
+detection performance.
 
-## Current detector baselines
+This project investigates Gamma Correction, Contrast Limited Adaptive
+Histogram Equalization (CLAHE), and Non-Local Means (NLM) denoising,
+individually and in different sequences, using two face detection
+models.
 
-These settings match the current collectors and saved tuning predictions; they
-are reproducible baselines, not proven optimal parameters.
+### Research questions
 
-| Detector | Confidence | NMS | Top-K | Post-NMS limit |
-|---|---:|---:|---:|---:|
-| YuNet | 0.001 | 0.3 | 5,000 | handled by OpenCV |
-| RetinaFace ResNet-50 | 0.001 | 0.4 | 10,000 | 10,000 |
+-   How do individual preprocessing techniques affect face detection
+    performance?
+-   Does the ordering of preprocessing operations influence detection
+    accuracy?
+-   How do preprocessing pipelines affect computational cost?
+-   Are the observed effects consistent across different face detectors?
 
-The confidence threshold sweep in `test_yunet_threshold.py` intentionally
-varies confidence while holding NMS and Top-K at the shared baseline.
+## Dataset
 
-## Main workflow
+The experiments use the DARK FACE dataset, containing low-light images
+with face bounding-box annotations.
 
-1. Check data and annotations with `check_dataset.py` and
-   `validate_annotations.py`.
-2. Keep the fixed split files in `data/`; do not regenerate them during a
-   comparison.
-3. Collect tuning predictions with the detector collectors.
-4. Evaluate saved predictions with `evaluate_yunet.py` and
-   `evaluate_retinaface.py`.
-5. Benchmark preprocessing with `benchmark_preprocessing.py`.
-6. Use the evaluation split only for the final comparison after settings are
-   fixed.
+  Property                 Description
+  ------------------------ --------------
+  Total images             6,000
+  Image resolution         1080 × 720
+  Tuning split             100 images
+  Evaluation split         5,900 images
+  Main evaluation subset   500 images
 
-Run project scripts from the project root. Dataset files are expected under
-`~/Downloads/DarkFace_Train_2021`. Results are saved under `results/`.
+The main comparison uses a fixed subset of 500 evaluation images, with
+the same image IDs across preprocessing conditions. Fixed split files
+are available in `data/`.
 
-## Existing YuNet artifacts
+**Note:** Dataset images and annotations are not included. Obtain the
+dataset separately and comply with its original terms of use.
 
-The saved predictions named yunet_tuning_predictions_topk10000.json and
-yunet_tuning_metrics.json are historical 10k results. The current collector
-writes yunet_tuning_predictions_topk5000.json, and the current evaluator writes
-a separate 5k metrics file. Existing result files are preserved.
+## Face detection models
+
+  Detector     Architecture
+  ------------ ---------------------------
+  RetinaFace   ResNet-50 backbone
+  YuNet        Lightweight face detector
+
+## Preprocessing techniques
+
+  -----------------------------------------------------------------------
+  Technique               Description             Configuration
+  ----------------------- ----------------------- -----------------------
+  Gamma Correction        Nonlinear adjustment of γ = 1.5
+                          image intensity         
+
+  CLAHE                   Local contrast          LAB color space, L
+                          enhancement             channel, clipLimit = 2,
+                                                  tileGrid = (8, 8)
+
+  NLM Denoising           Noise reduction while   h = 10, hColor = 10,
+                          attempting to preserve  templateWindowSize = 7,
+                          image details           searchWindowSize = 21
+  -----------------------------------------------------------------------
+
+### Experimental configurations
+
+Twelve pipelines are evaluated:
+
+-   Raw
+-   Gamma
+-   CLAHE
+-   NLM
+-   Gamma → NLM
+-   NLM → Gamma
+-   CLAHE → NLM
+-   NLM → CLAHE
+-   CLAHE → Gamma
+-   Gamma → CLAHE
+-   Gamma → CLAHE → NLM
+-   NLM → Gamma → CLAHE
+
+The experiments explicitly investigate operation ordering rather than
+treating preprocessing combinations as unordered sets.
+
+## Evaluation methodology
+
+### Detection performance
+
+The primary metric is Average Precision at an Intersection over Union
+threshold of 0.5 (AP@0.5).
+
+The custom evaluation implementation uses global confidence-based
+prediction sorting, greedy one-to-one prediction-to-ground-truth
+matching, an IoU threshold of 0.5, and precision-recall interpolation
+with a precision envelope.
+
+An independent `pycocotools` evaluation is also performed as an
+evaluator cross-check at IoU 0.5.
+
+### Statistical analysis
+
+Paired bootstrap analysis is used to estimate uncertainty and compare
+preprocessing conditions:
+
+-   500 evaluation image IDs.
+-   1,000 bootstrap resamples.
+-   Identical sampled image IDs across compared conditions.
+
+### Computational cost
+
+The experiments measure preprocessing latency, detector inference
+latency, and total pipeline computational cost.
+
+### NLM sensitivity analysis
+
+A separate sensitivity experiment investigates NLM strengths of h = 3,
+5, and 10 using the tuning subset.
+
+## Main results
+
+AP@0.5 on the fixed 500-image evaluation subset:
+
+  Preprocessing pipeline     RetinaFace   YuNet
+  ------------------------ ------------ -------
+  Raw                             27.50   14.41
+  Gamma                           34.24   24.73
+  CLAHE                           29.45   18.16
+  NLM                             20.52    9.39
+  Gamma → NLM                     27.64   17.23
+  NLM → Gamma                     24.60   15.39
+  CLAHE → NLM                     21.99   11.65
+  NLM → CLAHE                     21.68   12.06
+  CLAHE → Gamma                   32.51   21.86
+  Gamma → CLAHE               **34.62**   24.64
+  Gamma → CLAHE → NLM             28.24   18.82
+  NLM → Gamma → CLAHE             23.40   15.32
+
+### Key observations
+
+1.  Gamma Correction improves AP@0.5 over the raw baseline for both
+    detectors.
+2.  Gamma → CLAHE achieves the highest AP@0.5 for RetinaFace among the
+    evaluated configurations.
+3.  Gamma alone achieves the highest AP@0.5 for YuNet, narrowly
+    exceeding Gamma → CLAHE.
+4.  NLM alone reduces detection performance relative to the raw baseline
+    for both detectors.
+5.  The ordering of preprocessing operations affects detection
+    performance.
+6.  NLM-based preprocessing introduces substantially higher
+    computational overhead than Gamma Correction.
+
+These observations are specific to the evaluated dataset, models,
+configurations, and experimental subset. They should not be interpreted
+as universal conclusions about low-light face detection.
+
+## Repository structure
+
+``` text
+low-light-face-detection/
+├── README.md
+├── .gitignore
+├── requirements.txt
+├── project_config.py
+├── data/
+│   ├── evaluation_ids.json
+│   └── tuning_ids.json
+├── models/
+│   └── yunet/
+├── retinaface/
+│   ├── data/
+│   ├── layers/
+│   ├── models/
+│   ├── utils/
+│   ├── curve/
+│   └── widerface_evaluate/
+├── outputs/
+│   ├── bootstrap/
+│   ├── latency/
+│   ├── latency_v2/
+│   ├── nlm_sensitivity/
+│   ├── paper_results/
+│   ├── saved_output_audit/
+│   └── verification_visuals/
+└── results/
+    ├── preprocessing_benchmark.csv
+    ├── preprocessing_comparison.png
+    ├── preprocessing_visualizations/
+    ├── retinaface_visual_check/
+    └── yunet_visual_check/
+```
+
+## Installation
+
+Clone the repository:
+
+``` bash
+git clone https://github.com/sreyans44/low-light-face-detection.git
+cd low-light-face-detection
+```
+
+Create and activate a virtual environment:
+
+``` bash
+python3 -m venv .venv
+source .venv/bin/activate
+```
+
+Install dependencies:
+
+``` bash
+pip install -r requirements.txt
+```
+
+### Dataset configuration
+
+Download the DARK FACE dataset separately. The current project
+configuration expects it at:
+
+``` text
+~/Downloads/DarkFace_Train_2021
+```
+
+If the dataset is stored elsewhere, update the corresponding path in
+`project_config.py`.
+
+### Pretrained models
+
+The RetinaFace ResNet-50 pretrained checkpoint is not included. Obtain
+the appropriate checkpoint separately and configure its path before
+running RetinaFace experiments.
+
+The YuNet ONNX model is provided under `models/yunet/`, subject to its
+applicable third-party license terms.
+
+## Running experiments
+
+Run project scripts from the repository root. The general workflow is:
+
+1.  Validate dataset images and annotations.
+2.  Use the fixed tuning and evaluation splits.
+3.  Collect detector predictions.
+4.  Evaluate saved predictions.
+5.  Run preprocessing benchmarks.
+6.  Measure preprocessing and detector latency.
+7.  Perform bootstrap comparisons.
+8.  Generate result tables and visualizations.
+
+Refer to individual scripts and README files inside `outputs/` for
+experiment-specific instructions.
+
+## Results and reproducibility
+
+The repository contains selected experimental artifacts, including
+AP@0.5 results and confidence intervals, differences relative to the raw
+baseline, preprocessing and detector latency measurements, NLM
+sensitivity analysis, evaluator cross-check results, and selected
+qualitative visualizations.
+
+Large intermediate prediction files, pretrained RetinaFace weights, and
+the original dataset are excluded to keep the repository manageable.
+Fixed split IDs, experiment configurations, analysis scripts, and
+selected results are retained to support reproducibility.
+
+Results may vary depending on hardware, software versions, model
+implementations, and execution environments.
+
+## Limitations
+
+-   The primary comparison uses a fixed subset of 500 evaluation images.
+-   Only two face detectors are investigated.
+-   Preprocessing configurations are fixed rather than comprehensively
+    optimized.
+-   Generalization to other low-light datasets has not been established.
+-   The custom AP evaluator uses a specific evaluation protocol.
+-   CPU latency measurements depend on the execution environment.
+
+## Third-party acknowledgements
+
+This project builds upon existing research and implementations:
+
+-   **RetinaFace:** Deng et al., *RetinaFace: Single-stage Dense Face
+    Localisation in the Wild*.
+-   **YuNet:** *YuNet: A Tiny Millisecond-Level Face Detector*.
+-   **DARK FACE:** The DARK FACE dataset and its associated research
+    work.
+
+Third-party code, model files, and datasets remain subject to their
+respective licenses and terms of use. Refer to the corresponding
+third-party license notices.
+
+## Author
+
+**Sreyans**\
+GitHub: [@sreyans44](https://github.com/sreyans44)
+
+------------------------------------------------------------------------
+
+*This repository contains an experimental research implementation and
+its supporting results.*
