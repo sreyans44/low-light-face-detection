@@ -299,9 +299,7 @@ Third-party code, model files, and datasets remain subject to their
 respective licenses and terms of use. Refer to the corresponding
 third-party license notices.
 
-## Author
 
-**Sreyans**\
 GitHub: [@sreyans44](https://github.com/sreyans44)
 
 ------------------------------------------------------------------------
